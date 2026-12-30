@@ -1,0 +1,233 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.149
+CISO Assistant section par section.
+
+2
+00:00:03.849 --> 00:00:06.631
+Cinquième partie : les opérations.
+
+3
+00:00:07.331 --> 00:00:18.873
+À la fin de cette vidéo, vous saurez à quoi sert chaque page de la section du travail quotidien, et vous aurez construit un contrôle qui repère seul, chaque lundi, les mesures en retard.
+
+4
+00:00:20.723 --> 00:00:28.388
+CISO Assistant réunit au même endroit les règles de sécurité d’une organisation, ses risques, ses contrôles et leurs preuves.
+
+5
+00:00:29.088 --> 00:00:34.741
+La section « Opérations » est celle où ces règles deviennent le travail de tous les jours.
+
+6
+00:00:35.441 --> 00:00:40.931
+Chez Acme Demo, Alex se pose ici une question : quelles mesures sont en retard ?
+
+7
+00:00:42.201 --> 00:00:49.022
+Le menu à gauche liste huit pages sous « Opérations », et nous les parcourons pour répondre à la question d’Alex.
+
+8
+00:00:49.722 --> 00:00:55.316
+La dernière page, « Workflows », y répondra à notre place, chaque semaine.
+
+9
+00:00:56.586 --> 00:01:04.000
+« Mesures appliquées » liste les mesures de sécurité que l’entreprise applique vraiment, et la démo en compte dix-neuf.
+
+10
+00:01:04.700 --> 00:01:08.710
+Chacune a un statut et une date cible, appelée « ETA ».
+
+11
+00:01:09.410 --> 00:01:14.071
+Une mesure est en retard quand sa date est passée et qu’elle n’est pas encore active.
+
+12
+00:01:15.341 --> 00:01:21.097
+Beaucoup de mesures dépendent de petits travaux répétés, que CISO Assistant appelle des tâches.
+
+13
+00:01:21.797 --> 00:01:27.643
+Vingt-quatre tâches sont listées ici, chacune avec la date de sa « Prochaine occurrence ».
+
+14
+00:01:28.913 --> 00:01:35.172
+Le « Plan de contrôle » place ces mêmes tâches sur une frise, avec une colonne pour chaque mois.
+
+15
+00:01:35.872 --> 00:01:40.356
+Le bouton « À traiter » compte les tâches qui attendent encore quelqu’un.
+
+16
+00:01:41.626 --> 00:01:48.137
+Le « Calendrier » met toutes les dates du mois sur une seule page, et la légende nomme chaque couleur.
+
+17
+00:01:48.837 --> 00:01:51.737
+C’est une bonne page à ouvrir le lundi matin.
+
+18
+00:01:53.587 --> 00:02:00.542
+Les mesures ont aussi besoin de règles écrites, donc « Documents » garde treize textes de quatre types.
+
+19
+00:02:01.242 --> 00:02:08.611
+Ce sont des politiques, des procédures, des chartes et des comptes rendus, et un document peut être lié à une mesure.
+
+20
+00:02:09.881 --> 00:02:16.170
+« Incidents » note ce qui a mal tourné, et la démo en contient douze, chacun avec un statut.
+
+21
+00:02:16.870 --> 00:02:21.354
+Un incident révèle souvent une mesure qui manquait ou qui était en retard.
+
+22
+00:02:22.624 --> 00:02:29.978
+« X-rays » vérifie vos propres données, pas vos ordinateurs, et il compte vingt erreurs et mille neuf cents avertissements.
+
+23
+00:02:30.678 --> 00:02:35.724
+Lancez-le avant de présenter des chiffres à quelqu’un, pour trouver les trous les premiers.
+
+24
+00:02:37.574 --> 00:02:45.091
+Revenons à la question d’Alex : chaque lundi, quelqu’un devrait lister les mesures en retard, mais personne ne le fait.
+
+25
+00:02:45.791 --> 00:02:52.524
+Les workflows font ce genre de travail une fois qu’un administrateur a activé la fonction, comme dans cette démo.
+
+26
+00:02:53.794 --> 00:03:01.104
+Nous cliquons sur le bouton d’ajout au-dessus de la liste, et les cinq workflows déjà là sont des exemples fournis avec la démo.
+
+27
+00:03:02.374 --> 00:03:05.230
+Le formulaire demande un nom et un domaine.
+
+28
+00:03:05.930 --> 00:03:12.190
+Nous tapons le nom, gardons le domaine Acme Demo, puis cliquons sur le bouton « Enregistrer ».
+
+29
+00:03:13.460 --> 00:03:19.852
+Le constructeur s’ouvre avec la palette des étapes à gauche et une zone de dessin, le canevas, au milieu.
+
+30
+00:03:20.552 --> 00:03:26.442
+Il commence par une seule boîte, le déclencheur, qui dit comment une exécution démarre.
+
+31
+00:03:27.712 --> 00:03:33.054
+Nous glissons une « Action » sur le canevas et la relions au déclencheur par un trait.
+
+32
+00:03:33.754 --> 00:03:41.804
+À droite, nous choisissons « Lire des objets » puis « Mesure appliquée », ce qui est une question posée à l’application.
+
+33
+00:03:43.074 --> 00:03:47.439
+Sous « Filtres », nous posons deux conditions pour les mesures à lire.
+
+34
+00:03:48.139 --> 00:03:54.103
+La date eta doit être inférieure à today, un mot remplacé par la date de chaque exécution.
+
+35
+00:03:54.803 --> 00:04:00.189
+Le statut ne doit pas être active, donc il ne reste que le travail non terminé.
+
+36
+00:04:01.459 --> 00:04:06.342
+Une variable est une boîte étiquetée qui garde une valeur pour les étapes suivantes.
+
+37
+00:04:07.042 --> 00:04:12.251
+Nous en remplissons deux, avec le nombre de résultats et le nom du premier résultat.
+
+38
+00:04:13.521 --> 00:04:19.292
+Une seconde action, « Journaliser », écrit une ligne dans le dossier de chaque exécution.
+
+39
+00:04:19.992 --> 00:04:25.364
+Son message mêle des mots simples et nos deux variables, écrites entre doubles accolades.
+
+40
+00:04:26.634 --> 00:04:32.494
+Nous cliquons sur « Exécuter » en haut à droite, et le workflow s’exécute une fois.
+
+41
+00:04:33.194 --> 00:04:39.409
+Tant que nous ne publions pas, l’exécution utilise nos propres droits, donc essayer ne coûte rien.
+
+42
+00:04:40.679 --> 00:04:46.805
+Une coche verte montre que l’exécution a fonctionné, et la ligne de journal contient de vraies valeurs.
+
+43
+00:04:47.505 --> 00:04:53.025
+Dix mesures sont en retard, et la première est Vulnerability handling and disclosure.
+
+44
+00:04:54.295 --> 00:05:01.294
+L’œil, « Afficher sur le canevas », colore les étapes exécutées, et le vert veut dire qu’elles ont fonctionné.
+
+45
+00:05:01.994 --> 00:05:05.900
+Une étape en échec deviendrait rouge et afficherait son message.
+
+46
+00:05:07.170 --> 00:05:13.060
+Nous cliquons sur « Publier », et une fenêtre dit que le workflow s’exécutera en notre nom.
+
+47
+00:05:13.760 --> 00:05:20.611
+Elle liste le droit de voir les mesures appliquées, car un workflow ne peut faire que ce que peut faire celui qui le publie.
+
+48
+00:05:21.881 --> 00:05:28.688
+Maintenant, nous ajoutons un déclencheur « Planifié », le relions à la première étape et tapons son code.
+
+49
+00:05:29.388 --> 00:05:38.133
+Le code est trente, huit, étoile, étoile, un, une expression cron qui veut dire lundi à huit heures trente, heure de Prague.
+
+50
+00:05:39.403 --> 00:05:45.041
+Un nouveau planning démarre éteint, pour que la publication ne lance jamais rien par surprise.
+
+51
+00:05:45.741 --> 00:05:52.267
+Après avoir publié de nouveau, nous cliquons sur l’interrupteur dans le panneau des déclencheurs pour l’allumer.
+
+52
+00:05:53.537 --> 00:05:59.264
+Le déclencheur est maintenant activé, et le panneau montre la date de sa prochaine exécution.
+
+53
+00:05:59.964 --> 00:06:05.099
+Désormais, personne n’a plus besoin de penser à regarder les mesures en retard.
+
+54
+00:06:06.369 --> 00:06:14.211
+La question d’Alex a maintenant une réponse permanente, car CISO Assistant compte lui-même les mesures en retard chaque lundi.
+
+55
+00:06:14.911 --> 00:06:21.466
+Le même constructeur peut aussi ouvrir une mesure ou envoyer un résumé par e-mail, si vous en avez besoin.
+
+56
+00:06:22.736 --> 00:06:28.241
+Voilà pour les opérations : l’endroit où les règles deviennent du travail de tous les jours.
+
+57
+00:06:28.941 --> 00:06:35.644
+Mesures, tâches, documents, dates et incidents y vivent, et un workflow peut les surveiller pour vous.
+
+58
+00:06:36.344 --> 00:06:42.767
+Ensuite, sixième partie : la gouvernance, où l’on garde règles, exceptions et décisions.

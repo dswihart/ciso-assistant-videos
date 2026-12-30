@@ -1,0 +1,265 @@
+WEBVTT
+
+1
+00:00:00.941 --> 00:00:03.937
+Adapter CISO Assistant à votre organisation.
+
+2
+00:00:04.750 --> 00:00:08.274
+Neuvième partie : envoyer les nouveaux constats vers Jira.
+
+3
+00:00:09.130 --> 00:00:15.372
+CISO Assistant réunit au même endroit les règles de sécurité, les contrôles et les problèmes qu'ils révèlent.
+
+4
+00:00:16.313 --> 00:00:21.122
+Mais un problème n'est réglé que si les personnes capables de le corriger en sont informées.
+
+5
+00:00:21.986 --> 00:00:28.987
+Après cette vidéo, un nouveau constat part tout seul de CISO Assistant, et vous savez comment en faire un ticket Jira.
+
+6
+00:00:32.732 --> 00:00:39.830
+Chez Acme Demo, dont les données sont en anglais, les auditeurs écrivent leurs constats ici, dans CISO Assistant.
+
+7
+00:00:40.689 --> 00:00:46.415
+L’équipe technique travaille dans Jira, son outil de tickets, et n’ouvre jamais cette page.
+
+8
+00:00:47.240 --> 00:00:51.768
+Quelqu’un recopie donc chaque constat à la main, et parfois il en oublie un.
+
+9
+00:00:55.457 --> 00:01:04.157
+Voici ce que nous construisons dans n8n, un outil d’automatisation : quand quelque chose se passe dans un programme, il agit dans un autre.
+
+10
+00:01:05.093 --> 00:01:09.801
+Un constat enregistré dans CISO Assistant arrive tout seul dans la première boîte.
+
+11
+00:01:10.685 --> 00:01:12.768
+La seconde crée le ticket Jira.
+
+12
+00:01:13.590 --> 00:01:19.264
+Elle est grise, donc éteinte : sans compte Jira, cette démo ne crée aucun vrai ticket.
+
+13
+00:01:23.012 --> 00:01:33.825
+Il vous faut un compte administrateur dans CISO Assistant, où l’édition gratuite suffit ; n8n, que votre service informatique peut installer ou louer ; et un compte Jira.
+
+14
+00:01:34.647 --> 00:01:44.630
+Si n8n est dans votre réseau, l’administrateur du serveur doit d’abord autoriser les adresses privées, sinon CISO Assistant refuse l’adresse de n8n.
+
+15
+00:01:48.445 --> 00:01:56.136
+Dans n8n, qui est en anglais, cliquez sur « Build a workflow », une chaîne de boîtes, et nommez-la en haut.
+
+16
+00:01:56.966 --> 00:02:00.681
+Cliquez sur le plus, cherchez webhook et choisissez-le.
+
+17
+00:02:01.520 --> 00:02:06.507
+Un webhook est un message qu’un programme envoie à un autre au moment où quelque chose se passe.
+
+18
+00:02:10.257 --> 00:02:17.346
+Dans « HTTP Method », choisissez POST, la façon d’envoyer des données, et tapez un chemin court.
+
+19
+00:02:18.340 --> 00:02:22.479
+Cliquez sur « Production URL » et copiez l’adresse en dessous.
+
+20
+00:02:23.326 --> 00:02:25.932
+CISO Assistant y enverra ses messages.
+
+21
+00:02:29.683 --> 00:02:33.583
+Fermez la boîte et cliquez sur « Publish », en haut à droite.
+
+22
+00:02:34.449 --> 00:02:38.573
+Donnez un nom à cette version et cliquez encore sur « Publish ».
+
+23
+00:02:39.368 --> 00:02:43.418
+Désormais, n8n écoute à cette adresse en permanence.
+
+24
+00:02:47.143 --> 00:02:50.857
+Nous passons à CISO Assistant, comme administrateur.
+
+25
+00:02:51.728 --> 00:02:57.231
+Dans le menu à gauche, descendez jusqu’à « Extra » et ouvrez « Paramètres ».
+
+26
+00:02:58.141 --> 00:03:05.616
+Dans l’onglet « Fonctionnalités », cherchez « Webhooks », cliquez sur la tuile, puis sur « Enregistrer ».
+
+27
+00:03:06.467 --> 00:03:09.269
+Un nouvel onglet apparaît : « Webhooks ».
+
+28
+00:03:13.023 --> 00:03:17.646
+Ouvrez cet onglet et cliquez sur « Créer un point de terminaison webhook ».
+
+29
+00:03:18.532 --> 00:03:24.195
+Le point de terminaison est le programme qui reçoit le message : ici, n8n.
+
+30
+00:03:25.036 --> 00:03:29.988
+Donnez-lui un nom, et collez l’adresse copiée dans n8n dans le champ « URL ».
+
+31
+00:03:33.811 --> 00:03:38.877
+Sous « Événements », ouvrez « Constat » et cochez seulement « Créé ».
+
+32
+00:03:39.740 --> 00:03:48.464
+Le champ « Secret » reste vide ici : n8n ne vérifie pas l’expéditeur, et toute personne qui connaît l’adresse peut lui écrire.
+
+33
+00:03:49.343 --> 00:03:54.688
+Avant un usage réel, demandez à votre service informatique d’ajouter ce contrôle.
+
+34
+00:03:55.569 --> 00:03:59.288
+Cliquez sur « Enregistrer » : la connexion est prête.
+
+35
+00:04:03.063 --> 00:04:04.243
+Faisons l’essai.
+
+36
+00:04:05.064 --> 00:04:16.990
+Dans le classeur de constats de l’audit, nous ajoutons un constat et écrivons ce que l’auditeur a vu : d’anciens ordinateurs portables ont été rendus, et personne ne peut prouver que les disques ont été effacés.
+
+37
+00:04:17.841 --> 00:04:19.950
+Le niveau de gravité est « Haut ».
+
+38
+00:04:20.811 --> 00:04:23.110
+Nous cliquons sur « Enregistrer ».
+
+39
+00:04:26.877 --> 00:04:33.101
+De retour dans n8n, nous ouvrons l’onglet « Executions », la liste de tous les passages.
+
+40
+00:04:33.933 --> 00:04:35.764
+Il y en a un, réussi.
+
+41
+00:04:36.573 --> 00:04:41.920
+Il a commencé quand nous avons enregistré le constat : personne n’a touché à n8n.
+
+42
+00:04:45.667 --> 00:04:48.565
+Nous double-cliquons sur la boîte « Webhook ».
+
+43
+00:04:49.451 --> 00:04:53.586
+À droite se trouve notre constat, avec son nom et sa description.
+
+44
+00:04:54.417 --> 00:04:58.328
+La gravité arrive sous forme de nombre : 3 veut dire « Haut ».
+
+45
+00:04:59.194 --> 00:05:06.046
+Ignorez les autres lignes. n8n garde ce texte : vérifiez qui peut ouvrir n8n.
+
+46
+00:05:09.824 --> 00:05:17.542
+Dans l’onglet « Editor », cliquez sur le plus après la première boîte, cherchez Jira et choisissez « Create an issue ».
+
+47
+00:05:18.352 --> 00:05:27.111
+Pour la connexion, demandez à votre administrateur Jira l’adresse web, une adresse e-mail et un jeton d’API, un mot de passe pour programmes.
+
+48
+00:05:27.960 --> 00:05:31.906
+Choisissez le projet et le type de ticket avec « From list ».
+
+49
+00:05:32.774 --> 00:05:36.646
+Ici, sous « By ID », les numéros sont inventés.
+
+50
+00:05:40.434 --> 00:05:42.800
+À gauche se trouvent les champs du constat.
+
+51
+00:05:43.582 --> 00:05:48.014
+Glissez « name » sur « Summary », le titre du ticket.
+
+52
+00:05:48.863 --> 00:05:55.051
+Cliquez sur « Add Field », choisissez « Description » et glissez-y « description ».
+
+53
+00:05:55.854 --> 00:06:00.663
+Le code qui apparaît est normal : n8n met le vrai texte à sa place.
+
+54
+00:06:04.434 --> 00:06:07.306
+Sans compte, cette boîte ne peut pas travailler.
+
+55
+00:06:08.138 --> 00:06:14.724
+Nous la fermons, passons la souris dessus et cliquons sur le bouton marche-arrêt : n8n la saute désormais.
+
+56
+00:06:15.578 --> 00:06:20.233
+Nous publions de nouveau, et « Published » s’affiche en haut à droite.
+
+57
+00:06:21.086 --> 00:06:25.574
+Une fois votre compte connecté, rallumez-la de la même façon et publiez.
+
+58
+00:06:29.340 --> 00:06:34.736
+Nous avons écrit un second constat : personne n’a testé la restauration d’une sauvegarde.
+
+59
+00:06:35.612 --> 00:06:40.784
+Dans « Executions », nous ouvrons le dernier passage et double-cliquons sur la boîte Jira.
+
+60
+00:06:41.629 --> 00:06:43.572
+Le ticket a déjà son titre.
+
+61
+00:06:44.524 --> 00:06:47.253
+La note à droite dit que la boîte est éteinte.
+
+62
+00:06:48.111 --> 00:06:52.295
+Une fois allumée, avec votre compte, elle crée le ticket ici.
+
+63
+00:06:56.073 --> 00:06:59.303
+Un dernier conseil : la route est à sens unique.
+
+64
+00:07:00.166 --> 00:07:05.082
+Quand un ticket est fermé dans Jira, le constat reste ouvert dans CISO Assistant.
+
+65
+00:07:05.889 --> 00:07:12.192
+Décidez donc qui regarde les tickets fermés, par exemple chaque lundi, et met les constats à jour.
+
+66
+00:07:13.176 --> 00:07:17.882
+Ensuite, dixième partie : se connecter avec le compte de l’entreprise.

@@ -1,0 +1,257 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.149
+CISO Assistant section par section.
+
+2
+00:00:03.849 --> 00:00:06.676
+Première partie : la vue d'ensemble.
+
+3
+00:00:07.376 --> 00:00:17.083
+Après cette vidéo, vous saurez à quoi sert chaque page de la section « Vue d'ensemble », et vous aurez suivi un travail du premier message jusqu'à la réponse finale.
+
+4
+00:00:18.933 --> 00:00:27.574
+CISO Assistant réunit au même endroit les règles, les risques, les contrôles et les preuves d'une organisation, ce qui fait beaucoup à regarder.
+
+5
+00:00:28.274 --> 00:00:33.246
+Cette première section répond donc à une question : par quoi commencer aujourd'hui ?
+
+6
+00:00:33.946 --> 00:00:38.238
+Nous voici sur « Analytiques », la première page de la section.
+
+7
+00:00:39.508 --> 00:00:44.865
+La section compte jusqu'à sept pages, et chacune répond à une question différente.
+
+8
+00:00:45.565 --> 00:00:53.570
+« Analytiques » et « Rapports » donnent des chiffres et des documents, et « Notifications » est votre boîte de réception.
+
+9
+00:00:54.270 --> 00:01:02.053
+« Mes demandes », « Affectations » et « Vue répondant » regroupent votre travail, et « Parcours » aide à démarrer.
+
+10
+00:01:03.903 --> 00:01:08.683
+Sur l'onglet « Synthèse », quatre chiffres se trouvent en haut de la page.
+
+11
+00:01:09.383 --> 00:01:19.223
+Ils montrent 9 mesures actives sur 19, une moyenne d'avancement de 63 %, 90 exigences non conformes et 13 scénarios de risque.
+
+12
+00:01:20.493 --> 00:01:26.945
+Sous les chiffres, « À traiter » classe le travail ouvert par urgence, le plus urgent en premier.
+
+13
+00:01:27.645 --> 00:01:34.230
+« Urgent » contient 8 incidents ouverts, 4 vulnérabilités hors délai et 6 demandes sur des données.
+
+14
+00:01:34.930 --> 00:01:39.266
+« En retard », « À venir » et « Hygiène » suivent plus bas.
+
+15
+00:01:41.116 --> 00:01:47.745
+« Rapports » produit des documents que vous remettez à quelqu'un d'autre, comme la déclaration d'applicabilité.
+
+16
+00:01:48.445 --> 00:01:53.018
+Un administrateur l'active dans les réglages, sous les fonctionnalités.
+
+17
+00:01:53.718 --> 00:01:57.521
+Dans une installation neuve, cette page est désactivée.
+
+18
+00:01:59.371 --> 00:02:03.943
+Nous sommes lundi matin, et Sam se connecte pour commencer la journée.
+
+19
+00:02:04.643 --> 00:02:10.252
+La cloche, en haut, affiche un chiffre rouge, ce qui signifie un nouveau message.
+
+20
+00:02:10.952 --> 00:02:13.527
+Sam clique sur la cloche pour le lire.
+
+21
+00:02:14.797 --> 00:02:22.728
+« Notifications » est la boîte de réception de Sam : l'application y écrit quand on vous confie du travail ou qu'une date approche.
+
+22
+00:02:23.428 --> 00:02:26.659
+Ce message annonce qu'une mesure a été attribuée à Sam.
+
+23
+00:02:26.609 --> 00:02:29.185
+Sam clique sur la ligne pour l'ouvrir.
+
+24
+00:02:30.455 --> 00:02:35.944
+Le message ouvre directement la fiche, si bien que personne n'a besoin de la chercher.
+
+25
+00:02:36.644 --> 00:02:40.433
+À côté de « Assigné à », Sam voit son propre nom.
+
+26
+00:02:41.133 --> 00:02:44.625
+Mais Sam ne veut pas chercher son travail dans chaque section.
+
+27
+00:02:46.475 --> 00:02:51.196
+« Affectations » réunit tout ce qui est à vous, dans toute l'application.
+
+28
+00:02:51.896 --> 00:02:56.557
+Voici la mesure du message, avec son statut et son échéance.
+
+29
+00:02:57.257 --> 00:03:01.756
+D'autres cartes apparaissent dès qu'on confie à Sam d'autres sortes de travail.
+
+30
+00:03:03.026 --> 00:03:05.986
+Deux boutons changent ce que montre cette page.
+
+31
+00:03:06.686 --> 00:03:12.383
+« Inclure les assignations d'équipe » ajoute le travail confié aux équipes dont Sam fait partie.
+
+32
+00:03:13.083 --> 00:03:16.871
+« Afficher les sections vides » montre aussi les cartes vides.
+
+33
+00:03:18.141 --> 00:03:23.498
+Les cartes vides apparaissent maintenant aussi, comme « Tâches » et « Audits ».
+
+34
+00:03:24.198 --> 00:03:26.891
+Rien n'est confié à Sam dans ces cartes.
+
+35
+00:03:27.591 --> 00:03:30.462
+Nous savons donc que rien ne se cache à Sam.
+
+36
+00:03:32.312 --> 00:03:37.847
+Sam a encore une tâche : répondre à cinq exigences de l'audit NIST CSF.
+
+37
+00:03:38.547 --> 00:03:41.921
+Sam n'est pas l'auditeur, mais Sam connaît les faits.
+
+38
+00:03:42.621 --> 00:03:49.117
+« Vue répondant » indique que quatre sur cinq sont faites, et Sam clique sur « Continuer l'évaluation ».
+
+39
+00:03:50.387 --> 00:03:56.055
+Sam ne voit que les cinq exigences qui lui ont été confiées, listées sur le côté gauche.
+
+40
+00:03:56.755 --> 00:04:03.487
+Un point vert signale une exigence qui a déjà sa réponse, un point rouge une exigence qui l'attend encore.
+
+41
+00:04:04.187 --> 00:04:08.701
+Sam choisit la seule en rouge, GV.OC-04.
+
+42
+00:04:09.971 --> 00:04:16.689
+Cette exigence dit que les objectifs et les services critiques de l'organisation doivent être compris et communiqués.
+
+43
+00:04:17.389 --> 00:04:21.503
+Plus bas se trouve le « Résultat », qui est encore vide.
+
+44
+00:04:22.203 --> 00:04:24.423
+Sam sait que ce travail est fait.
+
+45
+00:04:25.693 --> 00:04:31.686
+Sam choisit « Conforme » comme résultat, et la réponse est enregistrée aussitôt.
+
+46
+00:04:32.386 --> 00:04:39.060
+Quand les cinq exigences ont une réponse, le bouton « Soumettre pour revue » les envoie à l'auditeur.
+
+47
+00:04:40.330 --> 00:04:45.627
+De retour sur « Vue répondant », la carte indique maintenant cinq sur cinq.
+
+48
+00:04:46.327 --> 00:04:51.714
+La réponse est enregistrée dans le vrai audit, donc l'auditeur la voit à cet endroit.
+
+49
+00:04:52.414 --> 00:04:55.817
+Sam n'a jamais eu besoin d'accéder à tout l'audit.
+
+50
+00:04:57.667 --> 00:05:03.424
+« Mes demandes » liste ce que Sam a demandé, par exemple une demande de dérogation.
+
+51
+00:05:04.124 --> 00:05:08.252
+Sam n'en a encore déposé aucune, donc la liste est vide.
+
+52
+00:05:08.952 --> 00:05:12.681
+La page apparaît quand les formulaires et demandes sont activés.
+
+53
+00:05:14.531 --> 00:05:21.679
+« Parcours » sert à bien démarrer, avec une série d'étapes guidées, par exemple pour préparer une norme.
+
+54
+00:05:22.379 --> 00:05:25.412
+La liste est vide car Sam n'en a lancé aucun.
+
+55
+00:05:26.112 --> 00:05:30.138
+Sam clique sur le bouton bleu pour voir comment cela commence.
+
+56
+00:05:31.408 --> 00:05:37.948
+Sam choisirait d'abord un « Modèle », puis l'endroit où le construire, dans un domaine neuf ou existant.
+
+57
+00:05:38.648 --> 00:05:43.147
+« Créer les objets sous-jacents » ajoute les vrais audits et les vraies tâches.
+
+58
+00:05:43.847 --> 00:05:47.384
+Aujourd'hui nous regardons seulement, donc nous annulons.
+
+59
+00:05:49.234 --> 00:05:53.229
+Sam est parti d'une question et possède maintenant une réponse.
+
+60
+00:05:53.929 --> 00:06:01.313
+Les chiffres mènent à des listes, les messages à des fiches et les affectations au travail, et c'est ainsi que commence chaque journée.
+
+61
+00:06:02.013 --> 00:06:07.991
+Ensuite, partie deux : l'organisation, où l'on prépare les personnes et les espaces.
+
+62
+00:06:09.261 --> 00:06:15.343
+Voilà la section « Vue d'ensemble » : vos chiffres, vos messages et votre travail personnel.
+
+63
+00:06:16.043 --> 00:06:20.557
+C'est là que la journée commence, et toutes les autres sections l'alimentent.
+
+64
+00:06:21.257 --> 00:06:27.294
+Ensuite, deuxième partie : Organisation, où l'on prépare les personnes et les espaces.

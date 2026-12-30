@@ -1,0 +1,269 @@
+WEBVTT
+
+1
+00:00:00.941 --> 00:00:03.937
+Adapter CISO Assistant à votre organisation.
+
+2
+00:00:04.754 --> 00:00:08.242
+Deuxième partie : donner un numéro à chaque élément.
+
+3
+00:00:09.096 --> 00:00:18.916
+CISO Assistant est le lieu commun où toute une organisation garde ses mesures de sécurité, ses risques et la preuve que le travail est fait, et voit ce qui reste à faire.
+
+4
+00:00:19.829 --> 00:00:23.280
+Cela ne fonctionne que si tout le monde parle de la même chose.
+
+5
+00:00:24.161 --> 00:00:27.657
+Après cette vidéo, un numéro court lèvera le doute.
+
+6
+00:00:31.429 --> 00:00:35.224
+Lundi matin chez Acme Demo, notre entreprise fictive.
+
+7
+00:00:36.196 --> 00:00:40.522
+La responsable demande : la mesure de sauvegarde est-elle en place ?
+
+8
+00:00:41.334 --> 00:00:49.127
+Dans le menu à gauche, sous « Opérations », nous ouvrons « Mesures appliquées » et saisissons sauvegarde dans la recherche.
+
+9
+00:00:49.919 --> 00:00:51.514
+Trois lignes apparaissent.
+
+10
+00:00:52.357 --> 00:00:57.884
+Une mesure appliquée est une action de sécurité que votre organisation a mise en place ou prévoit.
+
+11
+00:01:01.682 --> 00:01:04.504
+Regardez maintenant la colonne « Statut ».
+
+12
+00:01:05.344 --> 00:01:10.815
+L’une a le statut « Actif », une autre « En cours », et la dernière « À faire ».
+
+13
+00:01:11.697 --> 00:01:18.441
+L’un répond donc oui, l’autre répond non, et les deux ont raison, car chacun pense à une mesure différente.
+
+14
+00:01:19.311 --> 00:01:22.451
+C’est ainsi qu’une réponse fausse arrive dans un rapport.
+
+15
+00:01:26.355 --> 00:01:32.306
+Voici la même liste, telle qu’elle sera à la fin de cette vidéo, avec une mesure de plus.
+
+16
+00:01:33.115 --> 00:01:41.631
+La colonne « ID » contient l’identifiant de référence : un numéro court qui appartient à un seul élément, comme la plaque d’une voiture.
+
+17
+00:01:42.521 --> 00:01:45.361
+L’application peut donner ces numéros elle-même.
+
+18
+00:01:46.215 --> 00:01:48.171
+Voyons comment régler cela.
+
+19
+00:01:51.919 --> 00:01:57.998
+Les numéros doivent fonctionner de la même façon pour tous : un administrateur les active donc une fois.
+
+20
+00:01:58.850 --> 00:02:01.189
+Chez Acme Demo, c’est Alex.
+
+21
+00:02:02.045 --> 00:02:03.911
+L’édition gratuite suffit.
+
+22
+00:02:04.723 --> 00:02:12.584
+Dans le menu à gauche, Alex ouvre « Extra », puis « Paramètres », et reste sur le premier onglet, « Général ».
+
+23
+00:02:16.389 --> 00:02:20.558
+Cette page contient beaucoup de sections, et une seule nous intéresse.
+
+24
+00:02:21.371 --> 00:02:26.780
+Cliquez sur « Espace de travail &amp; interface », et la section s’ouvre sous cette ligne.
+
+25
+00:02:30.518 --> 00:02:34.732
+On oublie de saisir un numéro, ou on ne sait pas lequel vient ensuite.
+
+26
+00:02:35.596 --> 00:02:37.848
+Laissons donc l’application compter.
+
+27
+00:02:38.723 --> 00:02:44.460
+Descendez dans la section jusqu’à « Identifiants de référence automatiques », et cochez la case.
+
+28
+00:02:45.318 --> 00:02:49.476
+Un nouvel élément sans identifiant recevra alors le numéro suivant.
+
+29
+00:02:53.252 --> 00:02:56.992
+Le préfixe, ce sont les lettres placées avant le numéro.
+
+30
+00:02:57.814 --> 00:03:00.489
+Elles indiquent de quel type d’élément il s’agit.
+
+31
+00:03:01.291 --> 00:03:04.903
+Descendez dans le tableau jusqu’à la ligne des mesures appliquées.
+
+32
+00:03:05.784 --> 00:03:07.722
+L’application propose AC.
+
+33
+00:03:08.561 --> 00:03:14.088
+Dans la colonne « Préfixe personnalisé », nous saisissons MES, comme mesure.
+
+34
+00:03:14.967 --> 00:03:20.342
+Choisissez des lettres que vous pourrez garder : les numéros déjà donnés ne changent plus ensuite.
+
+35
+00:03:24.132 --> 00:03:27.562
+Jusqu’ici, nous avons seulement rempli un formulaire.
+
+36
+00:03:28.478 --> 00:03:31.745
+Cliquez sur « Enregistrer » en bas de la page.
+
+37
+00:03:32.592 --> 00:03:40.274
+Le message « Paramètres mis à jour » apparaît : les numéros automatiques sont maintenant actifs pour toute l’organisation.
+
+38
+00:03:44.003 --> 00:03:46.559
+Est-ce que cela marche pour le reste de l’équipe ?
+
+39
+00:03:47.407 --> 00:03:51.303
+Nous sommes maintenant connectés avec le compte de Sam, une collègue.
+
+40
+00:03:52.298 --> 00:03:56.048
+Les ordinateurs portables ont aussi besoin d’une sauvegarde.
+
+41
+00:03:56.939 --> 00:04:01.855
+Sam ouvre « Mesures appliquées » et clique sur le bouton violet en haut à droite.
+
+42
+00:04:02.721 --> 00:04:05.282
+Il montre une page avec un signe plus.
+
+43
+00:04:08.988 --> 00:04:10.487
+Un formulaire s’ouvre.
+
+44
+00:04:11.432 --> 00:04:17.401
+Sam saisit le nom et choisit le domaine, la partie de l’organisation à laquelle la mesure appartient.
+
+45
+00:04:18.234 --> 00:04:22.433
+Elle laisse le champ « ID » vide et clique sur « Enregistrer ».
+
+46
+00:04:26.239 --> 00:04:31.506
+La nouvelle mesure porte le numéro MES.01, et Sam n’a rien eu à faire.
+
+47
+00:04:32.398 --> 00:04:37.587
+Mais les trois mesures de la réunion sont plus anciennes, et leur identifiant est toujours vide.
+
+48
+00:04:38.395 --> 00:04:41.308
+La question de lundi n’est donc pas encore réglée.
+
+49
+00:04:45.099 --> 00:04:48.604
+Nous revoici dans les paramètres, avec le compte d’Alex.
+
+50
+00:04:49.439 --> 00:04:54.344
+Un bouton numérote tous les anciens éléments, mais aucun bouton ne retire ces numéros.
+
+51
+00:04:55.222 --> 00:05:02.174
+Enregistrez donc d’abord une copie de toute l’application, dans le menu « Extra », « Sauvegarde et restauration ».
+
+52
+00:05:03.010 --> 00:05:09.877
+Revenez ensuite ici et, sous les préfixes, cliquez sur « Compléter les identifiants de référence vides ».
+
+53
+00:05:13.646 --> 00:05:22.037
+L’application demande une confirmation, car chaque élément sans identifiant en reçoit un : les risques aussi, pas seulement les mesures.
+
+54
+00:05:22.925 --> 00:05:25.953
+Les éléments qui ont déjà un identifiant le gardent.
+
+55
+00:05:26.819 --> 00:05:30.589
+C’est ce que nous voulons, et Alex clique sur « Confirmer ».
+
+56
+00:05:34.368 --> 00:05:38.108
+Revoici la liste, et chaque mesure a maintenant un numéro.
+
+57
+00:05:38.964 --> 00:05:43.425
+Les ordinateurs portables ont le 01, car ils ont reçu le premier.
+
+58
+00:05:44.266 --> 00:05:51.108
+L’écart entre 02 et 21 est normal : l’application a aussi numéroté les mesures que notre recherche masque.
+
+59
+00:05:54.889 --> 00:05:58.580
+Une chose à savoir : chaque domaine compte à partir de un.
+
+60
+00:05:59.349 --> 00:06:03.759
+Notre liste n’a qu’un domaine, Acme Demo : le numéro suffit.
+
+61
+00:06:04.590 --> 00:06:11.195
+Si vous en avez plusieurs, par exemple un par filiale, MES.02 peut exister deux fois.
+
+62
+00:06:12.049 --> 00:06:14.125
+Précisez alors aussi le domaine.
+
+63
+00:06:17.967 --> 00:06:22.571
+Lundi prochain, la responsable demande où en est MES.21.
+
+64
+00:06:23.365 --> 00:06:30.841
+Alex saisit ce numéro dans la recherche, et il reste une seule mesure : la sauvegarde de la boutique en ligne, en cours.
+
+65
+00:06:31.804 --> 00:06:36.403
+Tout le monde parle de la même, en réunion, dans un e-mail et dans un rapport.
+
+66
+00:06:40.303 --> 00:06:47.616
+Désormais, une question sur une mesure de sécurité reçoit une seule réponse, car tout le monde regarde la même.
+
+67
+00:06:48.517 --> 00:06:53.148
+Prochaine étape, la troisième partie : importer ce que vous avez déjà.

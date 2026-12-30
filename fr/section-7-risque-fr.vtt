@@ -1,0 +1,341 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.149
+CISO Assistant section par section.
+
+2
+00:00:03.849 --> 00:00:06.054
+Septième partie : risque.
+
+3
+00:00:06.754 --> 00:00:13.354
+Nous suivons une question du directeur financier, et nous utilisons cette section pour y répondre en euros.
+
+4
+00:00:14.624 --> 00:00:21.268
+CISO Assistant réunit au même endroit les règles de sécurité, les risques, les contrôles et les preuves.
+
+5
+00:00:21.968 --> 00:00:27.073
+La section « Risque » demande ce qui pourrait mal tourner, et à quel prix.
+
+6
+00:00:27.773 --> 00:00:31.872
+Chez Acme Demo, le directeur financier pose deux questions.
+
+7
+00:00:32.572 --> 00:00:35.665
+Combien un rançongiciel nous coûterait-il en un an ?
+
+8
+00:00:36.365 --> 00:00:39.991
+Et la protection des postes que nous prévoyons vaut-elle son prix ?
+
+9
+00:00:41.261 --> 00:00:46.514
+La première page, « Analyses de risque », donne la réponse de tous les jours.
+
+10
+00:00:47.214 --> 00:00:52.053
+Une analyse réunit les scénarios d’un périmètre ; celle-ci en compte neuf.
+
+11
+00:00:52.753 --> 00:00:58.879
+Chaque scénario est noté sur une grille de vraisemblance et d’impact : faible, moyen ou élevé.
+
+12
+00:00:59.579 --> 00:01:01.385
+C’est clair et rapide.
+
+13
+00:01:02.085 --> 00:01:05.518
+Mais la finance ne peut pas budgéter le mot « élevé ».
+
+14
+00:01:06.788 --> 00:01:19.676
+Ces scénarios apparaissent aussi ensemble sur la page « Scénarios de risque » : la menace, les mesures en place, le niveau actuel, et le niveau résiduel, ce qui reste après les mesures supplémentaires.
+
+15
+00:01:20.376 --> 00:01:25.718
+Lisez la colonne « Niveau actuel » : vous voyez les pires risques de l’entreprise.
+
+16
+00:01:26.988 --> 00:01:29.386
+Mais qui décide qu’un risque est élevé ?
+
+17
+00:01:30.086 --> 00:01:34.555
+Quand personne n’est sûr, l’« Assistant d'évaluation » aide.
+
+18
+00:01:35.255 --> 00:01:44.888
+Choisissez une matrice, répondez à des questions sur l’attaquant, la faiblesse et les dégâts : il propose une probabilité, un impact et un niveau.
+
+19
+00:01:45.588 --> 00:01:48.607
+Un point de départ ; c’est vous qui décidez.
+
+20
+00:01:50.457 --> 00:01:54.956
+Parfois, un client ou une autorité exige une méthode précise.
+
+21
+00:01:55.656 --> 00:02:09.653
+« EBIOS RM » vient de France et procède en cinq ateliers : le cadrage, les sources de risque, les scénarios stratégiques, les scénarios opérationnels, et le traitement du risque, qui peut générer une analyse de risque.
+
+22
+00:02:10.923 --> 00:02:15.422
+La « Modélisation des menaces » va plus loin sur un système.
+
+23
+00:02:16.122 --> 00:02:24.201
+Chaque modèle décrit une attaque comme une chaîne de techniques d’un catalogue de méthodes d’attaquants, ici MITRE ATT&amp;CK ; la page les compte.
+
+24
+00:02:24.901 --> 00:02:29.844
+Un administrateur doit activer cette fonction, avec les catalogues TTP.
+
+25
+00:02:31.114 --> 00:02:35.154
+Les scénarios restent des hypothèses tant qu’on ne sait pas ce qui est faible.
+
+26
+00:02:35.854 --> 00:02:45.028
+La page « Vulnérabilités » liste les faiblesses connues, avec statut, gravité et échéance ; celles en retard sont en rouge.
+
+27
+00:02:45.728 --> 00:02:49.531
+Elle dit quels scénarios sont réels, et par où commencer.
+
+28
+00:02:51.381 --> 00:02:54.223
+Rien de tout cela ne donne un chiffre en euros.
+
+29
+00:02:54.923 --> 00:03:00.797
+Une méthode le fait : « CRQ - Études », pour quantification du risque cyber.
+
+30
+00:03:01.497 --> 00:03:08.600
+On estime la probabilité d’un événement sur un an et son coût possible, et l’application simule un grand nombre d’années.
+
+31
+00:03:09.300 --> 00:03:12.230
+Nous créons notre étude avec le bouton d’ajout.
+
+32
+00:03:13.500 --> 00:03:20.189
+Nous donnons à l’étude un nom qui dit qu’elle est fictive, nous choisissons le domaine Acme Demo, et nous enregistrons.
+
+33
+00:03:21.459 --> 00:03:23.220
+L’étude s’ouvre vide.
+
+34
+00:03:23.920 --> 00:03:31.792
+Trois chiffres attendent à droite : la perte annuelle actuelle, la perte résiduelle après traitement, et la réduction entre les deux.
+
+35
+00:03:32.492 --> 00:03:38.382
+Chaque perte est une ALE, une espérance de perte annuelle : la perte moyenne sur un an.
+
+36
+00:03:39.082 --> 00:03:41.391
+Pour l’instant, pas de données.
+
+37
+00:03:42.661 --> 00:03:48.032
+Une étude est un ensemble de scénarios, chacun une façon dont les choses tournent mal.
+
+38
+00:03:48.732 --> 00:03:50.390
+Le tableau est vide.
+
+39
+00:03:51.090 --> 00:03:54.020
+Nous cliquons sur « Ajouter un scénario ».
+
+40
+00:03:55.290 --> 00:04:04.228
+Nous nommons le scénario, et nous indiquons l’actif touché, « Production line control », et la menace qui le frappe, « Ransomware deployment ».
+
+41
+00:04:04.928 --> 00:04:11.172
+Toutes les méthodes utilisent ces mêmes actifs et menaces : les euros et les niveaux parlent des mêmes choses.
+
+42
+00:04:13.022 --> 00:04:18.897
+Le scénario s’ouvre avec une hypothèse déjà prête : « baseline », au stade « Actuel ».
+
+43
+00:04:19.597 --> 00:04:24.569
+Une hypothèse est un « et si » pour une année ; celle-ci décrit aujourd’hui.
+
+44
+00:04:25.269 --> 00:04:28.998
+Sans chiffres pour l’instant : nous la modifions avec le crayon.
+
+45
+00:04:30.268 --> 00:04:36.735
+Dans le formulaire, la section « Traitement » nomme les mesures sur lesquelles repose ce « et si ».
+
+46
+00:04:37.435 --> 00:04:43.813
+Sous « Mesures existantes », nous choisissons « Backup restore test », que nous avons déjà.
+
+47
+00:04:44.513 --> 00:04:49.795
+Une hypothèse dit toujours ce qu’elle suppose : c’est ce qui rend deux futurs comparables.
+
+48
+00:04:51.065 --> 00:04:53.729
+Puis « Paramètres de Simulation ».
+
+49
+00:04:54.429 --> 00:05:01.458
+La probabilité, en pourcentage, est la chance que l’événement survienne dans l’année : nous tapons quarante.
+
+50
+00:05:02.158 --> 00:05:07.396
+Ensuite une borne basse et une borne haute pour la perte : vingt mille et quatre cent mille euros.
+
+51
+00:05:08.096 --> 00:05:11.604
+Neuf fois sur dix, la perte est entre les deux.
+
+52
+00:05:12.304 --> 00:05:18.889
+Tout est inventé : les vrais chiffres viennent de l’historique des incidents et d’experts, avec la source notée.
+
+53
+00:05:20.159 --> 00:05:22.852
+Nous enregistrons et ouvrons l’hypothèse.
+
+54
+00:05:23.552 --> 00:05:28.317
+Elle montre nos estimations, et un avis qui demande une nouvelle simulation.
+
+55
+00:05:29.017 --> 00:05:37.866
+En bas, le bouton « Exécuter la simulation » joue un grand nombre d’années possibles, avec ou sans attaque, et additionne les pertes.
+
+56
+00:05:39.136 --> 00:05:41.755
+La simulation dessine une courbe.
+
+57
+00:05:42.455 --> 00:05:48.493
+En bas, la taille d’une perte ; sur le côté, la chance d’une année au moins aussi mauvaise.
+
+58
+00:05:49.193 --> 00:05:55.896
+Elle part de quarante pour cent, notre probabilité d’attaque, et tombe vers zéro pour les très grosses pertes.
+
+59
+00:05:57.166 --> 00:06:05.201
+La réponse d’aujourd’hui : une ALE d’environ cinquante-quatre mille euros, la perte moyenne par an, années sans attaque comprises.
+
+60
+00:06:05.901 --> 00:06:12.604
+Le bloc « Probabilités de perte » montre qu’environ soixante années sur cent, il n’y a aucune perte.
+
+61
+00:06:13.874 --> 00:06:16.242
+La moyenne cache les mauvaises années.
+
+62
+00:06:16.942 --> 00:06:23.409
+Environ dix-huit années sur cent coûtent plus de cent mille euros, et une sur vingt au moins deux cent cinquante-quatre mille.
+
+63
+00:06:24.109 --> 00:06:31.419
+C’est un calcul à partir de nos estimations, pas une prédiction : des estimations fausses donnent une réponse fausse.
+
+64
+00:06:33.269 --> 00:06:35.341
+Passons à la seconde question.
+
+65
+00:06:36.041 --> 00:06:41.634
+La protection des postes est une mesure de la section Opérations, au statut « Planifié ».
+
+66
+00:06:42.334 --> 00:06:48.357
+Son « Coût annuel » est de vingt-quatre mille euros par an, un prix inventé pour cette vidéo.
+
+67
+00:06:49.057 --> 00:06:51.854
+L’application l’utilisera pour comparer.
+
+68
+00:06:53.124 --> 00:07:01.588
+De retour sur le scénario, nous ajoutons une seconde hypothèse avec « Ajouter une hypothèse » : le futur où la protection fonctionne.
+
+69
+00:07:02.858 --> 00:07:07.312
+Le stade d’hypothèse est « Résiduel » : une situation future.
+
+70
+00:07:08.012 --> 00:07:16.668
+Sous « Traitement », les mesures existantes gardent le test de restauration, et sous « Mesures Additionnelles » nous choisissons la protection.
+
+71
+00:07:17.368 --> 00:07:19.692
+Ces mesures-là, nous les paierions.
+
+72
+00:07:20.962 --> 00:07:30.166
+Nous baissons les estimations, car la protection arrête beaucoup d’attaques : vingt pour cent de probabilité, et une perte entre dix mille et deux cent mille euros.
+
+73
+00:07:30.866 --> 00:07:33.811
+C’est notre jugement, et nous notons pourquoi.
+
+74
+00:07:34.511 --> 00:07:39.350
+Nous enregistrons, ouvrons l’hypothèse, et relançons la simulation.
+
+75
+00:07:40.620 --> 00:07:44.615
+Pour l’année protégée, l’ALE est d’environ quatorze mille euros.
+
+76
+00:07:45.315 --> 00:07:49.607
+Le « Coût du traitement » est le prix annuel, vingt-quatre mille.
+
+77
+00:07:50.307 --> 00:07:56.270
+Le ROSI, retour sur investissement de sécurité, est de soixante-neuf pour cent.
+
+78
+00:07:56.970 --> 00:08:05.109
+L’explication fait le calcul : environ quarante mille cinq cents euros évités, moins le prix, laissent environ seize mille cinq cents.
+
+79
+00:08:06.959 --> 00:08:10.851
+De retour sur l’étude, les trois chiffres ont des valeurs.
+
+80
+00:08:11.551 --> 00:08:19.926
+Selon nos estimations, un rançongiciel coûte environ cinquante-quatre mille euros par an ; avec la protection, environ quatorze mille.
+
+81
+00:08:20.626 --> 00:08:27.093
+La réduction est d’environ quarante et un mille, pour un prix de vingt-quatre mille : la protection vaut son prix.
+
+82
+00:08:27.793 --> 00:08:37.692
+Voilà à quoi sert CISO Assistant : une réponse que la finance peut utiliser, bâtie sur des actifs, des menaces et des mesures réunis au même endroit.
+
+83
+00:08:38.962 --> 00:08:47.470
+Voilà la section Risque : des niveaux rapides, une méthode pour les autorités, un regard sur les faiblesses, et un prix en euros.
+
+84
+00:08:48.170 --> 00:08:50.997
+La finance a un chiffre, et ses raisons.
+
+85
+00:08:51.697 --> 00:08:57.527
+Prochaine partie, la huitième : Conformité, où vous vous mesurez à une norme.

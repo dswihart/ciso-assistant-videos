@@ -1,0 +1,237 @@
+WEBVTT
+
+1
+00:00:00.988 --> 00:00:03.869
+Make CISO Assistant fit your organization.
+
+2
+00:00:04.130 --> 00:00:06.679
+Part one: make the menu shorter.
+
+3
+00:00:06.884 --> 00:00:13.498
+The app is made for every kind of organization, so at first it shows far more than one of them needs.
+
+4
+00:00:13.661 --> 00:00:17.098
+In this series, a few choices make it fit yours.
+
+5
+00:00:20.228 --> 00:00:24.293
+A CISO is the person in charge of information security.
+
+6
+00:00:24.461 --> 00:00:32.639
+CISO Assistant is one place for that work: the rules an organization follows, its risks, its checks, and the proof.
+
+7
+00:00:32.830 --> 00:00:36.411
+Everybody can see what is done and what is still to do.
+
+8
+00:00:36.573 --> 00:00:39.325
+But that only works if people really use it.
+
+9
+00:00:42.460 --> 00:00:47.526
+This is what Robin sees, a colleague at our made-up company, Acme Demo.
+
+10
+00:00:47.664 --> 00:00:52.107
+The menu on the left has so many parts that they do not fit on the screen.
+
+11
+00:00:52.293 --> 00:00:55.901
+It seems to end at Third parties, but there is more below.
+
+12
+00:00:58.997 --> 00:01:02.939
+Only when Robin scrolls down do Privacy and Extra appear.
+
+13
+00:01:03.107 --> 00:01:07.465
+People got lost in this long menu, and some stopped using the app.
+
+14
+00:01:07.658 --> 00:01:11.344
+By the end of this video, the whole menu will fit on the screen.
+
+15
+00:01:14.475 --> 00:01:17.893
+An administrator can shorten the menu for everybody.
+
+16
+00:01:18.136 --> 00:01:22.327
+At Acme Demo that is Alex, and this is the screen of Alex.
+
+17
+00:01:22.525 --> 00:01:28.707
+Alex scrolls down the menu on the left, clicks Extra to open it, and then clicks Settings.
+
+18
+00:01:31.809 --> 00:01:35.113
+Next, Alex clicks the Feature flags tab.
+
+19
+00:01:35.249 --> 00:01:39.875
+The name sounds technical, but it is simply a list of the parts of the app.
+
+20
+00:01:40.042 --> 00:01:42.533
+A blue tile with a tick is switched on.
+
+21
+00:01:42.774 --> 00:01:46.652
+A white tile is switched off, and some are white from the start.
+
+22
+00:01:49.777 --> 00:01:52.828
+Alex scrolls down to the group Operations.
+
+23
+00:01:53.013 --> 00:01:57.880
+For each blue tile, Alex asks one question: does anybody here use it?
+
+24
+00:01:58.082 --> 00:02:02.039
+Metrology follows figures over time, month after month.
+
+25
+00:02:02.306 --> 00:02:05.929
+Acme Demo is small, and nobody has the time for that.
+
+26
+00:02:09.057 --> 00:02:11.702
+So Alex clicks the Metrology tile.
+
+27
+00:02:11.865 --> 00:02:16.355
+The tick disappears and the tile turns white: it is switched off.
+
+28
+00:02:19.488 --> 00:02:25.287
+In the same group is Incidents, a diary of what went wrong, such as a lost laptop.
+
+29
+00:02:25.542 --> 00:02:31.919
+Acme Demo tried it for a while, but the help desk already writes these things down in its own program.
+
+30
+00:02:32.123 --> 00:02:36.291
+Nobody wants to do it twice, so Alex clicks this tile too.
+
+31
+00:02:39.356 --> 00:02:44.565
+One group further down is Third party, which the menu calls Third parties.
+
+32
+00:02:44.719 --> 00:02:46.709
+It keeps an eye on suppliers.
+
+33
+00:02:46.873 --> 00:02:52.658
+The purchasing team already does that with its own list, so Alex switches it off as well.
+
+34
+00:02:55.772 --> 00:03:01.731
+Near the end of the page is Privacy: lists about personal data that privacy laws ask for.
+
+35
+00:03:01.936 --> 00:03:07.249
+An outside lawyer keeps them for Acme Demo, so Alex switches Privacy off.
+
+36
+00:03:07.504 --> 00:03:13.255
+The blue tiles next to it can stay as they are: the whole Privacy part leaves the menu.
+
+37
+00:03:16.349 --> 00:03:19.444
+Until now, nothing has changed for anybody.
+
+38
+00:03:19.617 --> 00:03:25.201
+Alex clicks Save at the bottom of the page, and a message says that the settings are updated.
+
+39
+00:03:25.394 --> 00:03:28.104
+The choice counts for the whole organization.
+
+40
+00:03:28.298 --> 00:03:31.068
+Everybody only needs to refresh the page.
+
+41
+00:03:34.181 --> 00:03:37.061
+Back to Robin, on the same page as before.
+
+42
+00:03:37.266 --> 00:03:42.127
+After a refresh, Metrology, Third parties and Privacy are gone.
+
+43
+00:03:42.280 --> 00:03:45.934
+The whole menu now fits on the screen, down to Extra.
+
+44
+00:03:49.013 --> 00:03:52.244
+Incidents was one line inside Operations.
+
+45
+00:03:52.415 --> 00:03:57.814
+Robin clicks Operations to open it, and Incidents is no longer in the list.
+
+46
+00:03:57.994 --> 00:04:00.359
+Is everything that was written down there lost?
+
+47
+00:04:00.564 --> 00:04:02.912
+No, it is only out of sight.
+
+48
+00:04:06.080 --> 00:04:09.607
+Suppose Acme Demo wants to use Incidents after all.
+
+49
+00:04:09.809 --> 00:04:15.418
+Alex goes back to the Feature flags tab and clicks the tile, so that it is blue again.
+
+50
+00:04:15.566 --> 00:04:19.638
+Then Alex clicks Save, because without Save nothing changes.
+
+51
+00:04:22.748 --> 00:04:27.475
+Robin refreshes the page, opens Operations and clicks Incidents.
+
+52
+00:04:27.660 --> 00:04:31.146
+Everything that was written down before is still in the list.
+
+53
+00:04:31.332 --> 00:04:36.093
+So you can switch a part off without worry, and bring it back on the day you need it.
+
+54
+00:04:39.222 --> 00:04:41.025
+And this is why it matters.
+
+55
+00:04:41.197 --> 00:04:43.968
+Robin clicks Compliance, then Audits.
+
+56
+00:04:44.163 --> 00:04:50.685
+An audit is one check against a set of rules, and the Progress column shows how far each one has come.
+
+57
+00:04:50.909 --> 00:04:56.507
+People who find their work keep it up to date, and then everybody can trust what the app shows.
+
+58
+00:04:59.645 --> 00:05:04.817
+Your colleagues now have a short menu, so they find their work and keep it up to date.
+
+59
+00:05:05.009 --> 00:05:08.758
+Next, part two: give every record its own number.

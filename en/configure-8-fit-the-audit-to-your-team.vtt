@@ -1,0 +1,301 @@
+WEBVTT
+
+1
+00:00:00.988 --> 00:00:03.869
+Make CISO Assistant fit your organization.
+
+2
+00:00:04.143 --> 00:00:06.686
+Part eight: fit the audit to your team.
+
+3
+00:00:06.907 --> 00:00:17.197
+After this video you can decide who sees and edits each field of an audit, close temporary accounts by date, and have an audit approved by a second person.
+
+4
+00:00:20.364 --> 00:00:25.003
+Acme Demo checks its Brno plant with a free guide on IT hygiene.
+
+5
+00:00:25.235 --> 00:00:30.656
+An auditor, the plant, an outside expert and a manager all take part.
+
+6
+00:00:30.829 --> 00:00:33.538
+Give each the right view before you invite them.
+
+7
+00:00:33.741 --> 00:00:34.592
+Click Edit.
+
+8
+00:00:37.793 --> 00:00:43.155
+Some frameworks sort their requirements into implementation groups, such as levels.
+
+9
+00:00:43.322 --> 00:00:44.708
+This guide has two.
+
+10
+00:00:44.867 --> 00:00:47.307
+Choose only standard for the first year.
+
+11
+00:00:47.472 --> 00:00:49.435
+You can add the second level later.
+
+12
+00:00:52.570 --> 00:00:55.035
+Open More to find Field visibility.
+
+13
+00:00:55.179 --> 00:00:59.246
+The auditor runs the audit, the respondent answers for the site.
+
+14
+00:00:59.461 --> 00:01:04.984
+For each field, each of them can edit it, only read it, or not see it at all.
+
+15
+00:01:08.070 --> 00:01:13.510
+The plant may read the Result but not change it, so the verdict stays with the auditor.
+
+16
+00:01:13.709 --> 00:01:16.351
+Applied controls are hidden from the plant.
+
+17
+00:01:16.524 --> 00:01:19.072
+The Score is on for the auditor only.
+
+18
+00:01:22.203 --> 00:01:24.740
+Gray choices make no sense together.
+
+19
+00:01:24.943 --> 00:01:29.714
+For example, the respondent never sees a field that is hidden from the auditor.
+
+20
+00:01:29.916 --> 00:01:33.563
+So always set the auditor first, then the respondent.
+
+21
+00:01:36.673 --> 00:01:39.812
+Now that the score is on, more fields appear.
+
+22
+00:01:39.991 --> 00:01:42.342
+Not every site needs the top score.
+
+23
+00:01:42.531 --> 00:01:45.661
+On this scale of one to four, we aim for three.
+
+24
+00:01:45.855 --> 00:01:50.034
+If you leave Target score empty, the maximum counts as the target.
+
+25
+00:01:53.192 --> 00:01:53.986
+Save.
+
+26
+00:01:54.250 --> 00:02:00.320
+The audit went from sixty-one requirements to thirty-nine, so the plant starts with the basics.
+
+27
+00:02:00.511 --> 00:02:02.965
+These settings belong to this audit only.
+
+28
+00:02:03.165 --> 00:02:06.899
+The next audit starts again with the defaults of its framework.
+
+29
+00:02:10.019 --> 00:02:11.464
+Who is the respondent?
+
+30
+00:02:11.656 --> 00:02:13.245
+The person you assign.
+
+31
+00:02:13.446 --> 00:02:19.775
+In Assignments, tick the requirements, choose Marta from the plant, and click Create assignment.
+
+32
+00:02:19.956 --> 00:02:21.262
+Then click Start.
+
+33
+00:02:21.454 --> 00:02:24.111
+She needs the Respondent role in this domain.
+
+34
+00:02:27.284 --> 00:02:30.248
+This is the same audit, seen by Marta.
+
+35
+00:02:30.396 --> 00:02:33.228
+She can add evidence and write an observation.
+
+36
+00:02:33.420 --> 00:02:37.025
+The Result is there, but its buttons do not react.
+
+37
+00:02:37.211 --> 00:02:41.090
+The score and the applied controls are not on her page.
+
+38
+00:02:44.257 --> 00:02:47.948
+Theo, the outside expert, helps for one month.
+
+39
+00:02:48.138 --> 00:02:52.923
+Edit his account in Organization, Users, and set an Expiry date.
+
+40
+00:02:53.094 --> 00:02:57.977
+The field is not there when you create a user, so come back to it right after.
+
+41
+00:03:01.130 --> 00:03:05.275
+Here the date has passed, and the dot under Is active is now red.
+
+42
+00:03:05.465 --> 00:03:10.486
+The app closes the account during the night after the date, not on the day itself.
+
+43
+00:03:10.673 --> 00:03:14.341
+If someone must leave today, untick Is active yourself.
+
+44
+00:03:14.542 --> 00:03:16.866
+Superusers never expire.
+
+45
+00:03:19.980 --> 00:03:21.304
+Now the approval.
+
+46
+00:03:21.510 --> 00:03:24.095
+The Validations module starts off.
+
+47
+00:03:24.287 --> 00:03:29.757
+An administrator turns it on in Settings, under Feature flags, and saves.
+
+48
+00:03:29.926 --> 00:03:34.932
+In the same Settings, you can also make two-step sign-in mandatory for everyone.
+
+49
+00:03:38.079 --> 00:03:42.947
+On the General tab, under Workflows, leave Allow self-validation off.
+
+50
+00:03:43.160 --> 00:03:46.724
+Then the app does not offer you your own name as the approver.
+
+51
+00:03:46.916 --> 00:03:49.675
+Only a team of one person needs this setting.
+
+52
+00:03:52.854 --> 00:03:54.423
+Elena will approve.
+
+53
+00:03:54.571 --> 00:03:56.934
+Put her in the Approver group of the domain.
+
+54
+00:03:57.145 --> 00:04:04.705
+Only approvers and administrators can be chosen, so when a name is missing from the list, check this group first.
+
+55
+00:04:07.856 --> 00:04:13.627
+The audit page now has a new button, Request validation, among the Power-ups.
+
+56
+00:04:13.877 --> 00:04:18.199
+Finish the audit first, because the approver decides on what is there.
+
+57
+00:04:21.355 --> 00:04:24.743
+Choose Elena, add a note, and set a deadline.
+
+58
+00:04:24.948 --> 00:04:31.750
+An approval always belongs to one person, never to a team, so that you can show later who decided.
+
+59
+00:04:34.887 --> 00:04:38.700
+Elena signs in and opens Governance, Validations.
+
+60
+00:04:38.885 --> 00:04:40.939
+The request is under Received.
+
+61
+00:04:41.121 --> 00:04:46.764
+She opens the audit from here, then clicks Approve, Reject or Request changes.
+
+62
+00:04:46.965 --> 00:04:49.720
+She asks for a change and writes why.
+
+63
+00:04:52.781 --> 00:04:57.676
+The request is back with the sender, under Sent, as Change requested.
+
+64
+00:04:57.867 --> 00:05:00.852
+Correct the audit, then click Resubmit.
+
+65
+00:05:01.039 --> 00:05:05.262
+It stays the same request, so the whole story is in one place.
+
+66
+00:05:08.393 --> 00:05:09.848
+Elena approves.
+
+67
+00:05:10.036 --> 00:05:14.954
+The history keeps who asked, who decided, when, and every note.
+
+68
+00:05:15.142 --> 00:05:18.850
+This is what you show when somebody asks who signed off the audit.
+
+69
+00:05:21.970 --> 00:05:23.215
+One last trap.
+
+70
+00:05:23.479 --> 00:05:29.940
+The approval locks the audit, so nobody can change an answer until someone unlocks it in the edit form.
+
+71
+00:05:30.117 --> 00:05:31.899
+That protects what was signed.
+
+72
+00:05:32.103 --> 00:05:35.532
+Ask for the approval when the work is really finished.
+
+73
+00:05:38.657 --> 00:05:45.606
+Everyone now sees what they need, temporary accounts close by themselves, and approvals stay on record.
+
+74
+00:05:45.781 --> 00:05:50.439
+Set the fields before you invite people, and ask for the approval last.
+
+75
+00:05:50.684 --> 00:05:54.367
+Next, part nine: send new findings to Jira.

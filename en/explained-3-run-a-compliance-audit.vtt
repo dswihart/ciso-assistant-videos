@@ -1,0 +1,333 @@
+WEBVTT
+
+1
+00:00:01.002 --> 00:00:03.119
+CISO Assistant explained.
+
+2
+00:00:03.322 --> 00:00:06.155
+Part three: run a compliance audit.
+
+3
+00:00:06.371 --> 00:00:14.942
+After this video you will be able to create an audit, answer its requirements, read the results and reuse them for a second framework.
+
+4
+00:00:18.053 --> 00:00:22.113
+In the menu on the left, open Compliance, then Audits.
+
+5
+00:00:22.286 --> 00:00:29.032
+An audit checks one perimeter of your organization against one framework, requirement by requirement.
+
+6
+00:00:32.167 --> 00:00:34.675
+Click the add button and fill the form.
+
+7
+00:00:34.814 --> 00:00:38.894
+The perimeter is what you check, here the device cloud platform.
+
+8
+00:00:39.066 --> 00:00:45.597
+The target framework is the list of requirements, here NIST CSF version two, which is free.
+
+9
+00:00:48.697 --> 00:00:57.467
+Under More, Suggest controls would create an applied control for every suggested reference control of the framework, so we leave it off.
+
+10
+00:00:57.691 --> 00:01:02.715
+Below it, a grid sets which answer fields auditors and respondents use.
+
+11
+00:01:02.919 --> 00:01:07.119
+Score is hidden by default, so we switch it to Edit for the auditor.
+
+12
+00:01:10.236 --> 00:01:13.199
+With scoring on, you choose the score scale.
+
+13
+00:01:13.331 --> 00:01:17.238
+This framework has four levels, from Partial to Adaptive.
+
+14
+00:01:17.502 --> 00:01:22.463
+The score calculation method says how the scores add up to one score for the audit.
+
+15
+00:01:25.574 --> 00:01:27.838
+Save, then open the audit.
+
+16
+00:01:28.029 --> 00:01:33.808
+The app has copied every requirement of the framework into it, each with an empty answer.
+
+17
+00:01:33.997 --> 00:01:37.745
+So the Compliance ring is all grey: Not assessed.
+
+18
+00:01:40.879 --> 00:01:43.251
+Below is the framework as a tree.
+
+19
+00:01:43.441 --> 00:01:47.592
+NIST CSF has six functions, from Govern to Recover.
+
+20
+00:01:47.805 --> 00:01:52.049
+The grey number on each row counts the requirements not assessed yet.
+
+21
+00:01:52.253 --> 00:01:55.028
+Click Expand all to open every branch.
+
+22
+00:01:58.177 --> 00:02:04.440
+Functions split into categories, and categories into requirements, which are the rows you answer.
+
+23
+00:02:04.618 --> 00:02:10.834
+We open the first requirement of the Data Security category, about protecting stored data.
+
+24
+00:02:13.917 --> 00:02:16.618
+The page shows what the requirement asks.
+
+25
+00:02:16.785 --> 00:02:25.715
+Additional information adds help from the framework: examples, and suggested reference controls, the typical measures that would answer it.
+
+26
+00:02:28.836 --> 00:02:32.710
+An applied control is something your organization really does.
+
+27
+00:02:32.906 --> 00:02:37.061
+On the Applied controls tab we link Endpoint disk encryption.
+
+28
+00:02:37.255 --> 00:02:40.694
+One control can answer requirements in many audits.
+
+29
+00:02:43.828 --> 00:02:45.807
+Not sure which control fits?
+
+30
+00:02:46.041 --> 00:02:47.826
+Click Suggest controls.
+
+31
+00:02:48.012 --> 00:02:52.935
+The app offers to create applied controls from the suggested reference controls.
+
+32
+00:02:53.112 --> 00:02:56.242
+We click Cancel, because ours already covers it.
+
+33
+00:02:59.364 --> 00:03:04.700
+Evidence is the proof: a report, a screenshot, a signed policy.
+
+34
+00:03:04.863 --> 00:03:12.167
+On the Evidences tab we attach the endpoint encryption compliance report, which also belongs to our control.
+
+35
+00:03:15.264 --> 00:03:16.477
+Now the answer.
+
+36
+00:03:16.679 --> 00:03:24.215
+Status tracks the work of the auditor on this requirement, from To do, through In progress and In review, to Done.
+
+37
+00:03:24.442 --> 00:03:28.662
+It feeds the Progress ring and says nothing about whether you comply.
+
+38
+00:03:31.717 --> 00:03:39.222
+Result is the verdict: laptops are encrypted but the database is not, so we choose Partially compliant.
+
+39
+00:03:39.412 --> 00:03:42.656
+Not applicable would take a requirement out of the count.
+
+40
+00:03:42.829 --> 00:03:47.360
+Extended result adds the kind of finding, here Minor nonconformity.
+
+41
+00:03:50.474 --> 00:03:55.119
+Score measures how mature the practice is, on the scale of the framework.
+
+42
+00:03:55.290 --> 00:03:58.468
+We move the slider to two, Risk informed.
+
+43
+00:03:58.638 --> 00:04:02.615
+The result says whether you comply, the score says how well.
+
+44
+00:04:05.727 --> 00:04:12.257
+Observation is free text: write why you chose this result, so a reviewer understands it later.
+
+45
+00:04:12.455 --> 00:04:15.789
+Then click Save and return to go back to the audit.
+
+46
+00:04:18.931 --> 00:04:25.434
+The row of this requirement now shows Done, Partially compliant, the finding and its score of two.
+
+47
+00:04:25.663 --> 00:04:30.567
+The bar of its category, Data Security, has a first yellow part.
+
+48
+00:04:33.691 --> 00:04:36.066
+Opening each requirement takes time.
+
+49
+00:04:36.282 --> 00:04:42.002
+The Table mode button on the audit page puts them all on one page, with the fields as buttons.
+
+50
+00:04:42.214 --> 00:04:48.588
+For the second Data Security requirement we click Compliant and Done and set the score to three.
+
+51
+00:04:51.724 --> 00:04:55.507
+Flash mode, the button next to it, is faster still.
+
+52
+00:04:55.691 --> 00:05:00.553
+It shows one requirement per screen with only the result and an observation.
+
+53
+00:05:00.748 --> 00:05:03.792
+It is handy for a first quick pass with the team.
+
+54
+00:05:06.947 --> 00:05:11.267
+Let us jump ahead: the team has answered three of the six functions.
+
+55
+00:05:11.431 --> 00:05:19.162
+Compliance shows the share of each result, Progress the share that is Done, and Maturity the overall score out of four.
+
+56
+00:05:22.285 --> 00:05:24.147
+The tree tells you where to look.
+
+57
+00:05:24.328 --> 00:05:30.912
+Each function has a bar: green for compliant, yellow for partial, red for non compliant.
+
+58
+00:05:31.096 --> 00:05:34.425
+Detect, Respond and Recover are still grey.
+
+59
+00:05:37.469 --> 00:05:41.356
+The Action plan button on the audit page opens this page.
+
+60
+00:05:41.530 --> 00:05:49.088
+It gathers every applied control linked to a requirement of this audit, with an overall progress and a budget overview.
+
+61
+00:05:52.177 --> 00:05:57.700
+Each row is a control with its status, progress, priority and date.
+
+62
+00:05:57.878 --> 00:06:03.762
+The controls that are still In progress are your to-do list: finishing them closes the gaps.
+
+63
+00:06:06.872 --> 00:06:18.011
+Export offers several formats: a spreadsheet of all requirements, a Word executive summary, PDF reports, and a ZIP bundle with the evidence files.
+
+64
+00:06:18.182 --> 00:06:20.883
+The action plan has its own exports.
+
+65
+00:06:24.004 --> 00:06:27.158
+Other frameworks often ask for the same things.
+
+66
+00:06:27.313 --> 00:06:30.644
+A mapping links the requirements of two frameworks.
+
+67
+00:06:30.875 --> 00:06:36.015
+Click Apply mapping, then Map to a framework, to create a new audit from this one.
+
+68
+00:06:39.144 --> 00:06:40.932
+The form is the one you know.
+
+69
+00:06:41.102 --> 00:06:43.346
+Open the Target framework list.
+
+70
+00:06:43.534 --> 00:06:51.525
+It only offers frameworks that can take over the answers of this audit, each with a bar that previews the results you would start with.
+
+71
+00:06:54.652 --> 00:06:57.486
+Save, and the second audit exists.
+
+72
+00:06:57.680 --> 00:07:02.305
+Here it is on the Summary page, under Compliance, beside the first one.
+
+73
+00:07:02.522 --> 00:07:08.703
+Nobody answered it by hand, yet its ring already shows results, carried over by the mapping.
+
+74
+00:07:11.883 --> 00:07:20.026
+Open the second audit: its Compliance ring has results before anyone has answered, while Progress is still mostly To do.
+
+75
+00:07:20.208 --> 00:07:29.619
+Where the first framework covers a requirement only in part, the app is careful and marks it Partially compliant, so you know what is left to check.
+
+76
+00:07:32.753 --> 00:07:38.211
+Summary groups all your audits, by domain as we just saw, or by framework.
+
+77
+00:07:38.407 --> 00:07:44.733
+On the By framework tab, click a framework to open its report across every audit that uses it.
+
+78
+00:07:47.842 --> 00:07:55.356
+The framework report adds up every audit on NIST CSF: compliance, score and the spread of results.
+
+79
+00:07:55.553 --> 00:07:59.387
+Below, the By audit view sets the audits side by side.
+
+80
+00:07:59.585 --> 00:08:01.987
+Show it when someone asks where you stand.
+
+81
+00:08:05.112 --> 00:08:13.617
+An audit applies a framework to a perimeter: you answer each requirement with a result, a score, controls and evidence.
+
+82
+00:08:13.795 --> 00:08:21.383
+The app turns the answers into progress, an action plan and reports, and a mapping carries them to the next framework.
+
+83
+00:08:21.545 --> 00:08:24.916
+Next, part four: run a risk assessment.

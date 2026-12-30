@@ -1,0 +1,241 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.149
+CISO Assistant section par section.
+
+2
+00:00:03.849 --> 00:00:06.631
+Deuxième partie : l'organisation.
+
+3
+00:00:07.331 --> 00:00:17.408
+Après cette vidéo, vous saurez qui peut voir quoi, en quoi une équipe diffère d'un groupe d'utilisateurs, et comment donner à toute une équipe son accès en un seul geste.
+
+4
+00:00:19.258 --> 00:00:24.778
+Dans un outil de sécurité, la première question est toujours : qui peut voir cela ?
+
+5
+00:00:25.478 --> 00:00:31.900
+La section « Organisation » y répond, car elle contient les murs, les personnes et les rôles.
+
+6
+00:00:32.600 --> 00:00:35.929
+Tout le reste de l'application s'inscrit dans ce cadre.
+
+7
+00:00:37.199 --> 00:00:39.819
+La section compte jusqu'à sept pages.
+
+8
+00:00:40.519 --> 00:00:50.596
+« Domaines » et « Périmètres » découpent le travail en espaces, et « Utilisateurs », « Équipes » et « Groupes d'utilisateurs » sont les personnes.
+
+9
+00:00:51.296 --> 00:00:59.375
+« Groupes IdP » et « Applications connectées » relient d'autres systèmes, et elles apparaissent si leur fonctionnalité est activée.
+
+10
+00:01:01.225 --> 00:01:04.037
+Un domaine est un mur autour de vos fiches.
+
+11
+00:01:04.737 --> 00:01:11.869
+Chaque audit, chaque risque et chaque mesure vit dans un seul domaine, et chacun ne voit que les domaines où il a un rôle.
+
+12
+00:01:12.569 --> 00:01:15.485
+Acme Demo est notre entreprise fictive.
+
+13
+00:01:16.755 --> 00:01:22.896
+Le bouton « Arborescence » montre les mêmes domaines, avec le nombre de fiches de chacun.
+
+14
+00:01:23.596 --> 00:01:28.331
+Imbriquer les domaines sur plusieurs niveaux est une fonction de l'édition payante.
+
+15
+00:01:29.031 --> 00:01:33.456
+Dans l'édition gratuite, les domaines sont directement sous Global.
+
+16
+00:01:34.726 --> 00:01:39.402
+La page d'un domaine montre ce qu'il contient, et chaque onglet a un compte.
+
+17
+00:01:40.102 --> 00:01:43.609
+C'est le lien avec toutes les autres sections de l'application.
+
+18
+00:01:44.309 --> 00:01:48.246
+À chaque fiche que vous ajoutez, vous choisissez son domaine.
+
+19
+00:01:50.096 --> 00:01:55.438
+Un périmètre est un champ à l'intérieur d'un domaine, par exemple un produit ou un site.
+
+20
+00:01:56.138 --> 00:02:00.133
+Si deux champs exigent des lecteurs différents, faites deux domaines.
+
+21
+00:02:00.833 --> 00:02:05.598
+Si les lecteurs sont les mêmes mais les audits séparés, faites deux périmètres.
+
+22
+00:02:06.868 --> 00:02:11.041
+« Utilisateurs » liste tous les comptes qui peuvent se connecter.
+
+23
+00:02:11.741 --> 00:02:17.956
+Un compte neuf n'a aucun droit, il en reçoit donc en rejoignant un groupe d'utilisateurs ou par une équipe.
+
+24
+00:02:18.656 --> 00:02:22.652
+Une date d'expiration peut fermer seule le compte d'un visiteur.
+
+25
+00:02:23.922 --> 00:02:27.355
+Un groupe d'utilisateurs associe un rôle à un domaine.
+
+26
+00:02:28.055 --> 00:02:33.944
+Le rôle décide de ce que vous pouvez faire, et le domaine décide de l'endroit où vous pouvez le faire.
+
+27
+00:02:35.794 --> 00:02:45.087
+Voici un vrai travail : Acme Demo ouvre une petite équipe de support à Lisbonne, et ses trois personnes doivent lire les fiches d'Acme Demo et rien d'autre.
+
+28
+00:02:45.787 --> 00:02:49.797
+Ajouter chaque personne à un groupe est long, et facile à oublier.
+
+29
+00:02:51.067 --> 00:02:56.217
+Un groupe dit ce que vous pouvez faire et où, alors qu'une équipe dit qui travaille ensemble.
+
+30
+00:02:56.917 --> 00:03:00.957
+Reliez les deux, et chaque membre de l'équipe reçoit le rôle.
+
+31
+00:03:01.657 --> 00:03:05.164
+Nous cliquons sur le bouton d'ajout pour créer l'équipe.
+
+32
+00:03:06.434 --> 00:03:12.871
+Nous nommons l'équipe Lisbon support, un nom fictif, et nous choisissons son domaine, Acme Demo.
+
+33
+00:03:13.571 --> 00:03:18.780
+L'« Adresse e-mail de l'équipe » est facultative, donc nous la laissons vide.
+
+34
+00:03:20.050 --> 00:03:25.140
+Le « Responsable » est la personne qui répond de l'équipe, ici Marta.
+
+35
+00:03:25.840 --> 00:03:30.650
+Les « Membres » sont les autres personnes, ici Tomás et Inês.
+
+36
+00:03:31.350 --> 00:03:36.603
+Les « Adjoints », s'il y en avait, pourraient agir à la place du responsable.
+
+37
+00:03:37.873 --> 00:03:43.333
+Dans le champ « Groupes d'utilisateurs », nous choisissons le groupe lecteur d'Acme Demo.
+
+38
+00:03:44.033 --> 00:03:48.547
+Chaque membre de l'équipe reçoit ce rôle, et le perd en quittant l'équipe.
+
+39
+00:03:49.247 --> 00:03:53.376
+Le groupe des administrateurs ne peut pas être donné à une équipe.
+
+40
+00:03:54.646 --> 00:04:00.816
+La page de l'équipe montre le responsable, les membres et le groupe d'utilisateurs que l'équipe transmet.
+
+41
+00:04:01.516 --> 00:04:06.888
+Changer plus tard qui fait partie de l'équipe est une seule modification, et l'accès suit.
+
+42
+00:04:08.738 --> 00:04:17.261
+Dans « Utilisateurs », la colonne « Groupes hérités des équipes » montre le rôle que chacune des trois personnes reçoit par l'équipe.
+
+43
+00:04:17.961 --> 00:04:21.912
+C'est lecteur sur Acme Demo, et elles n'ont aucun autre groupe.
+
+44
+00:04:23.182 --> 00:04:26.053
+Une équipe peut aussi posséder du travail.
+
+45
+00:04:26.753 --> 00:04:34.048
+Nous ouvrons la mesure de revue trimestrielle des accès et, dans « Assigné à », nous choisissons Lisbon support.
+
+46
+00:04:34.748 --> 00:04:38.137
+Toute l'équipe est maintenant responsable de cette mesure.
+
+47
+00:04:39.987 --> 00:04:44.456
+Marta ouvre « Affectations », dans la section « Vue d'ensemble ».
+
+48
+00:04:45.156 --> 00:04:51.712
+Avec « Inclure les assignations d'équipe » activé, la mesure confiée à Lisbon support apparaît.
+
+49
+00:04:52.412 --> 00:04:55.253
+Le bouton indique alors l'option inverse.
+
+50
+00:04:57.103 --> 00:05:04.709
+« Groupes IdP » relie un groupe de l'annuaire de l'entreprise à un groupe d'utilisateurs, si bien que l'annuaire donne les rôles.
+
+51
+00:05:05.409 --> 00:05:11.713
+Pousser les utilisateurs automatiquement, ce qu'on appelle le SCIM, relève de l'édition payante.
+
+52
+00:05:12.983 --> 00:05:16.830
+« Applications connectées » s'adresse aux administrateurs.
+
+53
+00:05:17.530 --> 00:05:25.269
+Elle liste les applications que les utilisateurs ont autorisées à agir pour eux, comme un assistant d'intelligence artificielle.
+
+54
+00:05:25.969 --> 00:05:30.483
+Dans cette démonstration, aucune application n'est encore connectée.
+
+55
+00:05:32.333 --> 00:05:39.939
+Les domaines et les périmètres découpent le travail en espaces, et les utilisateurs, équipes et groupes décident qui travaille où.
+
+56
+00:05:40.639 --> 00:05:45.256
+Si quelque chose est invisible pour quelqu'un, regardez d'abord ici.
+
+57
+00:05:45.956 --> 00:05:48.930
+La partie trois suit : le catalogue.
+
+58
+00:05:50.200 --> 00:05:56.534
+Voilà la section « Organisation » : les murs, les personnes et les rôles autour de votre travail.
+
+59
+00:05:57.234 --> 00:06:00.563
+Tout le reste de l'application s'inscrit dans ce cadre.
+
+60
+00:06:01.263 --> 00:06:07.212
+Ensuite, troisième partie : le Catalogue, le contenu prêt à l'emploi dont vous partez.

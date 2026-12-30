@@ -1,0 +1,329 @@
+WEBVTT
+
+1
+00:00:00.937 --> 00:00:02.887
+CISO Assistant expliqué.
+
+2
+00:00:03.749 --> 00:00:06.584
+Première partie : comment tout s'articule.
+
+3
+00:00:07.498 --> 00:00:15.266
+Après cette vidéo, vous saurez nommer les principaux objets de l'application, dire comment ils sont reliés et les retrouver dans le menu.
+
+4
+00:00:19.027 --> 00:00:23.449
+Un outil de gestion des risques et de la conformité répond à quatre questions.
+
+5
+00:00:24.231 --> 00:00:25.817
+Que devons-nous respecter ?
+
+6
+00:00:26.646 --> 00:00:28.000
+Que peut-il arriver ?
+
+7
+00:00:28.857 --> 00:00:29.947
+Que faisons-nous ?
+
+8
+00:00:30.774 --> 00:00:32.105
+Et comment le prouver ?
+
+9
+00:00:35.844 --> 00:00:40.371
+Après la connexion, CISO Assistant s'ouvre sur « Analytiques ».
+
+10
+00:00:41.234 --> 00:00:46.322
+Le menu est à gauche, et « Rechercher... » en haut à droite.
+
+11
+00:00:50.108 --> 00:01:04.810
+« Vue d'ensemble » contient les tableaux de bord, « Organisation » les domaines et les personnes, « Catalogue » les contenus prêts à l'emploi, « Gestion des actifs » ce que vous protégez, et « Opérations » le travail quotidien.
+
+12
+00:01:08.547 --> 00:01:17.153
+« Gouvernance » contient les politiques et les constats, « Risque » et « Conformité » les analyses de risque, les audits et les preuves.
+
+13
+00:01:18.116 --> 00:01:25.897
+Suivent « Métriques », « Gestion des tiers » et « Vie privée » : indicateurs, fournisseurs, données personnelles.
+
+14
+00:01:26.822 --> 00:01:31.926
+Tout en bas, « Gestion de projet » et « Extra » : projets et paramètres.
+
+15
+00:01:35.749 --> 00:01:38.237
+Voici l'application sur une carte.
+
+16
+00:01:39.089 --> 00:01:45.005
+Les bibliothèques alimentent votre travail, un domaine le contient, et les analytiques le lisent d'en haut.
+
+17
+00:01:45.856 --> 00:01:46.882
+Suivons-la.
+
+18
+00:01:50.637 --> 00:01:51.946
+D'abord le cadre.
+
+19
+00:01:52.854 --> 00:01:57.760
+Un domaine est l'espace d'une organisation ou d'une unité : il décide qui voit quoi.
+
+20
+00:01:58.624 --> 00:02:02.660
+Un périmètre en délimite une partie, comme un produit ou un site.
+
+21
+00:02:06.463 --> 00:02:09.986
+Dans « Organisation », cliquez sur « Domaines ».
+
+22
+00:02:10.924 --> 00:02:15.066
+« Liste » et « Arborescence » passent d'un tableau à un arbre.
+
+23
+00:02:16.016 --> 00:02:19.102
+Notre entreprise fictive est le domaine Acme Demo.
+
+24
+00:02:19.960 --> 00:02:21.954
+Cliquez sur l'œil de sa ligne.
+
+25
+00:02:25.700 --> 00:02:33.340
+Plus bas, chaque onglet est un type d'objet du domaine, avec un compteur : audits, analyses de risque, actifs.
+
+26
+00:02:34.223 --> 00:02:40.078
+L'onglet « Périmètres » est ouvert : un produit, une usine, une boutique en ligne.
+
+27
+00:02:43.815 --> 00:02:45.579
+Vous ne partez pas de zéro.
+
+28
+00:02:46.414 --> 00:02:54.327
+Une bibliothèque réunit des contenus prêts à l'emploi : référentiels, mesures de référence, menaces et matrices de risque.
+
+29
+00:02:58.094 --> 00:03:01.890
+Dans « Catalogue », cliquez sur « Bibliothèques ».
+
+30
+00:03:02.722 --> 00:03:05.085
+Les boutons du haut filtrent par contenu.
+
+31
+00:03:05.886 --> 00:03:14.381
+Ici, « Référentiels » est actif, et nous avons cherché le cadre de cybersécurité du NIST, appelé NIST CSF.
+
+32
+00:03:18.141 --> 00:03:22.416
+Un référentiel est une liste d'exigences, comme NIST CSF.
+
+33
+00:03:23.292 --> 00:03:27.874
+Un audit y compare votre organisation, exigence par exigence.
+
+34
+00:03:31.633 --> 00:03:35.546
+Dans « Conformité », « Audits » liste les audits.
+
+35
+00:03:36.414 --> 00:03:43.337
+Celui-ci compare le domaine Acme Demo au référentiel NIST CSF, et la barre de sa ligne montre son avancement.
+
+36
+00:03:44.195 --> 00:03:45.505
+Cliquez sur l'œil.
+
+37
+00:03:49.333 --> 00:03:52.392
+Dans l'audit, les exigences forment un arbre.
+
+38
+00:03:53.337 --> 00:03:58.021
+Chacune reçoit son résultat, que les barres de couleur additionnent par groupe.
+
+39
+00:03:58.804 --> 00:04:01.684
+Cette exigence sur les sauvegardes est conforme.
+
+40
+00:04:02.574 --> 00:04:04.527
+Ouvrons la mesure qui y répond.
+
+41
+00:04:08.262 --> 00:04:12.784
+Une mesure appliquée est ce que vous faites réellement, comme tester vos sauvegardes.
+
+42
+00:04:13.718 --> 00:04:18.382
+Elle peut partir d'une mesure de référence, et une preuve montre qu'elle est faite.
+
+43
+00:04:22.166 --> 00:04:27.588
+Voici la mesure appliquée Backup restore test, le test de restauration des sauvegardes.
+
+44
+00:04:28.585 --> 00:04:33.826
+« Mesure de référence » montre d'où elle vient, « Statut » si elle est en place.
+
+45
+00:04:37.578 --> 00:04:44.362
+Les onglets montrent ses liens : « Preuves », « Évaluations des exigences », « Scénarios de risque », « Actifs ».
+
+46
+00:04:45.219 --> 00:04:50.019
+L'onglet ouvert liste les exigences qu'elle couvre, dont celle sur les sauvegardes.
+
+47
+00:04:50.892 --> 00:04:55.030
+Une mesure peut ainsi couvrir plusieurs exigences et plusieurs risques.
+
+48
+00:04:58.811 --> 00:05:01.008
+Une preuve est un fichier ou un lien.
+
+49
+00:05:01.828 --> 00:05:07.912
+Ce rapport a un statut et une « Date d'expiration » : l'application vous prévient quand la preuve vieillit.
+
+50
+00:05:11.665 --> 00:05:12.855
+Passons au risque.
+
+51
+00:05:13.729 --> 00:05:15.976
+Les actifs sont ce que vous protégez.
+
+52
+00:05:16.802 --> 00:05:24.785
+Une analyse de risque liste des scénarios : une menace touche un actif, une matrice l'évalue, et des mesures réduisent le risque.
+
+53
+00:05:28.575 --> 00:05:39.481
+Dans « Gestion des actifs », « Actifs » liste ce qui compte : le type « Primaire », comme les comptes clients, et le type « Support », comme l'application mobile.
+
+54
+00:05:40.394 --> 00:05:45.497
+Chacun a un besoin de confidentialité, d'intégrité et de disponibilité.
+
+55
+00:05:49.280 --> 00:05:54.294
+Ici, le premier scénario est un rançongiciel qui arrête une ligne d'assemblage.
+
+56
+00:05:55.140 --> 00:06:01.327
+Sa mesure existante est notre Backup restore test ; d'autres ramènent le niveau de très élevé à faible.
+
+57
+00:06:05.100 --> 00:06:09.322
+Plus bas, les mêmes scénarios sont placés sur la matrice de risque.
+
+58
+00:06:10.149 --> 00:06:13.958
+Plus un scénario est haut et à droite, plus le risque est grave.
+
+59
+00:06:14.923 --> 00:06:16.764
+Elle vient d'une bibliothèque.
+
+60
+00:06:20.546 --> 00:06:25.620
+Le domaine contient aussi les constats, les incidents, les tiers et la vie privée.
+
+61
+00:06:26.407 --> 00:06:28.535
+Les parties suivantes y reviennent.
+
+62
+00:06:32.281 --> 00:06:40.539
+Dans « Opérations », « Incidents » enregistre ce qui s'est mal passé, avec un statut, une gravité et un mode de détection.
+
+63
+00:06:44.297 --> 00:06:52.643
+Dans « Gouvernance », un classeur de constats regroupe ceux d'un test ou d'un audit, comme un test d'intrusion, et montre leur avancement.
+
+64
+00:06:56.417 --> 00:07:02.638
+Dans « Gestion des tiers », « Entités » liste les fournisseurs, les partenaires et les clients.
+
+65
+00:07:03.474 --> 00:07:06.665
+Chacun a une relation avec vous et peut être évalué.
+
+66
+00:07:10.426 --> 00:07:15.007
+Dans « Vie privée », « Traitements » est le registre des données personnelles.
+
+67
+00:07:15.908 --> 00:07:19.665
+Chaque ligne est un traitement, avec son statut et sa nature.
+
+68
+00:07:23.484 --> 00:07:27.075
+Comme tout est relié, l'application peut tout additionner.
+
+69
+00:07:27.929 --> 00:07:32.736
+Les analytiques lisent vos mesures, vos audits et vos risques, et en font des chiffres.
+
+70
+00:07:33.684 --> 00:07:37.034
+Ces chiffres alimentent aussi les rapports de la neuvième partie.
+
+71
+00:07:40.812 --> 00:07:49.465
+Le premier onglet affiche quatre chiffres : « Mesures actives », « Moyenne d'avancement », « Exigences non conformes » et « Scénarios de risque ».
+
+72
+00:07:50.329 --> 00:07:53.342
+En dessous, ce qui est urgent ou en retard.
+
+73
+00:07:57.174 --> 00:08:03.116
+Pour aller n'importe où, cliquez sur « Rechercher... », ou appuyez sur Contrôle et K.
+
+74
+00:08:03.116 --> 00:08:06.416
+Choisissez une page dans la liste, ou tapez son nom.
+
+75
+00:08:10.183 --> 00:08:15.264
+Si aucune page ne correspond, appuyez sur Entrée pour chercher dans tous les objets.
+
+76
+00:08:16.097 --> 00:08:24.598
+Avec les mots « restore test », l'application trouve notre mesure, sa preuve et une tâche : les liens de la carte, en une liste.
+
+77
+00:08:28.383 --> 00:08:29.666
+Voilà la carte.
+
+78
+00:08:30.516 --> 00:08:39.769
+Les bibliothèques alimentent les audits et les analyses de risque, les mesures appliquées répondent aux deux, les preuves les démontrent, et les analytiques lisent le tout.
+
+79
+00:08:40.597 --> 00:08:45.504
+Une autre série, plus courte, montre CISO Assistant sur téléphone.
+
+80
+00:08:49.286 --> 00:08:56.201
+CISO Assistant réunit les exigences, les risques, les mesures et les preuves en un seul endroit, et les relie.
+
+81
+00:08:57.067 --> 00:09:00.699
+Une fois la carte en tête, chaque page trouve sa place.
+
+82
+00:09:01.504 --> 00:09:05.876
+Ensuite, deuxième partie : configurer votre organisation.

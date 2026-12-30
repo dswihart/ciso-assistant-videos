@@ -1,0 +1,261 @@
+WEBVTT
+
+1
+00:00:00.988 --> 00:00:03.858
+Make CISO Assistant fit your organization.
+
+2
+00:00:04.160 --> 00:00:08.473
+Part eleven: your data in Excel, every week by itself.
+
+3
+00:00:08.696 --> 00:00:18.063
+CISO Assistant is the one place where an organization keeps its security rules, risks, checks and proof, and sees what is still to do.
+
+4
+00:00:18.232 --> 00:00:21.766
+But a manager who never opens it does not see what is late.
+
+5
+00:00:21.938 --> 00:00:27.682
+After this video, the list comes to the manager every Monday, and nobody has to make it.
+
+6
+00:00:30.795 --> 00:00:41.910
+At Acme Demo, the manager wants the late controls every Monday: the security measures whose planned date, the ETA, has passed and that are not active yet.
+
+7
+00:00:42.101 --> 00:00:45.641
+So somebody filters this list by hand and mails it.
+
+8
+00:00:45.832 --> 00:00:47.236
+Today there are ten.
+
+9
+00:00:50.330 --> 00:00:58.434
+This is what we build: the same ten controls in an Excel file, made every Monday at seven and waiting in a shared folder.
+
+10
+00:00:58.651 --> 00:01:02.708
+For a list you need only once, the export button is enough.
+
+11
+00:01:05.831 --> 00:01:16.847
+You need an administrator in CISO Assistant, where the free edition is enough; n8n, a tool that does small jobs in a row; and a shared folder for the file.
+
+12
+00:01:17.009 --> 00:01:22.393
+Your IT team can prepare the last two, and set n8n to your time zone.
+
+13
+00:01:25.539 --> 00:01:32.856
+In CISO Assistant, as administrator, open Users under Organization and add an account for this report.
+
+14
+00:01:33.072 --> 00:01:38.319
+The group Acme Demo - Reader sees these controls, but cannot change them.
+
+15
+00:01:38.499 --> 00:01:41.537
+Leave Can use personal access tokens ticked.
+
+16
+00:01:41.725 --> 00:01:44.443
+Save, and give the account a password.
+
+17
+00:01:47.581 --> 00:01:49.138
+Sign in with this account.
+
+18
+00:01:49.348 --> 00:01:53.351
+Under My profile, Settings, click Generate new token.
+
+19
+00:01:53.575 --> 00:01:57.880
+A token is a password for a program, here for n8n.
+
+20
+00:01:58.014 --> 00:02:02.079
+Type a name and the number of days it is valid, and confirm.
+
+21
+00:02:02.301 --> 00:02:06.388
+It is shown once: keep that window open until we paste it.
+
+22
+00:02:09.511 --> 00:02:12.467
+In a second tab, we open n8n.
+
+23
+00:02:12.627 --> 00:02:17.630
+Click Build a workflow: a chain of boxes, where each box does one job.
+
+24
+00:02:17.784 --> 00:02:20.384
+Click the plus and choose Schedule Trigger.
+
+25
+00:02:20.591 --> 00:02:27.112
+This box is the alarm clock: choose Weeks, then Monday instead of Sunday, and 7 am.
+
+26
+00:02:30.281 --> 00:02:32.926
+Close the box and click the plus after it.
+
+27
+00:02:33.169 --> 00:02:37.778
+Add HTTP Request, which asks another program for data.
+
+28
+00:02:37.917 --> 00:02:43.630
+In URL, type the address of your CISO Assistant, then the ending in large letters.
+
+29
+00:02:43.832 --> 00:02:48.347
+For Authentication, choose Generic Credential Type, then Header Auth.
+
+30
+00:02:51.525 --> 00:02:53.378
+Click Connect to Header Auth.
+
+31
+00:02:53.571 --> 00:02:55.918
+In Name, type Authorization.
+
+32
+00:02:56.111 --> 00:03:01.015
+In Value, type the word Token, a space, and paste your token.
+
+33
+00:03:01.254 --> 00:03:02.673
+It is hidden at once.
+
+34
+00:03:02.862 --> 00:03:03.951
+Click Save.
+
+35
+00:03:04.120 --> 00:03:10.038
+People who manage n8n can use it: one more reason for an account that only reads.
+
+36
+00:03:13.123 --> 00:03:20.170
+Click Execute step: everything arrives as one big block, but Excel needs one line for each control.
+
+37
+00:03:20.330 --> 00:03:29.358
+So add the box Split Out, drag results from the left into its field, and execute it too: nineteen items, all the controls.
+
+38
+00:03:32.443 --> 00:03:35.211
+To find the late ones, add the box Filter.
+
+39
+00:03:35.388 --> 00:03:40.794
+Drag eta into the first field, and choose Date &amp; Time, is before.
+
+40
+00:03:40.977 --> 00:03:46.381
+Switch the field below to Expression and type the large text: it means today.
+
+41
+00:03:46.536 --> 00:03:52.627
+Turn on Convert types where required, so that n8n reads eta as a date.
+
+42
+00:03:55.733 --> 00:03:59.007
+An active control is done, whatever its date.
+
+43
+00:03:59.200 --> 00:04:06.066
+Click Add condition, drag status into it, choose String, is not equal to, and type active.
+
+44
+00:04:06.279 --> 00:04:09.662
+Click Execute step: ten controls are kept.
+
+45
+00:04:12.773 --> 00:04:15.435
+The manager needs only three columns.
+
+46
+00:04:15.607 --> 00:04:25.581
+Add the box Edit Fields, drag name, status and eta into it, and type clear titles: Control, Status and Due date.
+
+47
+00:04:25.768 --> 00:04:28.109
+Execute it: you see the table.
+
+48
+00:04:31.239 --> 00:04:36.768
+Add Convert to File with the choice Convert to XLSX: it makes the Excel file.
+
+49
+00:04:36.957 --> 00:04:39.736
+Add Read/Write Files from Disk.
+
+50
+00:04:39.922 --> 00:04:45.936
+Under Operation, choose Write File to Disk, and type the shared folder and a file name.
+
+51
+00:04:46.170 --> 00:04:49.170
+Execute the step: the file is saved.
+
+52
+00:04:52.282 --> 00:04:54.402
+All boxes have a green check.
+
+53
+00:04:54.587 --> 00:05:01.443
+Click Publish at the top right, and confirm: n8n now starts the chain every Monday at seven.
+
+54
+00:05:01.694 --> 00:05:02.927
+Leave yours like that.
+
+55
+00:05:03.124 --> 00:05:09.361
+Only for this video, we set the first box to today, in a few minutes, and publish again.
+
+56
+00:05:12.561 --> 00:05:15.190
+The tab Executions lists all runs.
+
+57
+00:05:15.367 --> 00:05:17.597
+The note shows the time we chose.
+
+58
+00:05:17.759 --> 00:05:22.730
+The newest run started in that minute, and it succeeded: nobody clicked.
+
+59
+00:05:22.911 --> 00:05:25.581
+Those with a small flask are our tests.
+
+60
+00:05:28.688 --> 00:05:34.781
+We open the file in Excel and widen the columns: the same ten controls as at the start.
+
+61
+00:05:34.954 --> 00:05:40.492
+The words to_do and in_progress mean To do and In progress.
+
+62
+00:05:40.683 --> 00:05:47.249
+Nobody makes this list by hand anymore: on Monday, the team can talk about who helps with what is late.
+
+63
+00:05:50.356 --> 00:05:55.294
+One last tip: when the token ends, the old file simply stays there.
+
+64
+00:05:55.472 --> 00:05:59.452
+So put the end date in your calendar, and look at the date of the file.
+
+65
+00:05:59.629 --> 00:06:04.955
+This was the last part of the series: CISO Assistant now fits your organization.

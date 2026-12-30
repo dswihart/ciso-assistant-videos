@@ -1,0 +1,385 @@
+WEBVTT
+
+1
+00:00:01.002 --> 00:00:03.117
+CISO Assistant explained.
+
+2
+00:00:03.320 --> 00:00:05.850
+Part five: day-to-day work.
+
+3
+00:00:06.028 --> 00:00:14.173
+After this video you can keep your controls alive week after week, with owners, proof, recurring tasks and follow-up.
+
+4
+00:00:17.297 --> 00:00:20.949
+A control only protects you while somebody keeps it alive.
+
+5
+00:00:21.152 --> 00:00:23.852
+We follow a made-up team at Acme Demo.
+
+6
+00:00:23.991 --> 00:00:28.283
+In the menu on the left, click Operations, then Applied controls.
+
+7
+00:00:31.420 --> 00:00:36.310
+An applied control is a security measure your organization really runs.
+
+8
+00:00:36.504 --> 00:00:42.671
+Each row shows its priority, status, category and ETA, the target date.
+
+9
+00:00:42.855 --> 00:00:44.397
+Click a row to open it.
+
+10
+00:00:47.509 --> 00:00:51.752
+Reference control is the catalog entry this control was built from.
+
+11
+00:00:51.993 --> 00:00:58.169
+Category says what kind of measure it is, Status how far it is, and Effort how heavy it is.
+
+12
+00:01:01.282 --> 00:01:04.577
+The tabs on the left show what the control is linked to.
+
+13
+00:01:04.689 --> 00:01:07.111
+Evidences are the proof that it works.
+
+14
+00:01:07.304 --> 00:01:09.296
+Tasks are the recurring work.
+
+15
+00:01:09.466 --> 00:01:14.550
+Requirement assessments and Risk scenarios are the audits and risks it serves.
+
+16
+00:01:17.627 --> 00:01:25.886
+Back on the list, the buttons on the right add a control, export the list and open other views, such as a board and analytics.
+
+17
+00:01:29.005 --> 00:01:32.428
+The team wants a restore drill for the store database.
+
+18
+00:01:32.620 --> 00:01:33.896
+Click the add button.
+
+19
+00:01:34.134 --> 00:01:42.730
+Give the control a name, a Domain and a Category: policy, process, procedure, technical or physical.
+
+20
+00:01:45.841 --> 00:01:48.921
+Assigned to names the owner, here Taylor Demo.
+
+21
+00:01:49.101 --> 00:01:50.845
+Status starts at To do.
+
+22
+00:01:51.004 --> 00:01:54.402
+ETA is the day the control should be in place.
+
+23
+00:01:54.608 --> 00:01:58.177
+An owner and a date make a control somebody will chase.
+
+24
+00:02:01.347 --> 00:02:10.396
+Further down, Cost holds the build cost, paid once, and the run cost, paid every year, in money and in people-days.
+
+25
+00:02:10.603 --> 00:02:14.774
+Here the drill costs twelve hundred euros and six people-days a year.
+
+26
+00:02:14.975 --> 00:02:16.048
+Click Save.
+
+27
+00:02:19.136 --> 00:02:24.031
+On the board, each column is a status and each card is a control.
+
+28
+00:02:24.227 --> 00:02:27.841
+A red triangle marks a control past its ETA.
+
+29
+00:02:27.960 --> 00:02:30.131
+More columns follow on the right.
+
+30
+00:02:30.306 --> 00:02:32.950
+The new drill is the last card of To do.
+
+31
+00:02:36.038 --> 00:02:39.476
+When work starts, open the control and click Edit.
+
+32
+00:02:39.670 --> 00:02:43.100
+Change Status to In progress, then click Save.
+
+33
+00:02:43.376 --> 00:02:46.680
+Progress, just below, takes a percentage.
+
+34
+00:02:49.774 --> 00:02:53.492
+Back on the board, the card has moved to In progress.
+
+35
+00:02:53.685 --> 00:02:58.590
+Everyone sees the same picture, so the weekly meeting needs no spreadsheet.
+
+36
+00:03:01.716 --> 00:03:08.339
+Analytics sums up all controls in charts: by status, by priority and by category.
+
+37
+00:03:08.515 --> 00:03:12.202
+Look at it before a review, to see where the work stands.
+
+38
+00:03:15.326 --> 00:03:20.939
+Policies, under Governance, lists the applied controls of the category policy.
+
+39
+00:03:21.166 --> 00:03:27.895
+They have the same status, owner and ETA, so a policy is followed like any other control.
+
+40
+00:03:31.012 --> 00:03:39.761
+Documents, under Operations, is the library of written texts: policies, procedures, charters and meeting minutes.
+
+41
+00:03:39.954 --> 00:03:42.595
+Each card shows its language and version.
+
+42
+00:03:45.748 --> 00:03:50.903
+This is the Backup and Recovery Policy, the rule behind our restore drill.
+
+43
+00:03:51.067 --> 00:03:54.859
+The header shows its type, its domain and its version.
+
+44
+00:03:55.071 --> 00:03:58.140
+Export PDF gives you a copy to share.
+
+45
+00:04:01.251 --> 00:04:07.893
+Evidences, under Compliance, are the proofs: reports, logs, screenshots.
+
+46
+00:04:08.086 --> 00:04:13.548
+Status tells if a proof is a draft, in review, approved or expired.
+
+47
+00:04:13.713 --> 00:04:16.152
+An expired proof must be renewed.
+
+48
+00:04:19.292 --> 00:04:20.722
+Open an evidence.
+
+49
+00:04:20.905 --> 00:04:25.508
+Every new file is a revision, so the older report stays available.
+
+50
+00:04:25.677 --> 00:04:30.323
+The other tabs show the controls, audits and tasks that use this proof.
+
+51
+00:04:33.406 --> 00:04:34.930
+Now proof for the drill.
+
+52
+00:04:35.104 --> 00:04:39.975
+On the control, click the Evidences tab, then the add button on the right.
+
+53
+00:04:40.141 --> 00:04:45.591
+Give the evidence a name, the report as a file or a link, and an expiry date.
+
+54
+00:04:48.678 --> 00:04:54.979
+The report now sits on the Evidences tab of the control, as a draft until somebody reviews it.
+
+55
+00:04:55.160 --> 00:05:00.321
+The same evidence can also be linked to an audit requirement, so you file it once.
+
+56
+00:05:03.436 --> 00:05:07.699
+Tasks, under Operations, are the work behind the controls.
+
+57
+00:05:07.851 --> 00:05:13.100
+A task is done once, or it is recurrent and comes back at its frequency.
+
+58
+00:05:13.301 --> 00:05:16.275
+The list shows the last and the next occurrence.
+
+59
+00:05:19.405 --> 00:05:21.404
+Add a task for the monthly drill.
+
+60
+00:05:21.565 --> 00:05:24.136
+Assigned to is the person who gets the work.
+
+61
+00:05:24.333 --> 00:05:30.054
+Tick Recurrent, then under Schedule set the start date and the rhythm: each one month.
+
+62
+00:05:33.172 --> 00:05:36.624
+Open More and choose the drill under Applied controls.
+
+63
+00:05:36.807 --> 00:05:43.725
+This link shows the task on the page of the control, and the control plan shows which control each task serves.
+
+64
+00:05:43.961 --> 00:05:44.991
+Click Save.
+
+65
+00:05:48.079 --> 00:05:56.861
+The task page shows the next occurrence and, below it, the history as coloured squares: pending, completed or overdue.
+
+66
+00:05:57.025 --> 00:05:59.786
+Click the eye to open the occurrence that is due.
+
+67
+00:06:02.853 --> 00:06:06.441
+When the drill is done, click Completed under Status.
+
+68
+00:06:06.635 --> 00:06:10.801
+It is saved at once, and the next occurrence is already waiting.
+
+69
+00:06:13.951 --> 00:06:20.908
+Control Plan, under Operations, puts every recurring task on a timeline, one column per month.
+
+70
+00:06:21.171 --> 00:06:25.687
+Green is completed, red is overdue, blue is still to come.
+
+71
+00:06:25.885 --> 00:06:28.202
+The drill shows this month as done.
+
+72
+00:06:31.296 --> 00:06:32.894
+Open the new evidence.
+
+73
+00:06:33.065 --> 00:06:39.656
+Expiry date is the day this proof becomes too old: after it, the evidence shows as expired.
+
+74
+00:06:39.843 --> 00:06:44.666
+Once the report is reviewed, click Edit and set Status to Approved.
+
+75
+00:06:47.786 --> 00:06:56.540
+Calendar gathers every date in one place: controls, tasks, audits, findings, exceptions and contracts.
+
+76
+00:06:56.714 --> 00:06:59.357
+Coloured dots mark the days with something due.
+
+77
+00:07:02.432 --> 00:07:06.896
+Problems found along the way go to Findings binders, under Governance.
+
+78
+00:07:07.083 --> 00:07:11.257
+A binder groups the findings of one audit, test or review.
+
+79
+00:07:11.430 --> 00:07:15.560
+Its summary counts them and shows their severity and progress.
+
+80
+00:07:18.701 --> 00:07:21.772
+Each finding has a severity and a status.
+
+81
+00:07:21.969 --> 00:07:26.759
+Next to it is the applied control that fixes it, with its own status.
+
+82
+00:07:26.961 --> 00:07:31.956
+Once that control is in place, you set the finding to Resolved or Closed.
+
+83
+00:07:35.072 --> 00:07:39.292
+An exception is an agreed break from a rule, for a limited time.
+
+84
+00:07:39.510 --> 00:07:44.201
+It goes from draft to in review to approved, and it has an expiration date.
+
+85
+00:07:44.382 --> 00:07:50.252
+An expired one, like this shared account, needs a decision: fix it or renew it.
+
+86
+00:07:53.415 --> 00:07:54.894
+Open the exception.
+
+87
+00:07:55.099 --> 00:07:57.676
+Approver is the person who accepted it.
+
+88
+00:07:57.876 --> 00:08:05.179
+The tabs on the left link it to the applied controls, assets, requirements and risk scenarios it touches.
+
+89
+00:08:08.340 --> 00:08:12.631
+Finally, Assignments, under Overview, is your own list.
+
+90
+00:08:12.826 --> 00:08:15.459
+Taylor Demo finds the restore drill here.
+
+91
+00:08:15.650 --> 00:08:20.814
+With the drill done and its proof approved, the team has set the control to Active.
+
+92
+00:08:23.936 --> 00:08:30.114
+Just below, Tasks lists the work assigned to you, with the next occurrence of each recurring task.
+
+93
+00:08:30.311 --> 00:08:32.262
+Start your week on this page.
+
+94
+00:08:35.343 --> 00:08:46.069
+That is day-to-day work: controls with an owner and a date, proof that stays fresh, tasks that come back, and findings and exceptions that get closed.
+
+95
+00:08:46.261 --> 00:08:50.295
+Each piece links to the others, so nothing is tracked twice.
+
+96
+00:08:50.490 --> 00:08:54.684
+Next, part six: incidents and vulnerabilities.

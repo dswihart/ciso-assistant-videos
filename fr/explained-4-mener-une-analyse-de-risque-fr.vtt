@@ -1,0 +1,349 @@
+WEBVTT
+
+1
+00:00:00.937 --> 00:00:02.887
+CISO Assistant expliqué.
+
+2
+00:00:03.733 --> 00:00:07.015
+Quatrième partie : mener une analyse de risque.
+
+3
+00:00:07.877 --> 00:00:17.029
+Après cette vidéo, vous saurez décrire vos actifs, coter un scénario de risque sur une matrice, décider de son traitement et montrer le résultat.
+
+4
+00:00:20.791 --> 00:00:24.061
+Une analyse de risque commence par ce que vous protégez.
+
+5
+00:00:24.886 --> 00:00:30.192
+Dans le menu à gauche, ouvrez « Gestion des actifs », puis « Actifs ».
+
+6
+00:00:31.056 --> 00:00:32.910
+Chaque ligne est un actif.
+
+7
+00:00:36.683 --> 00:00:38.860
+Ouvrez Production line control.
+
+8
+00:00:39.722 --> 00:00:44.218
+Son type est « Primaire » : une activité métier qui crée de la valeur.
+
+9
+00:00:45.154 --> 00:00:48.450
+Les actifs de support sont les systèmes dont elle dépend.
+
+10
+00:00:52.188 --> 00:00:58.590
+« Dépend de » liste ses actifs de support : les automates, un cluster et le serveur SCADA.
+
+11
+00:00:59.422 --> 00:01:01.974
+Un risque sur l'un d'eux menace l'activité.
+
+12
+00:01:05.774 --> 00:01:15.039
+À droite, « Cibles de sécurité » indique le besoin de l'actif en intégrité, disponibilité et sûreté : ici quatre pour chacune.
+
+13
+00:01:18.767 --> 00:01:24.322
+Un bilan d'impact pose une autre question : un arrêt devient-il plus grave quand le temps passe ?
+
+14
+00:01:25.162 --> 00:01:28.000
+Celui-ci couvre la ligne d'assemblage de Brno.
+
+15
+00:01:28.849 --> 00:01:31.117
+Cliquez sur « Impact dans le temps ».
+
+16
+00:01:34.882 --> 00:01:39.309
+Pour chaque actif, le tableau montre l'impact, d'une heure à sept jours.
+
+17
+00:01:40.263 --> 00:01:45.131
+Pour Production line control, l'impact financier est critique après trois jours.
+
+18
+00:01:46.109 --> 00:01:48.061
+Ces chiffres appuient vos cotations.
+
+19
+00:01:51.839 --> 00:01:54.836
+Une matrice de risque est votre échelle de cotation.
+
+20
+00:01:55.640 --> 00:01:59.445
+« Matrices de risque » se trouve dans la section « Catalogue ».
+
+21
+00:02:00.339 --> 00:02:03.138
+Cliquez sur l'œil de la matrice cinq par cinq.
+
+22
+00:02:07.112 --> 00:02:11.313
+Chaque ligne est une vraisemblance, chaque colonne une conséquence.
+
+23
+00:02:12.117 --> 00:02:18.731
+La couleur d'une case est le niveau de risque du couple : probable et critique, par exemple, donne du rouge.
+
+24
+00:02:22.487 --> 00:02:30.358
+Sous la grille, « Niveaux de risque » explique les couleurs, de très faible à très élevé, et dit quels niveaux sont acceptables.
+
+25
+00:02:34.114 --> 00:02:37.966
+Ouvrez maintenant « Risque », puis « Analyses de risque ».
+
+26
+00:02:38.805 --> 00:02:42.753
+Une analyse de risque regroupe les scénarios de risque d'un périmètre.
+
+27
+00:02:43.653 --> 00:02:45.572
+Cliquez sur le bouton d'ajout.
+
+28
+00:02:49.320 --> 00:02:56.443
+Donnez un nom à l'analyse, choisissez son domaine, puis son périmètre : ici l'usine d'assemblage de Brno.
+
+29
+00:02:57.345 --> 00:03:00.021
+Le périmètre dit ce que l'analyse couvre.
+
+30
+00:03:03.818 --> 00:03:06.664
+Choisissez ensuite « Matrice de risque ».
+
+31
+00:03:07.502 --> 00:03:09.996
+Tous les scénarios seront cotés avec elle.
+
+32
+00:03:10.833 --> 00:03:19.919
+Juste en dessous, « Tolérance au risque » est facultative : si vous la réglez, la colonne « Tolérable » vérifie chaque scénario.
+
+33
+00:03:20.752 --> 00:03:23.091
+Puis cliquez sur « Enregistrer ».
+
+34
+00:03:26.878 --> 00:03:29.802
+La nouvelle analyse s'ouvre, encore vide.
+
+35
+00:03:30.630 --> 00:03:33.982
+Un scénario décrit une façon dont les choses tournent mal.
+
+36
+00:03:34.926 --> 00:03:39.398
+Cliquez sur « Ajouter un scénario de risque », nommez-le et enregistrez.
+
+37
+00:03:43.161 --> 00:03:46.647
+Le scénario apparaît comme une ligne, encore sans niveau.
+
+38
+00:03:47.504 --> 00:03:50.723
+Cliquez sur le crayon au bout de la ligne pour le décrire.
+
+39
+00:03:54.572 --> 00:03:56.120
+Le formulaire s'ouvre.
+
+40
+00:03:57.067 --> 00:04:02.221
+« Actifs » dit ce qui est touché : la ligne de production et son serveur SCADA.
+
+41
+00:04:03.072 --> 00:04:07.331
+« Menaces » dit comment : un rançongiciel, du catalogue.
+
+42
+00:04:11.138 --> 00:04:18.253
+Sous « Risque actuel », « Mesures existantes » liste ce qui vous protège déjà : un test de restauration.
+
+43
+00:04:19.087 --> 00:04:22.475
+Cotez le risque d'aujourd'hui : probable et critique.
+
+44
+00:04:23.307 --> 00:04:25.365
+La matrice répond : élevé.
+
+45
+00:04:29.176 --> 00:04:31.480
+Un risque élevé demande une décision.
+
+46
+00:04:32.276 --> 00:04:39.016
+« Décision de traitement », en haut, dit si le risque est atténué, accepté, évité ou transféré.
+
+47
+00:04:39.849 --> 00:04:43.427
+Nous choisissons de l'atténuer, donc d'ajouter des mesures.
+
+48
+00:04:47.251 --> 00:04:55.275
+Sous « Risque résiduel », « Mesures additionnelles » regroupe les mesures prévues : cloisonnement du réseau et gestion des changements.
+
+49
+00:04:56.126 --> 00:05:00.055
+Cotez le risque une fois ces mesures en place : il tombe à faible.
+
+50
+00:05:00.889 --> 00:05:02.933
+Cliquez sur « Enregistrer ».
+
+51
+00:05:06.689 --> 00:05:17.182
+Dans l'analyse, une ligne dit tout : la menace, les mesures existantes, le niveau actuel en rouge, les mesures additionnelles, le niveau résiduel en vert.
+
+52
+00:05:21.017 --> 00:05:24.423
+Cliquez sur « Plan d'action », en haut de l'analyse.
+
+53
+00:05:25.321 --> 00:05:31.417
+Les deux mesures additionnelles y figurent avec leur statut, leur progression et leur date cible, « ETA ».
+
+54
+00:05:32.245 --> 00:05:34.480
+C'est la liste de tâches de l'analyse.
+
+55
+00:05:38.244 --> 00:05:42.504
+De retour dans l'analyse, cliquez sur « Trajectoire des risques ».
+
+56
+00:05:43.367 --> 00:05:49.111
+Sur « Risque actuel », notre scénario est sur une case rouge : probable et critique.
+
+57
+00:05:52.871 --> 00:05:55.363
+Cliquez sur « Risque résiduel ».
+
+58
+00:05:56.296 --> 00:06:01.175
+Le même scénario est passé sur une case verte : voilà l'apport des mesures prévues.
+
+59
+00:06:04.941 --> 00:06:09.494
+Une vraie analyse contient de nombreux scénarios : celle-ci en compte neuf.
+
+60
+00:06:10.345 --> 00:06:16.075
+Trois boutons la résument : « Plan d'action », « Analytiques » et « Trajectoire des risques ».
+
+61
+00:06:16.911 --> 00:06:18.725
+Cliquez sur « Analytiques ».
+
+62
+00:06:22.697 --> 00:06:29.234
+« Répartition des traitements » montre comment les neuf risques sont traités : huit atténués, un accepté.
+
+63
+00:06:30.075 --> 00:06:33.835
+Le graphique à sa gauche répartit les scénarios par menace.
+
+64
+00:06:37.566 --> 00:06:45.169
+« Actifs à risque » compte les scénarios qui touchent chaque actif : la vitrine de la boutique en ligne arrive en tête, avec trois.
+
+65
+00:06:46.056 --> 00:06:50.057
+« Force des connaissances » montre la fiabilité de vos cotations.
+
+66
+00:06:53.788 --> 00:06:59.496
+Sur l'analyse complète, « Trajectoire des risques » montre les neuf scénarios sur une seule grille.
+
+67
+00:07:00.399 --> 00:07:02.300
+Huit d'entre eux vont vers le vert.
+
+68
+00:07:06.094 --> 00:07:11.900
+Certains risques ne méritent pas d'être réduits davantage : une personne habilitée doit les accepter.
+
+69
+00:07:12.797 --> 00:07:21.310
+Une acceptation de risque, dans « Gouvernance », nomme les scénarios, un « Approbateur » et une « Date d'expiration ».
+
+70
+00:07:22.132 --> 00:07:26.571
+« Soumettre » l'envoie à l'approbateur, qui l'accepte ou la rejette.
+
+71
+00:07:30.369 --> 00:07:33.031
+L'application propose deux autres méthodes.
+
+72
+00:07:34.010 --> 00:07:36.435
+EBIOS RM vous guide en cinq ateliers.
+
+73
+00:07:37.308 --> 00:07:43.350
+Les trois premiers fixent le cadre, nomment les sources de risque et construisent des scénarios stratégiques.
+
+74
+00:07:47.144 --> 00:07:51.278
+L'atelier quatre détaille les chemins d'attaque en scénarios opérationnels.
+
+75
+00:07:52.227 --> 00:07:55.668
+L'atelier cinq génère une analyse de risque comme la nôtre.
+
+76
+00:07:56.635 --> 00:07:59.276
+Une coche marque chaque activité terminée.
+
+77
+00:08:03.072 --> 00:08:08.914
+Les études CRQ, pour quantification du risque cyber, sont la méthode quantitative.
+
+78
+00:08:09.844 --> 00:08:13.829
+Chaque scénario reçoit une probabilité et une fourchette de pertes.
+
+79
+00:08:14.673 --> 00:08:27.460
+Une simulation donne la perte annuelle attendue, dans « ALE actuel » et « ALE résiduel » : pour le rançongiciel, 379 mille euros aujourd'hui, 72 mille après traitement.
+
+80
+00:08:31.198 --> 00:08:33.138
+Vous hésitez sur une cotation ?
+
+81
+00:08:33.925 --> 00:08:41.474
+« Assistant d'évaluation », dans la section « Risque », vous interroge sur l'attaquant, la faille et les dégâts pour l'entreprise.
+
+82
+00:08:42.324 --> 00:08:46.708
+Cochez « Ignorer » pour répondre aux questions techniques à la place.
+
+83
+00:08:50.445 --> 00:08:59.764
+En bas, les réponses deviennent une vraisemblance, une conséquence et un niveau de risque sur votre matrice : ici très probable, sérieux et moyen.
+
+84
+00:09:00.595 --> 00:09:03.060
+Un point de départ pour votre scénario.
+
+85
+00:09:06.858 --> 00:09:14.067
+Une analyse de risque relie les actifs, les menaces et les mesures, et cote chaque scénario avant et après traitement.
+
+86
+00:09:14.896 --> 00:09:19.988
+Les acceptations, les graphiques et les deux autres méthodes s'appuient sur les mêmes objets.
+
+87
+00:09:20.799 --> 00:09:24.542
+Ensuite, cinquième partie : le travail au quotidien.

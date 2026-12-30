@@ -1,0 +1,285 @@
+WEBVTT
+
+1
+00:00:00.941 --> 00:00:03.943
+Adapter CISO Assistant à votre organisation.
+
+2
+00:00:04.736 --> 00:00:09.103
+Cinquième partie : recevoir un rappel quand un travail est en retard.
+
+3
+00:00:10.012 --> 00:00:15.444
+CISO Assistant est l’endroit où une organisation note ce qui reste à faire pour sa sécurité.
+
+4
+00:00:16.291 --> 00:00:20.739
+Cela ne sert pas à grand-chose si une date passe sans que personne ne le remarque.
+
+5
+00:00:21.579 --> 00:00:26.351
+Après cette vidéo, l’application préviendra la personne qui peut agir.
+
+6
+00:00:30.108 --> 00:00:35.622
+Voici Acme Demo, notre entreprise fictive, dont les données sont surtout en anglais.
+
+7
+00:00:36.449 --> 00:00:41.708
+Dans le menu à gauche, sous « Opérations », Sam ouvre « Mesures appliquées ».
+
+8
+00:00:42.564 --> 00:00:47.576
+Une mesure appliquée est une tâche de sécurité que votre organisation fait ou prévoit.
+
+9
+00:00:48.425 --> 00:00:52.122
+Cette liste montre donc ce qui est fait et ce qui reste à faire.
+
+10
+00:00:55.949 --> 00:00:59.601
+Sam saisit le mot « comptes » dans la barre de recherche.
+
+11
+00:01:00.417 --> 00:01:04.833
+Des personnes ont quitté Acme Demo, et il faut fermer leurs anciens comptes.
+
+12
+00:01:05.678 --> 00:01:11.645
+La colonne « ETA » donne le jour où le travail devrait être fini : le 19 décembre.
+
+13
+00:01:12.563 --> 00:01:16.636
+Nous sommes le 28 décembre, et la tâche est toujours « En cours ».
+
+14
+00:01:17.666 --> 00:01:21.064
+Une personne qui est partie peut donc encore avoir un accès.
+
+15
+00:01:24.849 --> 00:01:27.311
+Faisons un saut à la fin de cette vidéo.
+
+16
+00:01:28.212 --> 00:01:32.408
+Voici la boîte de réception d’Alex, qui travaille avec Sam.
+
+17
+00:01:33.259 --> 00:01:39.085
+La première ligne dit que la mesure a expiré : le jour prévu est passé et le travail n’est pas fini.
+
+18
+00:01:39.911 --> 00:01:42.735
+Grâce à ce message, quelqu’un le sait.
+
+19
+00:01:43.584 --> 00:01:46.869
+Revenons maintenant au début, quand il n’existait pas.
+
+20
+00:01:50.619 --> 00:01:52.921
+Pourquoi personne n’a-t-il été prévenu ?
+
+21
+00:01:53.732 --> 00:01:56.443
+Regardez la colonne « Assigné à ».
+
+22
+00:01:57.297 --> 00:02:02.124
+Elle est vide : cette tâche n’a pas de responsable, personne ne s’en occupe.
+
+23
+00:02:02.946 --> 00:02:06.029
+Or l’application envoie son rappel au responsable.
+
+24
+00:02:06.868 --> 00:02:11.064
+Il lui faut donc deux choses : un responsable et une date « ETA ».
+
+25
+00:02:11.879 --> 00:02:14.453
+Ici, il manque le responsable.
+
+26
+00:02:18.214 --> 00:02:22.566
+Sam peut corriger cela en une minute, et l’édition gratuite suffit.
+
+27
+00:02:23.397 --> 00:02:27.763
+Au bout de la ligne, Sam clique sur le crayon pour modifier la tâche.
+
+28
+00:02:31.483 --> 00:02:32.981
+Un formulaire s’ouvre.
+
+29
+00:02:33.918 --> 00:02:36.527
+Sam descend jusqu’à « Assigné à ».
+
+30
+00:02:37.388 --> 00:02:44.304
+C’est Alex qui gère les comptes des utilisateurs : Sam saisit donc « Alex », et une liste s’ouvre en dessous.
+
+31
+00:02:45.132 --> 00:02:47.151
+Sam clique sur Alex Rivera.
+
+32
+00:02:50.911 --> 00:02:56.235
+La tâche a maintenant un responsable et, un peu plus bas, se trouve la date « ETA ».
+
+33
+00:02:57.047 --> 00:02:59.907
+Ce sont les deux choses dont l’application a besoin.
+
+34
+00:03:00.749 --> 00:03:02.608
+Sam ne change pas la date.
+
+35
+00:03:03.452 --> 00:03:08.110
+Le travail est vraiment en retard, et une nouvelle date ne ferait que le cacher.
+
+36
+00:03:11.903 --> 00:03:15.730
+En bas du formulaire, Sam clique sur « Enregistrer ».
+
+37
+00:03:16.562 --> 00:03:20.337
+À partir de ce moment, l’application sait qui prévenir.
+
+38
+00:03:24.138 --> 00:03:26.658
+Nous regardons maintenant l’écran d’Alex.
+
+39
+00:03:27.498 --> 00:03:31.891
+En haut, la cloche affiche un 1 en rouge : il y a un nouveau message.
+
+40
+00:03:32.718 --> 00:03:35.396
+Sam n’a pas eu besoin d’appeler ni d’écrire.
+
+41
+00:03:36.291 --> 00:03:38.322
+Alex clique sur la cloche.
+
+42
+00:03:42.049 --> 00:03:44.916
+La page « Notifications » s’ouvre.
+
+43
+00:03:45.804 --> 00:03:47.553
+C’est la boîte de réception.
+
+44
+00:03:48.390 --> 00:03:53.530
+Le message dit que la mesure a été attribuée à Alex : c’est désormais sa tâche.
+
+45
+00:03:54.326 --> 00:03:57.233
+Il ne dit pas encore que le travail est en retard.
+
+46
+00:03:58.162 --> 00:04:03.553
+L’application cherche les retards tôt chaque matin : ce message-là arrive donc le lendemain.
+
+47
+00:04:07.268 --> 00:04:11.928
+D’ici là, un administrateur peut vérifier que ce rappel est activé.
+
+48
+00:04:12.756 --> 00:04:14.952
+Ici, c’est aussi Alex.
+
+49
+00:04:15.770 --> 00:04:23.323
+Dans le menu à gauche, Alex ouvre « Extra », puis « Paramètres », et clique sur l’onglet « Notifications ».
+
+50
+00:04:27.087 --> 00:04:29.984
+Alex descend jusqu’à « Mesures expirées ».
+
+51
+00:04:30.853 --> 00:04:36.442
+L’interrupteur « Dans l'application » concerne la boîte de réception derrière la cloche.
+
+52
+00:04:37.261 --> 00:04:39.185
+Il est activé dès le départ.
+
+53
+00:04:40.117 --> 00:04:45.851
+Si le vôtre ne l’est pas, un clic l’active pour tout le monde, et vous n’avez pas besoin d’enregistrer.
+
+54
+00:04:46.730 --> 00:04:53.770
+Il y a aussi « E-mail », mais il faut un serveur de messagerie, installé par la personne qui gère votre serveur.
+
+55
+00:04:57.583 --> 00:05:01.746
+Voici la boîte de réception d’Alex après la vérification du matin.
+
+56
+00:05:02.575 --> 00:05:07.100
+Pour cette vidéo, nous l’avons lancée à la main, pour ne pas attendre une nuit.
+
+57
+00:05:07.939 --> 00:05:11.810
+Le message du début est maintenant là : la mesure a expiré.
+
+58
+00:05:12.643 --> 00:05:14.564
+Alex clique sur cette ligne.
+
+59
+00:05:18.324 --> 00:05:22.013
+La tâche s’ouvre directement : Alex n’a rien à chercher.
+
+60
+00:05:22.871 --> 00:05:26.997
+Alex ferme alors les anciens comptes, dans le programme où ils sont gérés.
+
+61
+00:05:27.828 --> 00:05:31.489
+Puis Alex revient sur cette page et clique sur « Modifier ».
+
+62
+00:05:35.213 --> 00:05:39.113
+Dans le champ « Statut », Alex choisit « Actif ».
+
+63
+00:05:39.977 --> 00:05:44.282
+Pour une mesure, cela veut dire qu’elle est en place : le travail est fait.
+
+64
+00:05:45.158 --> 00:05:52.092
+Alex clique sur « Enregistrer », et le rappel disparaîtra de lui-même à la vérification du lendemain matin.
+
+65
+00:05:55.870 --> 00:06:00.269
+Les anciens comptes sont fermés, parce que la bonne personne a été prévenue.
+
+66
+00:06:01.097 --> 00:06:05.820
+Mais regardez les autres tâches de la liste : « Assigné à » est encore vide.
+
+67
+00:06:06.661 --> 00:06:09.995
+Si l’une d’elles est en retard, personne ne l’apprend.
+
+68
+00:06:10.825 --> 00:06:15.005
+Donnez donc à chaque tâche ouverte un responsable et une date « ETA ».
+
+69
+00:06:15.819 --> 00:06:20.260
+L’application surveille alors les dates, et votre équipe peut faire le travail.
+
+70
+00:06:24.123 --> 00:06:32.814
+Quand une tâche a un responsable et une date ETA, un retard ne passe plus inaperçu : l’application prévient le responsable dès le lendemain matin.
+
+71
+00:06:33.660 --> 00:06:38.075
+Prochaine étape, la sixième partie : utiliser vos propres mots.

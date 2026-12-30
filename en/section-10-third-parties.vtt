@@ -1,0 +1,337 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:03.230
+CISO Assistant, section by section.
+
+2
+00:00:04.350 --> 00:00:06.700
+Part ten: Third parties.
+
+3
+00:00:07.850 --> 00:00:10.690
+We're about to hand our servers to another company.
+
+4
+00:00:11.410 --> 00:00:13.540
+So how closely should we watch them?
+
+5
+00:00:15.540 --> 00:00:21.730
+CISO Assistant keeps your security rules, risks, checks and proof in one place.
+
+6
+00:00:22.490 --> 00:00:26.820
+But some of your risk sits outside, with the companies you depend on.
+
+7
+00:00:28.000 --> 00:00:31.970
+Today, Acme Demo takes on a new hosting company.
+
+8
+00:00:32.670 --> 00:00:35.640
+And we have to decide how critical it is.
+
+9
+00:00:37.040 --> 00:00:39.340
+This section has seven pages.
+
+10
+00:00:40.050 --> 00:00:42.530
+The picture you've just seen is Overview.
+
+11
+00:00:43.610 --> 00:00:49.220
+Entities are the companies, and Criticality is your own scale of importance.
+
+12
+00:00:50.470 --> 00:00:57.540
+Representatives, Solutions and Contracts say who you talk to, what you get, and what you've agreed.
+
+13
+00:00:58.840 --> 00:01:01.370
+Entity assessments are the questionnaires.
+
+14
+00:01:02.430 --> 00:01:05.930
+Contracts is off by default, behind a feature switch.
+
+15
+00:01:07.980 --> 00:01:09.150
+So who are they?
+
+16
+00:01:10.240 --> 00:01:14.130
+In CISO Assistant, every company is called an entity.
+
+17
+00:01:15.080 --> 00:01:19.530
+You record what it is to you, such as a supplier or a partner.
+
+18
+00:01:20.420 --> 00:01:21.910
+And you see its tier.
+
+19
+00:01:22.690 --> 00:01:24.290
+That's how critical it is.
+
+20
+00:01:25.740 --> 00:01:27.120
+What do they do for you?
+
+21
+00:01:28.070 --> 00:01:34.400
+That's a solution: a service that another company provides, such as managed hosting.
+
+22
+00:01:35.540 --> 00:01:37.830
+A solution has its own tier.
+
+23
+00:01:38.570 --> 00:01:41.180
+And it's linked to the assets that rely on it.
+
+24
+00:01:42.580 --> 00:01:44.400
+Then there's the paperwork.
+
+25
+00:01:45.210 --> 00:01:50.480
+A contract is the agreement behind a service, with its dates and its status.
+
+26
+00:01:51.400 --> 00:01:52.820
+We won't go deeper here.
+
+27
+00:01:53.740 --> 00:01:59.210
+If you'd like to see all of these pages in detail, watch part seven of the explained series.
+
+28
+00:02:00.610 --> 00:02:03.030
+And how do you check a supplier?
+
+29
+00:02:03.880 --> 00:02:05.620
+With an entity assessment.
+
+30
+00:02:06.410 --> 00:02:10.950
+You send a questionnaire, and it becomes a normal audit, with a score.
+
+31
+00:02:11.900 --> 00:02:17.320
+At the end, there's a verdict: approved, warning or blocker.
+
+32
+00:02:19.370 --> 00:02:22.390
+But a long questionnaire is a lot of work.
+
+33
+00:02:23.090 --> 00:02:24.850
+So who really needs one?
+
+34
+00:02:25.930 --> 00:02:27.840
+That's what the tier is for.
+
+35
+00:02:29.010 --> 00:02:34.060
+Criticality holds your own scale, from the most critical tier to the least.
+
+36
+00:02:35.050 --> 00:02:39.920
+An administrator can rename the tiers, add new ones, or change their order.
+
+37
+00:02:41.370 --> 00:02:44.190
+You could choose a tier by feeling.
+
+38
+00:02:44.890 --> 00:02:47.550
+But could you explain it a year later?
+
+39
+00:02:48.500 --> 00:02:50.090
+It's better to use a form.
+
+40
+00:02:51.220 --> 00:02:55.640
+On the right, Assessment forms lists the ones that can set a tier.
+
+41
+00:02:56.650 --> 00:02:59.010
+There aren't any yet, so let's get one.
+
+42
+00:03:00.460 --> 00:03:02.790
+The catalog has one ready.
+
+43
+00:03:03.740 --> 00:03:08.820
+In Libraries, we find Vendor tiering, and load it with a single click.
+
+44
+00:03:09.870 --> 00:03:12.280
+Use one form for the whole company.
+
+45
+00:03:13.120 --> 00:03:16.540
+That way, every supplier is measured in the same way.
+
+46
+00:03:18.590 --> 00:03:20.580
+Now for our hosting company.
+
+47
+00:03:21.390 --> 00:03:24.800
+We add it in Entities, and choose a domain.
+
+48
+00:03:25.910 --> 00:03:28.770
+Under Relationship, we pick Supplier.
+
+49
+00:03:29.860 --> 00:03:33.580
+It doesn't have a tier yet, because we haven't answered any questions.
+
+50
+00:03:34.980 --> 00:03:38.980
+And its own page says so too: no tier is set.
+
+51
+00:03:40.080 --> 00:03:41.990
+There are two ways to change that.
+
+52
+00:03:42.800 --> 00:03:46.280
+Force tier sets one by hand, without giving reasons.
+
+53
+00:03:47.190 --> 00:03:49.350
+Assess tier opens the form.
+
+54
+00:03:50.290 --> 00:03:53.200
+We want the reasons, so we choose the form.
+
+55
+00:03:54.600 --> 00:03:57.120
+The supplier is already filled in.
+
+56
+00:03:58.090 --> 00:03:59.700
+There are ten questions.
+
+57
+00:04:00.750 --> 00:04:02.290
+What do they do for us?
+
+58
+00:04:03.110 --> 00:04:05.140
+What happens if they go down?
+
+59
+00:04:06.150 --> 00:04:08.320
+How hard would it be to replace them?
+
+60
+00:04:09.410 --> 00:04:11.140
+What data do they see?
+
+61
+00:04:12.410 --> 00:04:15.380
+We answer from facts, such as the contract.
+
+62
+00:04:16.780 --> 00:04:20.660
+And while we answer, the form shows its working.
+
+63
+00:04:21.510 --> 00:04:23.980
+You can see which tier would come out.
+
+64
+00:04:24.830 --> 00:04:26.670
+Here, it's Important.
+
+65
+00:04:27.620 --> 00:04:30.200
+The rules are written in the form itself.
+
+66
+00:04:31.010 --> 00:04:33.170
+So it doesn't matter who fills it in.
+
+67
+00:04:34.670 --> 00:04:36.200
+We click Submit.
+
+68
+00:04:37.190 --> 00:04:39.650
+The line next to it says what happens now.
+
+69
+00:04:40.710 --> 00:04:46.030
+We're signed in as an administrator who may set tiers, so the result counts at once.
+
+70
+00:04:47.110 --> 00:04:50.310
+For anyone else, a reviewer decides first.
+
+71
+00:04:51.340 --> 00:04:53.610
+Until then, nothing changes.
+
+72
+00:04:55.060 --> 00:04:56.260
+And there it is.
+
+73
+00:04:56.960 --> 00:04:59.410
+The Tier card says Important.
+
+74
+00:05:00.270 --> 00:05:04.380
+It also shows the date, and the name of the form that decided it.
+
+75
+00:05:05.780 --> 00:05:08.220
+What if somebody asks about it next year?
+
+76
+00:05:09.240 --> 00:05:14.420
+The Tier history tab keeps the tier, where it came from, and who set it.
+
+77
+00:05:15.680 --> 00:05:19.600
+When you assess the supplier again, you simply get another line.
+
+78
+00:05:21.600 --> 00:05:24.290
+So, how closely should we watch them?
+
+79
+00:05:25.340 --> 00:05:29.660
+The list now gives the answer: this supplier is Important.
+
+80
+00:05:30.830 --> 00:05:37.200
+The next step is the questionnaire that fits, and part seven of the explained series shows that one.
+
+81
+00:05:38.500 --> 00:05:40.730
+You can't check everybody equally.
+
+82
+00:05:41.550 --> 00:05:44.440
+So look hardest where you depend the most.
+
+83
+00:05:45.940 --> 00:05:53.290
+That was the Third parties section: who you depend on, what they give you, and how closely to watch them.
+
+84
+00:05:54.550 --> 00:05:59.350
+Next comes part eleven, Privacy, where you keep track of personal data.

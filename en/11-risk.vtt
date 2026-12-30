@@ -1,0 +1,121 @@
+WEBVTT
+
+1
+00:00:00.998 --> 00:00:03.077
+CISO Assistant on your phone.
+
+2
+00:00:03.339 --> 00:00:05.255
+Part eleven: risk.
+
+3
+00:00:08.371 --> 00:00:11.094
+Open the menu and tap Risk.
+
+4
+00:00:11.255 --> 00:00:19.216
+It holds assessments, several kinds of risk study, the scenarios, a scoring assistant and vulnerabilities.
+
+5
+00:00:22.345 --> 00:00:27.182
+Risk scenarios lists the scenarios of every assessment in one place.
+
+6
+00:00:27.381 --> 00:00:30.015
+Each card shows the threat and the name.
+
+7
+00:00:30.170 --> 00:00:31.712
+Tap the eye to open one.
+
+8
+00:00:34.852 --> 00:00:40.826
+Inside a risk assessment, two more buttons are useful: Analytics and Risk trajectory.
+
+9
+00:00:41.029 --> 00:00:42.632
+Start with Analytics.
+
+10
+00:00:45.754 --> 00:00:47.615
+Scroll down for the charts.
+
+11
+00:00:47.814 --> 00:00:51.314
+Treatment distribution shows how the risks are handled.
+
+12
+00:00:51.528 --> 00:00:55.391
+Here, most risks are mitigated and a few are accepted.
+
+13
+00:00:58.518 --> 00:01:04.774
+Risk trajectory animates the scenarios on the matrix, from Current risk to Residual risk.
+
+14
+00:01:04.975 --> 00:01:07.752
+It shows where your planned controls move each one.
+
+15
+00:01:10.918 --> 00:01:13.627
+Vulnerabilities lists known weaknesses.
+
+16
+00:01:13.799 --> 00:01:18.921
+Each card shows a status and a severity, from information up to critical.
+
+17
+00:01:22.052 --> 00:01:23.962
+Tap the pencil to update one.
+
+18
+00:01:24.122 --> 00:01:26.735
+Here the Status is set to Exploitable.
+
+19
+00:01:26.901 --> 00:01:28.132
+Then tap Save.
+
+20
+00:01:31.350 --> 00:01:33.051
+Not sure how to rate a risk?
+
+21
+00:01:33.253 --> 00:01:39.171
+Open the Scoring assistant, pick a risk matrix, then answer the questions from the lists.
+
+22
+00:01:42.280 --> 00:01:48.436
+At the bottom, the assistant gives a probability, an impact and the resulting risk level.
+
+23
+00:01:48.620 --> 00:01:50.847
+Use them when you score your scenario.
+
+24
+00:01:53.921 --> 00:01:58.057
+EBIOS RM is a guided risk method in five workshops.
+
+25
+00:01:58.231 --> 00:02:01.147
+Open a study and follow the steps in order.
+
+26
+00:02:01.353 --> 00:02:03.176
+A tick marks what is done.
+
+27
+00:02:06.299 --> 00:02:09.158
+CRQ studies put a price on risk.
+
+28
+00:02:09.348 --> 00:02:16.136
+ALE is the yearly loss you can expect: today, after treatment, and the reduction between the two.
+
+29
+00:02:19.224 --> 00:02:24.065
+You have seen scenarios, vulnerabilities and the deeper risk studies.
+
+30
+00:02:24.244 --> 00:02:27.004
+Next, part twelve: compliance.

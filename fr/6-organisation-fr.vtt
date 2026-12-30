@@ -1,0 +1,105 @@
+WEBVTT
+
+1
+00:00:00.940 --> 00:00:03.524
+CISO Assistant sur votre téléphone.
+
+2
+00:00:04.339 --> 00:00:06.924
+Sixième partie : l'organisation.
+
+3
+00:00:10.698 --> 00:00:13.755
+Ouvrez le menu, puis « Organisation ».
+
+4
+00:00:14.578 --> 00:00:21.228
+On y trouve « Domaines », « Périmètres », « Utilisateurs », « Équipes » et « Groupes d'utilisateurs ».
+
+5
+00:00:25.021 --> 00:00:29.427
+Un domaine est un espace qui contient votre travail et contrôle qui peut le voir.
+
+6
+00:00:30.406 --> 00:00:32.778
+Touchez l'œil d'Acme Demo pour l'ouvrir.
+
+7
+00:00:36.609 --> 00:00:42.020
+Plus bas, des onglets : ses sous-domaines, périmètres, audits et plus.
+
+8
+00:00:42.828 --> 00:00:45.371
+Faites glisser les onglets pour tous les voir.
+
+9
+00:00:49.303 --> 00:00:54.757
+Un périmètre est un projet ou un champ dans un domaine, comme une usine ou une boutique en ligne.
+
+10
+00:00:55.583 --> 00:00:58.295
+Pour en ajouter un, touchez ce bouton.
+
+11
+00:01:02.038 --> 00:01:04.390
+Donnez un nom et choisissez le domaine.
+
+12
+00:01:05.263 --> 00:01:09.150
+Vous pouvez aussi indiquer un statut et un responsable par défaut.
+
+13
+00:01:09.989 --> 00:01:12.001
+Puis touchez « Enregistrer ».
+
+14
+00:01:15.765 --> 00:01:18.574
+Le nouveau périmètre est maintenant dans la liste.
+
+15
+00:01:19.450 --> 00:01:22.965
+Vous pouvez y rattacher des audits et des analyses de risque.
+
+16
+00:01:26.751 --> 00:01:30.313
+« Utilisateurs » liste les personnes qui ont un compte.
+
+17
+00:01:31.167 --> 00:01:34.891
+Chaque carte montre une adresse e-mail, un nom et des groupes.
+
+18
+00:01:38.612 --> 00:01:43.867
+Ouvrez un utilisateur pour vérifier si le compte est actif et à quels groupes il appartient.
+
+19
+00:01:44.690 --> 00:01:47.554
+Les groupes décident de ce qu'une personne peut faire.
+
+20
+00:01:51.382 --> 00:01:59.430
+Une équipe réunit des personnes qui travaillent ensemble, avec une adresse e-mail commune et, si vous voulez, un responsable et des membres.
+
+21
+00:02:03.349 --> 00:02:10.177
+Un groupe d'utilisateurs associe un domaine et un rôle : analyste, approbateur, lecteur, etc.
+
+22
+00:02:10.999 --> 00:02:13.508
+Touchez l'œil pour voir qui en fait partie.
+
+23
+00:02:17.280 --> 00:02:20.323
+La page du groupe montre son domaine et ses membres.
+
+24
+00:02:21.346 --> 00:02:25.412
+« Ajouter des membres » se trouve en haut, pour les administrateurs.
+
+25
+00:02:29.241 --> 00:02:35.426
+Voilà comment votre organisation est structurée : domaines, périmètres, personnes et groupes.
+
+26
+00:02:36.144 --> 00:02:39.349
+Ensuite, septième partie : le catalogue.

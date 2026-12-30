@@ -1,0 +1,329 @@
+WEBVTT
+
+1
+00:00:00.937 --> 00:00:02.887
+CISO Assistant expliqué.
+
+2
+00:00:03.743 --> 00:00:06.862
+Neuvième partie : mesurer et rendre compte.
+
+3
+00:00:07.703 --> 00:00:16.140
+Après cette vidéo, vous saurez préparer une revue de direction avec les analyses, métriques, tableaux de bord et exports de l'application.
+
+4
+00:00:19.866 --> 00:00:25.267
+La revue de direction du trimestre approche, et l'essentiel est déjà dans CISO Assistant.
+
+5
+00:00:26.096 --> 00:00:29.609
+Dans le menu à gauche, cliquez sur « Analytiques ».
+
+6
+00:00:30.468 --> 00:00:33.941
+L'onglet « Synthèse » s'ouvre sur quatre chiffres.
+
+7
+00:00:37.774 --> 00:00:42.396
+« À traiter » classe le travail par urgence, à commencer par « Urgent ».
+
+8
+00:00:43.227 --> 00:00:45.603
+Chaque ligne mène aux éléments concernés.
+
+9
+00:00:49.369 --> 00:00:53.980
+À droite, « Audits récemment mis à jour » montre où en est chaque audit.
+
+10
+00:00:54.854 --> 00:00:59.627
+En dessous, « Risques élevés » compare le risque actuel au risque traité.
+
+11
+00:01:03.367 --> 00:01:06.093
+Cliquez sur l'onglet « Gouvernance ».
+
+12
+00:01:06.917 --> 00:01:14.714
+« Statistiques » compte vos domaines, référentiels, mesures, politiques, exceptions et acceptations de risque.
+
+13
+00:01:15.568 --> 00:01:19.363
+Le graphique répartit audits et analyses de risque par statut.
+
+14
+00:01:23.103 --> 00:01:29.243
+Plus bas, « Calendrier des activités » montre les jours de l'année où du travail a été enregistré.
+
+15
+00:01:30.120 --> 00:01:33.427
+Une case plus foncée, c'est une journée plus active.
+
+16
+00:01:37.263 --> 00:01:41.838
+Plus bas dans l'onglet « Risque », deux anneaux comparent avant et après traitement.
+
+17
+00:01:42.673 --> 00:01:47.890
+À gauche, le niveau actuel des scénarios ; à droite, le niveau résiduel.
+
+18
+00:01:51.705 --> 00:01:59.166
+« Distribution des vulnérabilités » suit chaque vulnérabilité de son domaine à son statut, en passant par sa gravité.
+
+19
+00:02:00.047 --> 00:02:03.147
+Une bande épaisse vers un statut ouvert mérite un mot.
+
+20
+00:02:06.926 --> 00:02:12.696
+L'onglet « Conformité » regroupe les audits par référentiel, puis par domaine.
+
+21
+00:02:13.611 --> 00:02:19.464
+Chaque référentiel affiche sa « Progression moyenne », chaque audit sa barre et son périmètre.
+
+22
+00:02:23.300 --> 00:02:26.852
+L'onglet « Opérations » montre le travail lui-même.
+
+23
+00:02:27.699 --> 00:02:33.089
+« Statut des tâches » compte les tâches en attente, en cours, terminées ou annulées.
+
+24
+00:02:33.936 --> 00:02:37.369
+À gauche, cliquez sur une part du disque pour zoomer.
+
+25
+00:02:41.157 --> 00:02:46.558
+Plus bas, « Incidents » compte tous les incidents, ceux du mois et ceux encore ouverts.
+
+26
+00:02:47.422 --> 00:02:52.980
+« Gravité » les classe, et « Qualifications » montre ce qu'ils ont touché.
+
+27
+00:02:56.768 --> 00:02:58.727
+Ces graphiques comptent des objets.
+
+28
+00:02:59.553 --> 00:03:04.640
+Pour vos propres indicateurs, ouvrez « Métriques » dans le menu à gauche.
+
+29
+00:03:05.455 --> 00:03:08.969
+Une définition dit quoi mesurer, et en quelle unité.
+
+30
+00:03:12.776 --> 00:03:19.107
+Chaque ligne suit une définition dans un domaine, avec sa valeur actuelle, sa cible et son statut.
+
+31
+00:03:19.902 --> 00:03:23.242
+« À actualiser » : le dernier relevé est trop ancien.
+
+32
+00:03:26.971 --> 00:03:31.262
+Ouvrez le délai moyen de réponse aux incidents, collecté chaque mois.
+
+33
+00:03:32.104 --> 00:03:36.733
+Sous « Saisir une valeur », une note signale que la valeur du mois manque.
+
+34
+00:03:40.512 --> 00:03:43.857
+Tapez le relevé du mois, ici quatre heures et demie.
+
+35
+00:03:44.709 --> 00:03:48.529
+« Observation » reçoit une note sur l'origine du chiffre.
+
+36
+00:03:49.386 --> 00:03:51.419
+Cliquez sur « Enregistrer ».
+
+37
+00:03:55.189 --> 00:04:01.150
+« Valeur actuelle » affiche maintenant quatre heures et demie, et la courbe a un nouveau point à droite.
+
+38
+00:04:02.006 --> 00:04:03.560
+La métrique est à jour.
+
+39
+00:04:07.518 --> 00:04:10.666
+Un tableau de bord réunit vos métriques sur une page.
+
+40
+00:04:11.512 --> 00:04:17.576
+Cliquez sur le bouton d'ajout, donnez un nom et choisissez le « Domaine », qui règle qui le voit.
+
+41
+00:04:21.358 --> 00:04:28.635
+Dans l'éditeur, cliquez sur « Ajouter une métrique personnalisée » et choisissez l'« Instance de métrique ».
+
+42
+00:04:29.501 --> 00:04:32.131
+« Afficher la cible » ajoute la cible.
+
+43
+00:04:32.946 --> 00:04:35.334
+« Aperçu » montre le résultat.
+
+44
+00:04:39.090 --> 00:04:44.492
+« Ajouter une métrique intégrée » ne demande aucun relevé : l'application calcule.
+
+45
+00:04:45.362 --> 00:04:52.840
+Choisissez le « Type d'objet », ici un audit, puis l'« Objet cible » : ici l'audit NIST CSF.
+
+46
+00:04:56.637 --> 00:05:01.879
+Faites glisser un widget pour le déplacer, et tirez son coin pour le redimensionner.
+
+47
+00:05:02.741 --> 00:05:06.261
+Ici, la jauge vient à côté de la première carte.
+
+48
+00:05:07.107 --> 00:05:09.152
+Cliquez sur « Enregistrer ».
+
+49
+00:05:12.910 --> 00:05:19.702
+Le tableau de bord est prêt : le délai de réponse face à sa cible de quatre heures, et la progression de l'audit.
+
+50
+00:05:20.552 --> 00:05:24.320
+« Exporter en PDF » en fait un fichier pour la réunion.
+
+51
+00:05:28.033 --> 00:05:32.915
+En dessous, la formation à la sécurité est tracée en courbe au fil des mois.
+
+52
+00:05:33.807 --> 00:05:37.080
+Un chiffre dit où vous êtes, une tendance où vous allez.
+
+53
+00:05:40.841 --> 00:05:47.908
+L'onglet « Personnalisé » peut afficher un tableau de bord, choisi dans « Sélectionner un tableau de bord ».
+
+54
+00:05:48.864 --> 00:05:54.711
+Ce choix devient le réglage par défaut pour tous, et seul un administrateur peut le modifier.
+
+55
+00:05:58.454 --> 00:06:01.803
+Avant de présenter des chiffres, contrôlez les données.
+
+56
+00:06:02.620 --> 00:06:09.423
+« X-rays », sous « Opérations », compte par domaine les erreurs, les avertissements et les informations.
+
+57
+00:06:13.148 --> 00:06:16.295
+Ouvrez un domaine, puis une analyse de risque.
+
+58
+00:06:17.144 --> 00:06:22.931
+Ici, des mesures ont une échéance dépassée, et des acceptations de risque ont expiré.
+
+59
+00:06:23.787 --> 00:06:26.084
+À corriger, ou à expliquer.
+
+60
+00:06:29.840 --> 00:06:31.921
+La revue elle-même se planifie.
+
+61
+00:06:32.740 --> 00:06:37.376
+Sous « Opérations », ouvrez « Tâches » et ajoutez une tâche.
+
+62
+00:06:38.191 --> 00:06:42.670
+Inscrivez-vous dans « Assigné à » et fixez la « Date d'échéance ».
+
+63
+00:06:46.413 --> 00:06:48.855
+La tâche est dans la liste, à votre nom.
+
+64
+00:06:49.672 --> 00:06:53.806
+Elle apparaît aussi dans « Affectations », sous « Vue d'ensemble ».
+
+65
+00:06:54.638 --> 00:07:00.031
+Plus haut, « Notifications » reçoit affectations, approbations et échéances.
+
+66
+00:07:03.769 --> 00:07:11.558
+« Calendrier », sous « Opérations », place toutes les échéances sur un mois : mesures, audits, tâches, contrats.
+
+67
+00:07:12.392 --> 00:07:15.896
+Cliquez sur un jour : la tâche de la revue y figure.
+
+68
+00:07:19.716 --> 00:07:24.424
+« Rapports », sous « Vue d'ensemble », produit des documents prêts à l'emploi.
+
+69
+00:07:25.239 --> 00:07:30.969
+« Déclaration d'applicabilité » liste les exigences d'un audit et les mesures qui y répondent.
+
+70
+00:07:34.858 --> 00:07:41.976
+Choisissez un audit, et la déclaration apparaît : chaque exigence, son applicabilité et sa mise en œuvre.
+
+71
+00:07:43.041 --> 00:07:45.404
+« Exporter » la télécharge.
+
+72
+00:07:49.128 --> 00:07:52.112
+Ouvrez l'audit et cliquez sur « Plan d'action ».
+
+73
+00:07:52.949 --> 00:07:58.234
+Il liste les mesures liées à l'audit, avec statut, progression et échéance.
+
+74
+00:07:59.043 --> 00:08:02.003
+« Avancement du plan d'action » en fait la moyenne.
+
+75
+00:08:05.866 --> 00:08:09.480
+De retour sur l'audit, cliquez sur « Exporter ».
+
+76
+00:08:10.350 --> 00:08:16.831
+« Synthèse exécutive » s'adresse à la direction, « État de conformité » est un PDF détaillé.
+
+77
+00:08:17.681 --> 00:08:21.600
+Plus bas, le plan d'action sort en CSV ou en PDF.
+
+78
+00:08:25.420 --> 00:08:27.923
+Les listes aussi sortent de l'application.
+
+79
+00:08:28.757 --> 00:08:36.251
+Sur la plupart des tableaux, le bouton de téléchargement propose un « Fichier CSV » ou un « Classeur Excel ».
+
+80
+00:08:40.071 --> 00:08:46.180
+Vous avez lu les analyses, saisi une métrique, construit un tableau de bord et contrôlé vos données.
+
+81
+00:08:46.998 --> 00:08:50.547
+Vous avez aussi planifié la revue et exporté ses documents.
+
+82
+00:08:51.384 --> 00:08:53.732
+C'était la dernière partie de la série.

@@ -1,0 +1,305 @@
+WEBVTT
+
+1
+00:00:00.941 --> 00:00:03.940
+Adapter CISO Assistant à votre organisation.
+
+2
+00:00:04.747 --> 00:00:08.164
+Troisième partie : reprendre ce que vous avez déjà.
+
+3
+00:00:08.974 --> 00:00:16.326
+Après cette vidéo, vous saurez charger vos tableaux, vos listes de noms et vos fichiers de preuve, au lieu de tout ressaisir.
+
+4
+00:00:20.111 --> 00:00:21.616
+Procédez de bas en haut.
+
+5
+00:00:22.476 --> 00:00:29.777
+D'abord les domaines et les bibliothèques, puis les actifs et les mesures, et enfin les audits et les risques qui s'y rattachent.
+
+6
+00:00:30.592 --> 00:00:35.463
+Ici, le domaine Acme Demo est prêt : nous pouvons commencer par les mesures.
+
+7
+00:00:39.238 --> 00:00:42.874
+Ouvrez « Extra », puis « Expérimental ».
+
+8
+00:00:43.752 --> 00:00:49.551
+Seules les personnes qui gèrent les paramètres, en pratique les administrateurs, voient cette entrée.
+
+9
+00:00:50.384 --> 00:00:57.352
+Elle peut encore évoluer : faites d'abord une sauvegarde, avec « Sauvegarde et restauration », dans le même menu.
+
+10
+00:01:01.072 --> 00:01:08.548
+Voici notre liste fictive, en anglais : dix mesures, avec nos propres noms de colonnes et nos propres mots pour l'avancement.
+
+11
+00:01:09.432 --> 00:01:12.312
+Les deux premières sont déjà dans CISO Assistant.
+
+12
+00:01:13.176 --> 00:01:16.367
+C'est une situation normale, et un bon test.
+
+13
+00:01:20.180 --> 00:01:24.857
+Sur la page « Expérimental », choisissez « Import de données ».
+
+14
+00:01:25.678 --> 00:01:30.583
+Déposez ici votre fichier Excel ou CSV, jusqu'à dix mégaoctets.
+
+15
+00:01:31.449 --> 00:01:32.815
+Pas encore de liste ?
+
+16
+00:01:33.653 --> 00:01:39.019
+Ouvrez la section des modèles, en dessous, et remplissez l'un des fichiers prêts à l'emploi.
+
+17
+00:01:42.793 --> 00:01:47.733
+L'application lit les noms des colonnes et propose un type d'objet : « Mesures appliquées ».
+
+18
+00:01:48.577 --> 00:01:51.016
+Elle a associé cinq de nos six colonnes.
+
+19
+00:01:51.841 --> 00:01:57.852
+Ce sont des suppositions, alors ne sautez jamais l'étape suivante : cliquez sur « Ajuster ».
+
+20
+00:02:01.602 --> 00:02:03.045
+Voici un piège.
+
+21
+00:02:03.877 --> 00:02:10.323
+L'application a pris notre colonne Deadline pour la date d'expiration, le jour où une mesure n'est plus valable.
+
+22
+00:02:11.172 --> 00:02:16.024
+Pour nous, c'est le jour où elle doit être prête, et ce champ s'appelle « ETA ».
+
+23
+00:02:16.831 --> 00:02:18.767
+Nous le changeons dans cette liste.
+
+24
+00:02:22.546 --> 00:02:27.357
+La colonne Progress n'a pas été reconnue : nous la relions au champ « Statut ».
+
+25
+00:02:28.171 --> 00:02:37.139
+L'application affiche alors nos mots, et nous choisissons leur sens : Ongoing veut dire en cours, Done veut dire actif, et Planned veut dire à faire.
+
+26
+00:02:41.004 --> 00:02:47.606
+Notre fichier n'indique pas de domaine : choisissez-en un, sinon « Simulation » reste grisé.
+
+27
+00:02:48.443 --> 00:02:51.507
+Décidez ensuite du sort des éléments existants.
+
+28
+00:02:52.363 --> 00:02:59.115
+« Arrêter » met fin à l'import, « Mettre à jour » les écrase, et « Ignorer » n'y touche pas.
+
+29
+00:02:59.924 --> 00:03:01.599
+Nous prenons « Ignorer ».
+
+30
+00:03:05.377 --> 00:03:07.386
+Cliquez sur « Simulation ».
+
+31
+00:03:08.225 --> 00:03:11.341
+C'est une répétition : rien n'est enregistré.
+
+32
+00:03:12.182 --> 00:03:20.337
+Huit mesures seraient créées, deux sont ignorées, sous « Passé », car leur nom existe déjà, et il n'y a aucun échec.
+
+33
+00:03:21.186 --> 00:03:25.251
+Si un chiffre vous surprend, corrigez les colonnes et recommencez.
+
+34
+00:03:28.982 --> 00:03:34.982
+Une astuce : avant d'importer, cliquez sur « Enregistrer comme nouvelle correspondance ».
+
+35
+00:03:35.776 --> 00:03:40.326
+Tous vos choix sont gardés, et cette offre n'apparaît qu'après une simulation.
+
+36
+00:03:41.137 --> 00:03:46.033
+Pour le prochain fichier avec les mêmes colonnes, vous n'aurez pas à les associer de nouveau.
+
+37
+00:03:49.850 --> 00:03:52.253
+Cliquez maintenant sur « Importer ».
+
+38
+00:03:53.137 --> 00:03:58.307
+Les mêmes chiffres reviennent, cette fois pour de bon : huit créées, deux ignorées.
+
+39
+00:03:59.168 --> 00:04:01.635
+Le bouton à droite vous mène à la liste.
+
+40
+00:04:05.453 --> 00:04:10.227
+Nos huit mesures sont dans la liste, avec nos numéros, nos statuts et nos dates.
+
+41
+00:04:11.105 --> 00:04:16.696
+Ouvrez-en quelques-unes et comparez-les à votre fichier dès maintenant, avant de vous appuyer dessus.
+
+42
+00:04:20.414 --> 00:04:24.036
+Plus tard, choisissez un fichier avec les mêmes colonnes.
+
+43
+00:04:24.898 --> 00:04:30.351
+L'application retrouve seule la correspondance enregistrée, et les six colonnes sont associées.
+
+44
+00:04:31.205 --> 00:04:37.323
+Il reste à choisir le domaine et la règle pour les éléments existants, puis à simuler et à importer.
+
+45
+00:04:41.113 --> 00:04:43.678
+Parfois, vous n'avez qu'une liste de noms.
+
+46
+00:04:44.502 --> 00:04:48.790
+Revenez à la page Expérimental et choisissez « Batch Creation ».
+
+47
+00:04:49.602 --> 00:04:51.259
+Cette page est en anglais.
+
+48
+00:04:52.122 --> 00:04:57.265
+Elle crée des actifs, des entités ou des événements redoutés à partir d'un texte.
+
+49
+00:04:58.138 --> 00:05:01.675
+Nous gardons « Assets », et choisissons Acme Demo.
+
+50
+00:05:05.449 --> 00:05:07.490
+Écrivez un actif par ligne.
+
+51
+00:05:08.308 --> 00:05:12.933
+P R suivi de deux-points crée un actif primaire, dont l'activité a besoin.
+
+52
+00:05:13.778 --> 00:05:15.919
+S P crée un actif support.
+
+53
+00:05:16.819 --> 00:05:20.805
+Deux espaces en début de ligne placent un actif sous celui du dessus.
+
+54
+00:05:24.555 --> 00:05:26.761
+Cliquez sur le bouton de création.
+
+55
+00:05:27.595 --> 00:05:31.644
+Le résultat nomme chaque nouvel actif, son type et son parent.
+
+56
+00:05:32.472 --> 00:05:38.823
+Un nom déjà présent dans le domaine n'est pas créé deux fois : vous pouvez donc ajouter des lignes et renvoyer la liste.
+
+57
+00:05:42.612 --> 00:05:47.267
+Pour vos fichiers de preuve, choisissez « Téléversement groupé de preuves ».
+
+58
+00:05:48.216 --> 00:05:52.465
+Indiquez le domaine, puis la règle pour les noms qui existent déjà.
+
+59
+00:05:53.307 --> 00:06:00.052
+« Ajouter une révision » convient aux preuves à renouveler : le nouveau fichier rejoint l'ancien, sur la même preuve.
+
+60
+00:06:03.945 --> 00:06:05.745
+Nous ajoutons cinq fichiers.
+
+61
+00:06:06.596 --> 00:06:10.561
+Le nom du fichier devient le nom de la preuve : soignez-le d'abord.
+
+62
+00:06:11.539 --> 00:06:14.086
+Une astuce : n'y mettez pas le mois.
+
+63
+00:06:14.937 --> 00:06:20.676
+Avec un nouveau nom chaque mois, vous obtenez une nouvelle preuve chaque mois, et pas un historique.
+
+64
+00:06:24.481 --> 00:06:26.284
+Lancez le téléversement.
+
+65
+00:06:27.093 --> 00:06:28.728
+Quatre preuves sont créées.
+
+66
+00:06:29.606 --> 00:06:34.678
+Le rapport mensuel des correctifs existait déjà : il a reçu une deuxième version.
+
+67
+00:06:35.519 --> 00:06:42.166
+Un fichier au contenu strictement identique serait signalé comme doublon, et ne serait pas enregistré de nouveau.
+
+68
+00:06:45.987 --> 00:06:47.428
+Un dernier raccourci.
+
+69
+00:06:48.277 --> 00:06:55.408
+Faites une capture d'écran, ouvrez une nouvelle preuve, cliquez sur le champ du fichier et appuyez sur Contrôle et V.
+
+70
+00:06:56.291 --> 00:07:00.972
+L'image va directement dans le champ du fichier, sans rien enregistrer avant.
+
+71
+00:07:01.837 --> 00:07:04.887
+Choisissez ensuite un domaine et donnez un nom clair.
+
+72
+00:07:08.698 --> 00:07:12.670
+La preuve est enregistrée, et l'image s'affiche sur sa page.
+
+73
+00:07:13.493 --> 00:07:20.333
+L'application a composé le nom du fichier avec la date et l'heure du collage : chacun voit donc si la preuve est récente.
+
+74
+00:07:24.089 --> 00:07:30.295
+Vous savez maintenant importer un tableau après une simulation, une liste d'actifs et une pile de fichiers.
+
+75
+00:07:31.155 --> 00:07:35.622
+Commencez petit, vérifiez le résultat, puis chargez le reste.
+
+76
+00:07:36.470 --> 00:07:40.856
+Ensuite, quatrième partie : aller plus vite dans les longues listes.

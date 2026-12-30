@@ -1,0 +1,261 @@
+WEBVTT
+
+1
+00:00:00.941 --> 00:00:03.940
+Adapter CISO Assistant à votre organisation.
+
+2
+00:00:04.748 --> 00:00:07.742
+Sixième partie : utiliser vos propres mots.
+
+3
+00:00:08.589 --> 00:00:18.170
+CISO Assistant est un lieu commun pour tout le travail de sécurité d’une organisation : ses règles, ses risques, ses contrôles et les entreprises dont elle dépend.
+
+4
+00:00:19.001 --> 00:00:25.630
+Beaucoup de personnes le remplissent, et elles ne font le bon choix que si la liste emploie les mots qu’elles utilisent au travail.
+
+5
+00:00:26.555 --> 00:00:29.804
+Dans cette vidéo, nous ajoutons un mot qui manquait.
+
+6
+00:00:33.578 --> 00:00:39.171
+Acme Demo, notre entreprise fictive, vend des caméras que d’autres entreprises fabriquent.
+
+7
+00:00:40.061 --> 00:00:44.698
+Au travail, tout le monde appelle ces entreprises des sous-traitants industriels.
+
+8
+00:00:45.610 --> 00:00:51.078
+Elles ont nos plans secrets : Alex, de la sécurité, veut les contrôler d’abord.
+
+9
+00:00:52.029 --> 00:00:54.210
+De quelles entreprises s’agit-il ?
+
+10
+00:00:55.052 --> 00:01:00.352
+La réponse devrait être ici, sous « Gestion des tiers », puis « Entités ».
+
+11
+00:01:04.132 --> 00:01:09.738
+Sam, des achats, tient à jour cette liste des entreprises avec lesquelles nous travaillons.
+
+12
+00:01:10.560 --> 00:01:18.453
+Une nouvelle, Velkani, fabrique les boîtiers de nos caméras, et Sam doit encore indiquer de quel type d’entreprise il s’agit.
+
+13
+00:01:19.280 --> 00:01:24.910
+Sam saisit Velkani dans la recherche, puis clique sur le crayon de sa ligne pour la modifier.
+
+14
+00:01:28.673 --> 00:01:32.929
+Le champ « Relation » dit de quel type d’entreprise il s’agit.
+
+15
+00:01:33.782 --> 00:01:38.984
+Sam l’ouvre et trouve des choix généraux, comme client, partenaire ou fournisseur.
+
+16
+00:01:39.874 --> 00:01:42.096
+Sous-traitant industriel n’y est pas.
+
+17
+00:01:42.889 --> 00:01:47.385
+Rien ne convient vraiment : Sam choisit donc « Autre » et enregistre.
+
+18
+00:01:51.205 --> 00:01:55.233
+De retour dans la liste, Sam saisit caméra dans la recherche.
+
+19
+00:01:56.025 --> 00:02:01.315
+Elle cherche aussi dans les descriptions, que nous affichons ici dans une colonne en plus.
+
+20
+00:02:02.136 --> 00:02:06.210
+Ces trois entreprises participent toutes à la fabrication de nos caméras.
+
+21
+00:02:07.056 --> 00:02:15.396
+Mais la colonne « Relation » indique « Prestataire », « Fournisseur » et « Autre », car chaque collègue a dû deviner.
+
+22
+00:02:19.181 --> 00:02:24.253
+Nous sommes maintenant sur l’écran d’Alex, qui cherche les sous-traitants industriels.
+
+23
+00:02:25.119 --> 00:02:29.819
+Alex clique sur « Filtres », pour ne voir que les entreprises d’un seul type.
+
+24
+00:02:30.806 --> 00:02:37.375
+Puis Alex ouvre le champ « Relation » et choisit « Prestataire », car c’est le mot le plus proche.
+
+25
+00:02:41.116 --> 00:02:45.987
+Sept entreprises apparaissent, mais une seule fabrique nos caméras : Shenwa.
+
+26
+00:02:46.843 --> 00:02:52.203
+Les autres font un travail différent, par exemple des livraisons ou l’assistance aux clients.
+
+27
+00:02:53.036 --> 00:02:55.762
+Et deux de nos sous-traitants industriels manquent.
+
+28
+00:02:56.633 --> 00:02:59.297
+Alex contrôlerait les mauvaises entreprises.
+
+29
+00:03:03.063 --> 00:03:09.391
+Voici la liste telle qu’elle sera à la fin de cette vidéo, filtrée sur « Sous-traitant industriel ».
+
+30
+00:03:10.244 --> 00:03:13.485
+Elle montre trois entreprises, et ce sont les bonnes.
+
+31
+00:03:14.368 --> 00:03:18.100
+Pour cela, l’application doit d’abord apprendre notre mot.
+
+32
+00:03:21.876 --> 00:03:26.322
+Les choix sont les mêmes pour tous : seul un administrateur les modifie.
+
+33
+00:03:27.167 --> 00:03:29.504
+Chez Acme Demo, c’est Alex.
+
+34
+00:03:30.351 --> 00:03:32.215
+L’édition gratuite suffit.
+
+35
+00:03:33.042 --> 00:03:38.232
+Dans le menu à gauche, Alex ouvre « Extra », puis « Terminologies ».
+
+36
+00:03:39.042 --> 00:03:42.695
+Ce mot compliqué veut simplement dire : les listes de choix.
+
+37
+00:03:43.542 --> 00:03:47.224
+Si vous ne le voyez pas, demandez à votre administrateur.
+
+38
+00:03:51.044 --> 00:03:53.543
+Chaque ligne est ici une liste de choix.
+
+39
+00:03:54.377 --> 00:03:56.867
+Il nous faut celle du champ « Relation ».
+
+40
+00:03:57.700 --> 00:04:04.090
+Elle s’appelle « Relation avec l'entité », car pour l’application, une entreprise est une entité.
+
+41
+00:04:04.939 --> 00:04:06.490
+Alex clique dessus.
+
+42
+00:04:10.254 --> 00:04:12.313
+Voici les choix que Sam a vus.
+
+43
+00:04:13.157 --> 00:04:15.338
+En dessous se trouve une ligne vide.
+
+44
+00:04:16.188 --> 00:04:23.538
+Alex y saisit Sous-traitant industriel, exactement comme on le dit au travail, et clique sur « Ajouter une valeur ».
+
+45
+00:04:27.393 --> 00:04:30.347
+Le nouveau mot est maintenant le dernier choix de la liste.
+
+46
+00:04:31.231 --> 00:04:36.854
+Mais certains collègues utilisent l’application en anglais, et eux aussi doivent trouver leur propre mot.
+
+47
+00:04:37.712 --> 00:04:40.490
+Alex clique donc sur le crayon de cette ligne.
+
+48
+00:04:44.237 --> 00:04:52.981
+Alex clique sur « Ajouter une traduction », choisit l’anglais, saisit le mot anglais, puis clique sur « Enregistrer » en bas.
+
+49
+00:04:53.780 --> 00:04:57.356
+Cela reste un seul choix, mais chacun le lit dans sa langue.
+
+50
+00:05:01.166 --> 00:05:08.023
+Dans une liste courte, on choisit plus facilement, et personne ici n’a besoin de « Autorité de régulation ».
+
+51
+00:05:08.842 --> 00:05:17.279
+Alex filtre d’abord les entreprises sur ce choix, pour être sûr qu’aucune ne l’utilise, car un choix masqué ne peut plus être sélectionné.
+
+52
+00:05:18.125 --> 00:05:20.658
+Puis Alex clique sur l’œil de cette ligne.
+
+53
+00:05:21.473 --> 00:05:25.110
+Elle devient grise, et le choix disparaît du formulaire.
+
+54
+00:05:28.955 --> 00:05:34.119
+Retour chez Sam, qui modifie de nouveau Velkani et ouvre le champ « Relation ».
+
+55
+00:05:34.921 --> 00:05:40.478
+« Sous-traitant industriel » est là, et « Autorité de régulation » a disparu.
+
+56
+00:05:41.303 --> 00:05:43.119
+Sam clique sur le bon mot.
+
+57
+00:05:46.865 --> 00:05:50.905
+Ce champ accepte plusieurs choix : « Autre » est donc toujours là.
+
+58
+00:05:51.740 --> 00:05:56.738
+Sam clique sur la petite croix à côté de « Autre », puis sur « Enregistrer ».
+
+59
+00:05:57.566 --> 00:06:02.524
+Ensuite, Sam fait de même pour les deux autres entreprises qui fabriquent nos caméras.
+
+60
+00:06:06.278 --> 00:06:13.497
+Alex interroge de nouveau la liste : « Filtres », puis « Relation », et cette fois « Sous-traitant industriel ».
+
+61
+00:06:14.367 --> 00:06:17.498
+Les voici, tous les trois, et aucun autre.
+
+62
+00:06:18.460 --> 00:06:21.870
+Alex sait maintenant quelles entreprises contrôler d’abord.
+
+63
+00:06:22.834 --> 00:06:27.686
+Et quand Sam choisira ce mot pour la prochaine, elle sera aussi dans cette liste.
+
+64
+00:06:31.465 --> 00:06:38.740
+Vos collègues trouvent maintenant leurs propres mots dans l’application : ils la remplissent correctement, et vous pouvez vous fier à vos listes.
+
+65
+00:06:39.608 --> 00:06:45.081
+Prochaine étape, la septième partie : votre propre politique comme référentiel.

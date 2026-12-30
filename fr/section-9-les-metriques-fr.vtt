@@ -1,0 +1,357 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.149
+CISO Assistant section par section.
+
+2
+00:00:03.849 --> 00:00:06.528
+Neuvième partie : les métriques.
+
+3
+00:00:07.228 --> 00:00:14.582
+Nous suivons une question de la direction, et nous transformons deux simples comptages en une réponse qui se tient à jour toute seule.
+
+4
+00:00:16.432 --> 00:00:22.307
+CISO Assistant réunit les règles, les risques, les contrôles et les preuves d'une organisation.
+
+5
+00:00:23.007 --> 00:00:28.008
+Mais certaines questions demandent des nombres que vous seul avez, suivis mois après mois.
+
+6
+00:00:28.708 --> 00:00:33.577
+C'est le rôle de « Métriques », dans le menu à gauche, avec ses trois pages.
+
+7
+00:00:34.277 --> 00:00:37.118
+C'est une option, activée par défaut.
+
+8
+00:00:38.388 --> 00:00:40.697
+Voici la question du jour.
+
+9
+00:00:41.397 --> 00:00:45.925
+Un salarié d'Acme Demo oublie son ordinateur portable dans un train.
+
+10
+00:00:46.625 --> 00:00:49.304
+Un inconnu peut-il lire ce qu'il contient ?
+
+11
+00:00:50.004 --> 00:00:54.784
+Non, si le disque est chiffré, c'est-à-dire illisible sans la clé.
+
+12
+00:00:55.484 --> 00:00:59.731
+La direction demande donc : combien de nos portables sont chiffrés ?
+
+13
+00:01:00.431 --> 00:01:03.213
+Deux comptages sont déjà dans l'application.
+
+14
+00:01:05.063 --> 00:01:09.340
+Nous ouvrons la première page du menu, « Définitions de métriques ».
+
+15
+00:01:10.040 --> 00:01:18.637
+Une définition dit ce que l'on mesure : un nom, une description et une unité, comme un pourcentage, des heures ou un simple nombre.
+
+16
+00:01:19.337 --> 00:01:24.176
+Voici les nôtres : portables chiffrés, et portables en service.
+
+17
+00:01:25.446 --> 00:01:27.533
+Inutile de tout inventer.
+
+18
+00:01:28.233 --> 00:01:35.661
+Nous sommes toujours sur la même page, avec cette fois six définitions prêtes à l'emploi, sur la sauvegarde et la reprise.
+
+19
+00:01:36.361 --> 00:01:42.132
+Elles viennent d'une bibliothèque nommée Core Cybersecurity Metrics, qui en compte 25.
+
+20
+00:01:42.832 --> 00:01:49.003
+On la charge une fois depuis le catalogue, et ses définitions apparaissent ici, à côté des vôtres.
+
+21
+00:01:50.273 --> 00:01:53.351
+La deuxième page s'appelle « Indicateurs ».
+
+22
+00:01:54.051 --> 00:02:00.872
+Un indicateur, c'est une définition suivie dans un domaine, c'est-à-dire une partie de l'organisation.
+
+23
+00:02:01.572 --> 00:02:04.177
+Regardez la colonne « Statut ».
+
+24
+00:02:04.877 --> 00:02:07.497
+« Actif » veut dire qu'il est suivi.
+
+25
+00:02:08.197 --> 00:02:14.885
+« À actualiser » veut dire qu'aucune valeur n'est arrivée à temps : la dernière est ancienne, ne vous y fiez pas.
+
+26
+00:02:16.155 --> 00:02:18.183
+Ouvrons les portables chiffrés.
+
+27
+00:02:18.883 --> 00:02:25.201
+À droite, « Saisir une valeur » est un court formulaire : le nombre, et le mois concerné.
+
+28
+00:02:25.901 --> 00:02:29.468
+Juste en dessous, la valeur actuelle est de 102.
+
+29
+00:02:30.168 --> 00:02:34.089
+Le même formulaire existe pour les portables en service.
+
+30
+00:02:34.789 --> 00:02:39.909
+Une fois tout en place, ces deux comptages sont la seule chose à saisir chaque mois.
+
+31
+00:02:41.759 --> 00:02:45.977
+Donc 102 portables chiffrés, sur 120 en service.
+
+32
+00:02:46.677 --> 00:02:47.683
+Est-ce bien ?
+
+33
+00:02:48.383 --> 00:02:51.269
+L'application peut en faire un pourcentage.
+
+34
+00:02:51.969 --> 00:03:00.700
+De retour dans la liste, nous cochons d'abord les portables chiffrés, puis les portables en service : le premier sera divisé par le second.
+
+35
+00:03:01.400 --> 00:03:06.564
+Une barre apparaît, et nous cliquons sur « Calculer à partir de la sélection ».
+
+36
+00:03:07.834 --> 00:03:11.223
+Une fenêtre s'ouvre, avec nos deux comptages en haut.
+
+37
+00:03:11.923 --> 00:03:17.028
+En dessous, la formule : un petit calcul que l'on prépare une seule fois.
+
+38
+00:03:17.728 --> 00:03:20.880
+Le texte affiché dans le champ n'est qu'un exemple.
+
+39
+00:03:21.580 --> 00:03:31.539
+Nous cliquons donc sur « Ratio », et l'application écrit la vraie formule : portables chiffrés, fois cent, divisé par portables en service.
+
+40
+00:03:32.809 --> 00:03:37.825
+À droite, « Dernier résultat » répond aussitôt : 85.
+
+41
+00:03:38.525 --> 00:03:41.663
+L'application calcule aussi les mois précédents.
+
+42
+00:03:42.363 --> 00:03:47.838
+Rien n'est encore enregistré : c'est le moment de comparer avec un mois que vous connaissez déjà.
+
+43
+00:03:49.108 --> 00:03:51.609
+Est-ce que 85 pour cent suffit ?
+
+44
+00:03:52.309 --> 00:03:54.336
+Tout dépend de l'objectif.
+
+45
+00:03:55.036 --> 00:04:02.406
+Nous nommons la métrique, nous choisissons le pourcentage comme unité, et une « Valeur cible » de 95.
+
+46
+00:04:03.106 --> 00:04:05.488
+Le sens est « Plus élevé est mieux ».
+
+47
+00:04:06.188 --> 00:04:10.657
+L'objectif est une décision : fixez-le d'abord avec la direction.
+
+48
+00:04:11.357 --> 00:04:14.347
+Puis nous cliquons sur « Créer la métrique ».
+
+49
+00:04:15.617 --> 00:04:23.652
+La nouvelle métrique s'ouvre avec son historique déjà en place : une valeur par mois, de 60 pour cent jusqu'à 85.
+
+50
+00:04:24.352 --> 00:04:28.244
+L'application la recalcule dès que l'un des deux comptages change.
+
+51
+00:04:28.944 --> 00:04:33.413
+Personne ne saisit de pourcentage ici, donc pas d'erreur de saisie.
+
+52
+00:04:35.263 --> 00:04:38.030
+Mais la direction veut savoir : y sommes-nous ?
+
+53
+00:04:38.730 --> 00:04:41.586
+Nous aimerions que la page le dise en un mot.
+
+54
+00:04:42.286 --> 00:04:47.895
+Plus bas, « Utiliser dans une formule » permet à une métrique d'en alimenter une autre.
+
+55
+00:04:48.595 --> 00:04:54.410
+Nous posons donc une seconde métrique sur la première, et celle-ci donnera un mot au lieu d'un nombre.
+
+56
+00:04:55.680 --> 00:04:57.678
+La même fenêtre s'ouvre.
+
+57
+00:04:58.378 --> 00:05:03.306
+Nous réglons le résultat sur « Niveau », un mot pris dans une courte liste.
+
+58
+00:05:04.006 --> 00:05:13.343
+Cette fois, nous tapons nous-mêmes une petite règle : si le taux est inférieur à 95, dire « En retard » ; sinon, « Objectif atteint ».
+
+59
+00:05:14.043 --> 00:05:18.083
+Les deux mots apparaissent sous « Niveaux », le moins bon en premier.
+
+60
+00:05:18.783 --> 00:05:21.950
+À droite, on lit déjà « En retard ».
+
+61
+00:05:23.220 --> 00:05:28.369
+Nous la nommons, nous la créons, et voici la réponse en un mot : « En retard ».
+
+62
+00:05:29.069 --> 00:05:33.686
+Le taux a progressé chaque mois, mais il n'a jamais atteint 95.
+
+63
+00:05:35.536 --> 00:05:38.703
+La direction doit trouver la réponse sans chercher.
+
+64
+00:05:39.403 --> 00:05:45.604
+La troisième page, « Tableaux de bord », réunit les résultats destinés à un même public.
+
+65
+00:05:46.304 --> 00:05:50.610
+Nous avons créé un tableau de bord pour la direction, encore vide.
+
+66
+00:05:51.310 --> 00:05:58.250
+Notre taux est une métrique que nous avons faite nous-mêmes : nous cliquons donc sur « Ajouter une métrique personnalisée ».
+
+67
+00:05:59.520 --> 00:06:01.991
+Nous choisissons le taux de chiffrement.
+
+68
+00:06:02.691 --> 00:06:10.356
+Comme type de graphique, nous prenons « Indicateur » : ici, ce mot désigne une carte avec une seule grande valeur.
+
+69
+00:06:11.056 --> 00:06:16.576
+« Afficher la cible » place l'objectif en dessous, et l'aperçu montre le résultat.
+
+70
+00:06:17.276 --> 00:06:21.375
+Nous enregistrons, puis nous ajoutons le statut de la même façon.
+
+71
+00:06:22.645 --> 00:06:26.818
+Chaque valeur a maintenant son propre cadre, appelé widget.
+
+72
+00:06:27.518 --> 00:06:30.419
+Les nouveaux widgets se placent l'un sous l'autre.
+
+73
+00:06:31.119 --> 00:06:36.697
+Nous faisons donc glisser le statut à droite du taux, puis nous cliquons sur « Enregistrer ».
+
+74
+00:06:37.967 --> 00:06:39.980
+Voici la page terminée.
+
+75
+00:06:40.680 --> 00:06:44.617
+À gauche, 85 pour cent, avec sa cible.
+
+76
+00:06:45.317 --> 00:06:50.185
+La petite flèche verte compare avec le mois dernier : 2 pour cent de plus.
+
+77
+00:06:50.885 --> 00:06:54.037
+À droite, le verdict : « En retard ».
+
+78
+00:06:54.737 --> 00:07:01.544
+La direction comprend en quelques secondes, et « Exporter en PDF » en fait un fichier pour la réunion.
+
+79
+00:07:03.394 --> 00:07:07.257
+L'informatique chiffre maintenant treize portables de plus.
+
+80
+00:07:07.957 --> 00:07:09.910
+Que faut-il mettre à jour ?
+
+81
+00:07:10.610 --> 00:07:12.031
+Un seul nombre.
+
+82
+00:07:12.731 --> 00:07:19.597
+Sur les portables chiffrés, nous saisissons 115 pour ce mois, puis nous cliquons sur « Enregistrer ».
+
+83
+00:07:20.297 --> 00:07:25.773
+Nous ne touchons ni au pourcentage, ni au statut, ni à la page de la direction.
+
+84
+00:07:27.043 --> 00:07:36.409
+De retour sur la page de la direction, le taux est maintenant de 95,8 pour cent, au-dessus de la cible, et le mot est « Objectif atteint ».
+
+85
+00:07:37.109 --> 00:07:42.895
+La flèche verte compare toujours avec le mois dernier : elle indique donc 15 pour cent de plus.
+
+86
+00:07:43.595 --> 00:07:51.186
+Voilà l'objet de cette section : faire d'une question qui compte une valeur à suivre, et laisser la réponse se tenir à jour.
+
+87
+00:07:52.456 --> 00:07:58.656
+Voilà pour la section « Métriques » : une question, une valeur à suivre et une page qui le montre.
+
+88
+00:07:59.356 --> 00:08:03.426
+Notez ce que vous savez, l'application calcule le reste.
+
+89
+00:08:04.126 --> 00:08:09.616
+Ensuite, dixième partie : « Gestion des tiers », les sociétés dont vous dépendez.

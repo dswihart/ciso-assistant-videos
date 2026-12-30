@@ -1,0 +1,277 @@
+WEBVTT
+
+1
+00:00:00.988 --> 00:00:03.859
+Make CISO Assistant fit your organization.
+
+2
+00:00:04.113 --> 00:00:07.428
+Part four: work faster in long lists.
+
+3
+00:00:07.622 --> 00:00:16.948
+After this video you will be able to narrow any list to what matters, change many records in one go, and export only the rows you need.
+
+4
+00:00:20.073 --> 00:00:25.150
+In Operations, Applied controls holds more than forty made-up controls.
+
+5
+00:00:25.339 --> 00:00:30.871
+Here is our job: Leo changes teams, and Mia takes over his late controls.
+
+6
+00:00:31.066 --> 00:00:33.953
+We will do it without opening a single record.
+
+7
+00:00:37.119 --> 00:00:38.746
+First, make room.
+
+8
+00:00:38.921 --> 00:00:46.217
+Click the columns button above the table, and untick what you do not need, such as the category or the effort.
+
+9
+00:00:46.397 --> 00:00:50.408
+Unticked columns move to the Hidden group, ready to come back.
+
+10
+00:00:53.516 --> 00:00:56.006
+Drag a column by its handle to move it.
+
+11
+00:00:56.194 --> 00:00:58.072
+Assigned to is now first.
+
+12
+00:00:58.257 --> 00:01:03.822
+Reset to default, at the bottom, brings back the standard columns and their order.
+
+13
+00:01:06.954 --> 00:01:09.503
+The button counts the visible columns.
+
+14
+00:01:09.689 --> 00:01:18.457
+The app remembers this choice for this list, in this browser only: your colleagues, and your other computers, keep their own columns.
+
+15
+00:01:21.567 --> 00:01:23.135
+Now click Filters.
+
+16
+00:01:23.300 --> 00:01:27.724
+Choose the domain, here the Tremlow plant, then the status To do.
+
+17
+00:01:27.883 --> 00:01:30.157
+The list behind follows at once.
+
+18
+00:01:33.302 --> 00:01:35.342
+Twelve late controls are left.
+
+19
+00:01:35.543 --> 00:01:39.862
+The number on the Filters button tells you how many filters are active.
+
+20
+00:01:40.104 --> 00:01:46.080
+When a list looks too short, look at this number first, before you think that records are missing.
+
+21
+00:01:49.246 --> 00:01:53.598
+We went to the home page and came back: the filters are still on.
+
+22
+00:01:53.855 --> 00:01:57.217
+The app remembers them for each list, in this browser.
+
+23
+00:01:57.413 --> 00:02:01.527
+To clear them, open Filters and click Reset filters.
+
+24
+00:02:04.624 --> 00:02:09.133
+The filters are also in the page address, at the top of your browser.
+
+25
+00:02:09.325 --> 00:02:10.806
+Copy it and send it.
+
+26
+00:02:11.003 --> 00:02:15.479
+Here Mia opens it with her own account and gets the same twelve controls.
+
+27
+00:02:15.657 --> 00:02:18.888
+A colleague only sees records they have access to.
+
+28
+00:02:21.932 --> 00:02:25.104
+A page shows ten rows, but we have twelve.
+
+29
+00:02:25.271 --> 00:02:27.740
+Under Show, choose fifty entries.
+
+30
+00:02:27.926 --> 00:02:33.146
+This matters for the next step, because Select all only takes the rows on the page.
+
+31
+00:02:36.278 --> 00:02:38.299
+Tick the box in the table header.
+
+32
+00:02:38.498 --> 00:02:43.530
+Twelve items are selected, and a bar of actions replaces the search box.
+
+33
+00:02:43.716 --> 00:02:49.826
+Before a change this large, make a backup first: Extra, then Backup and restore.
+
+34
+00:02:52.954 --> 00:02:55.221
+Click Change owner and tick Mia.
+
+35
+00:02:55.374 --> 00:02:59.112
+Be careful: this replaces the whole list of owners.
+
+36
+00:02:59.281 --> 00:03:02.559
+The tablet control belongs to Leo and Sam.
+
+37
+00:03:02.806 --> 00:03:05.915
+After this change, Sam is removed too.
+
+38
+00:03:08.982 --> 00:03:12.078
+Every row now shows Mia, and only Mia.
+
+39
+00:03:12.190 --> 00:03:18.255
+To keep a second owner, tick both names in the window, or leave that row out of the selection.
+
+40
+00:03:21.413 --> 00:03:26.016
+The selection is empty after each change, so we select all again.
+
+41
+00:03:26.177 --> 00:03:34.212
+Change attributes groups the status, the priority, the CSF function and the ETA, which is the target date.
+
+42
+00:03:37.349 --> 00:03:39.701
+We gave all twelve the same new date.
+
+43
+00:03:39.914 --> 00:03:43.806
+A tip: do not filter on the field you are about to change.
+
+44
+00:03:43.989 --> 00:03:49.114
+With a filter on late dates, the rows would leave the list as soon as you save.
+
+45
+00:03:52.212 --> 00:03:57.674
+In the same bar, Labels then Add puts one label on every row, here board-reporting.
+
+46
+00:03:57.920 --> 00:04:03.864
+Unlike Change owner, it keeps what was there: the door alarm still has its first label.
+
+47
+00:04:07.024 --> 00:04:10.346
+For a single row, click it with the right mouse button.
+
+48
+00:04:10.567 --> 00:04:17.278
+This menu changes the status, the impact, the effort or the priority without opening the record.
+
+49
+00:04:17.472 --> 00:04:19.535
+We give this one priority one.
+
+50
+00:04:22.619 --> 00:04:24.822
+The same menu has Replace with.
+
+51
+00:04:24.992 --> 00:04:29.948
+It moves all links from this control to another one, then deletes this one for good.
+
+52
+00:04:30.137 --> 00:04:32.453
+So start from the one you want to lose.
+
+53
+00:04:32.659 --> 00:04:33.803
+Here we cancel.
+
+54
+00:04:36.924 --> 00:04:38.134
+Now the report.
+
+55
+00:04:38.333 --> 00:04:39.882
+Click the export button.
+
+56
+00:04:40.134 --> 00:04:42.672
+Current view holds our twelve rows only.
+
+57
+00:04:42.857 --> 00:04:46.976
+The file has its own set of columns, whatever your table shows.
+
+58
+00:04:47.153 --> 00:04:54.087
+Current view needs an active filter or search: if you do not see it, reload the page with your filters on.
+
+59
+00:04:57.236 --> 00:04:58.959
+Last, the keyboard.
+
+60
+00:04:59.168 --> 00:05:04.180
+On any page, press Control and K, or Command and K on a Mac.
+
+61
+00:05:04.341 --> 00:05:08.366
+Type a plus sign, and the list shows what you are allowed to create.
+
+62
+00:05:11.504 --> 00:05:15.118
+Type a few letters and press Enter: the form opens.
+
+63
+00:05:15.288 --> 00:05:19.538
+We were on the home page, and we did not touch the menu on the left.
+
+64
+00:05:22.640 --> 00:05:24.969
+A slash lists commands instead.
+
+65
+00:05:25.149 --> 00:05:31.076
+Type slash, search, then a word, and press Enter to look for it in all objects.
+
+66
+00:05:31.290 --> 00:05:35.421
+The plus and the slash only work as the first character.
+
+67
+00:05:38.533 --> 00:05:43.122
+You can now shape a list, share it, and change many rows at once.
+
+68
+00:05:43.300 --> 00:05:48.062
+Remember: filter first, check the selection, then change.
+
+69
+00:05:48.242 --> 00:05:52.351
+Next, part five: get a reminder when work is late.

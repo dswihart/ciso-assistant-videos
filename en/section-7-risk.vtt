@@ -1,0 +1,469 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:03.030
+CISO Assistant, section by section.
+
+2
+00:00:03.940 --> 00:00:05.670
+Part seven: Risk.
+
+3
+00:00:06.750 --> 00:00:11.280
+The finance director has a question, and we're going to answer it in euros.
+
+4
+00:00:12.680 --> 00:00:18.610
+CISO Assistant keeps your security rules, risks, checks and proof in one place.
+
+5
+00:00:19.430 --> 00:00:25.440
+And the Risk section asks two things: what could go wrong, and how much would it hurt?
+
+6
+00:00:26.620 --> 00:00:33.290
+Today, at Acme Demo, the finance director wants to know what ransomware would cost us in a year.
+
+7
+00:00:34.260 --> 00:00:38.130
+And the endpoint protection we're planning, is it worth its price?
+
+8
+00:00:39.580 --> 00:00:42.820
+Let's start with the first page, Risk assessments.
+
+9
+00:00:43.640 --> 00:00:45.750
+It gives the everyday answer.
+
+10
+00:00:46.560 --> 00:00:49.590
+This enterprise review holds nine scenarios.
+
+11
+00:00:50.290 --> 00:00:54.580
+Each one is scored for how likely it is, and how much it would hurt.
+
+12
+00:00:55.370 --> 00:00:58.250
+Then it comes out low, medium or high.
+
+13
+00:00:59.170 --> 00:01:01.340
+That's clear, and it's quick.
+
+14
+00:01:02.290 --> 00:01:05.860
+But finance can't put the word high in a budget.
+
+15
+00:01:07.310 --> 00:01:10.790
+The page Risk scenarios shows them all together.
+
+16
+00:01:11.520 --> 00:01:16.680
+For each one, you see the threat, the controls in place, and the current level.
+
+17
+00:01:17.730 --> 00:01:21.580
+The residual level is what's left after the extra controls.
+
+18
+00:01:22.280 --> 00:01:28.380
+So if you read down the Current level column, you find the worst risks in the whole company.
+
+19
+00:01:29.780 --> 00:01:32.630
+But who decides that a risk is high?
+
+20
+00:01:33.630 --> 00:01:37.160
+When nobody's sure, there's the Scoring assistant.
+
+21
+00:01:38.190 --> 00:01:45.020
+You choose a risk matrix, and answer questions about the attacker, the weakness and the damage.
+
+22
+00:01:45.940 --> 00:01:47.860
+It then proposes a level.
+
+23
+00:01:49.040 --> 00:01:50.690
+It's only a starting point, though.
+
+24
+00:01:51.390 --> 00:01:52.670
+You still decide.
+
+25
+00:01:54.670 --> 00:01:59.280
+Sometimes, a client or a regulator asks for a particular method.
+
+26
+00:02:00.230 --> 00:02:04.710
+EBIOS RM comes from France, and it works in five workshops.
+
+27
+00:02:05.450 --> 00:02:08.770
+You frame the study, and look at who might attack you.
+
+28
+00:02:09.470 --> 00:02:13.980
+Then you work out how, first in broad strokes and then in detail.
+
+29
+00:02:14.680 --> 00:02:17.590
+The last workshop decides what to do about it.
+
+30
+00:02:18.990 --> 00:02:22.800
+Threat modeling goes deeper, on one system.
+
+31
+00:02:23.640 --> 00:02:27.930
+It lays out an attack as a chain, one technique after another.
+
+32
+00:02:28.940 --> 00:02:34.320
+The techniques come from a public catalog of attacker methods, called MITRE ATT&amp;CK.
+
+33
+00:02:35.270 --> 00:02:40.190
+An administrator has to switch this page on, together with the TTP catalogs.
+
+34
+00:02:41.590 --> 00:02:45.920
+All of these are guesses, until you know what's really weak.
+
+35
+00:02:47.220 --> 00:02:49.640
+That's what the Vulnerabilities page is for.
+
+36
+00:02:50.510 --> 00:02:56.440
+It lists known weaknesses, with a severity and a due date, and the overdue ones show in red.
+
+37
+00:02:57.290 --> 00:02:59.370
+So it tells you where to work first.
+
+38
+00:03:01.420 --> 00:03:04.520
+But we still don't have a figure in euros.
+
+39
+00:03:05.280 --> 00:03:09.560
+Only one page gives us that: CRQ studies.
+
+40
+00:03:10.580 --> 00:03:14.340
+CRQ stands for cyber risk quantification.
+
+41
+00:03:15.160 --> 00:03:19.110
+You estimate how likely an attack is, and what it could cost.
+
+42
+00:03:20.070 --> 00:03:23.130
+The app then plays out many possible years.
+
+43
+00:03:24.110 --> 00:03:26.780
+Let's start our own study, with the add button.
+
+44
+00:03:28.230 --> 00:03:33.210
+We give the study a name, and choose the domain Acme Demo.
+
+45
+00:03:34.000 --> 00:03:35.340
+Then we save.
+
+46
+00:03:36.840 --> 00:03:38.660
+The study opens empty.
+
+47
+00:03:39.530 --> 00:03:47.440
+On the right, three figures are waiting: the loss today, the loss after treatment, and the difference between them.
+
+48
+00:03:48.640 --> 00:03:51.340
+You'll see the letters ALE here.
+
+49
+00:03:52.040 --> 00:03:57.510
+That's the annual loss expectancy, or simply, the average loss in a year.
+
+50
+00:03:58.960 --> 00:04:04.650
+A study is made of scenarios, and each one is a way things could go wrong.
+
+51
+00:04:05.650 --> 00:04:09.410
+We don't have any yet, so we press Add scenario.
+
+52
+00:04:10.860 --> 00:04:11.840
+What gets hit?
+
+53
+00:04:12.810 --> 00:04:15.810
+The asset called Production line control.
+
+54
+00:04:16.670 --> 00:04:17.840
+And what hits it?
+
+55
+00:04:18.680 --> 00:04:21.260
+The threat called Ransomware deployment.
+
+56
+00:04:22.320 --> 00:04:29.600
+These are the same assets and threats that the other methods use, so the euros and the levels are talking about the same things.
+
+57
+00:04:31.600 --> 00:04:36.220
+The scenario opens, and there's already a hypothesis inside.
+
+58
+00:04:37.270 --> 00:04:41.140
+A hypothesis is simply a what-if for one year.
+
+59
+00:04:42.020 --> 00:04:45.710
+This one is called baseline, and it describes today.
+
+60
+00:04:46.720 --> 00:04:50.170
+It has no figures yet, so we open it with the pencil.
+
+61
+00:04:51.670 --> 00:04:55.130
+First, what do we already have in place?
+
+62
+00:04:56.070 --> 00:05:01.740
+Under Treatment, in Existing controls, we choose the Backup restore test.
+
+63
+00:05:02.860 --> 00:05:05.930
+Every hypothesis says which controls it counts on.
+
+64
+00:05:06.850 --> 00:05:09.520
+That's how you can compare two futures fairly.
+
+65
+00:05:10.970 --> 00:05:12.590
+Now, our estimates.
+
+66
+00:05:13.390 --> 00:05:15.920
+How likely is an attack this year?
+
+67
+00:05:16.710 --> 00:05:18.980
+We type forty percent.
+
+68
+00:05:19.950 --> 00:05:21.370
+And what would it cost?
+
+69
+00:05:22.260 --> 00:05:28.160
+Somewhere between twenty thousand and four hundred thousand euros, nine times out of ten.
+
+70
+00:05:29.380 --> 00:05:30.860
+We made these numbers up.
+
+71
+00:05:31.640 --> 00:05:37.200
+Yours would come from past incidents and from people who know, and you'd write down the source.
+
+72
+00:05:38.600 --> 00:05:41.920
+We save, and open the hypothesis.
+
+73
+00:05:42.780 --> 00:05:45.690
+A notice asks for a new simulation.
+
+74
+00:05:46.390 --> 00:05:50.830
+So we go to the bottom of the page, and click Run simulation.
+
+75
+00:05:51.980 --> 00:05:59.100
+The app now plays out many possible years, some with an attack and some without, and adds up the losses.
+
+76
+00:06:00.600 --> 00:06:03.160
+And here's the result, as a curve.
+
+77
+00:06:04.170 --> 00:06:07.100
+Along the bottom is the size of the loss.
+
+78
+00:06:07.970 --> 00:06:12.050
+Up the side is the chance of a year at least that bad.
+
+79
+00:06:13.000 --> 00:06:16.650
+It starts at forty percent, which is our chance of an attack.
+
+80
+00:06:17.530 --> 00:06:20.970
+And it falls towards zero for the very large losses.
+
+81
+00:06:22.420 --> 00:06:25.550
+So what does ransomware cost us today?
+
+82
+00:06:26.590 --> 00:06:30.460
+About fifty-four thousand euros a year, on average.
+
+83
+00:06:31.510 --> 00:06:33.390
+That counts the quiet years too.
+
+84
+00:06:34.510 --> 00:06:39.290
+In fact, in about sixty years out of a hundred, we'd lose nothing at all.
+
+85
+00:06:40.690 --> 00:06:43.870
+But an average hides the bad years.
+
+86
+00:06:44.810 --> 00:06:50.550
+In about eighteen years out of a hundred, we'd lose more than a hundred thousand euros.
+
+87
+00:06:51.520 --> 00:06:57.000
+And one year in twenty would cost at least two hundred and fifty-four thousand.
+
+88
+00:06:58.270 --> 00:07:00.790
+Remember, this isn't a prediction.
+
+89
+00:07:01.700 --> 00:07:05.390
+If the estimates are wrong, the answer is wrong too.
+
+90
+00:07:07.390 --> 00:07:09.030
+That was the first question.
+
+91
+00:07:09.810 --> 00:07:14.210
+Now for the second one: is the protection worth its price?
+
+92
+00:07:15.190 --> 00:07:19.690
+The endpoint protection is a control in Operations, and it's still planned.
+
+93
+00:07:20.530 --> 00:07:25.390
+Its annual cost is twenty-four thousand euros, a price we made up for this video.
+
+94
+00:07:26.340 --> 00:07:28.800
+The app will use that figure to compare.
+
+95
+00:07:30.250 --> 00:07:34.210
+Back on our scenario, we click New hypothesis.
+
+96
+00:07:35.090 --> 00:07:40.320
+This one describes a different future: the year when the protection is running.
+
+97
+00:07:41.770 --> 00:07:46.540
+We set the profile to Residual, which means a future situation.
+
+98
+00:07:47.740 --> 00:07:51.080
+The backup test stays under Existing controls.
+
+99
+00:07:51.830 --> 00:07:55.920
+And under Added controls, we choose the endpoint protection.
+
+100
+00:07:57.010 --> 00:07:58.950
+Those are the controls we'd have to pay for.
+
+101
+00:08:00.350 --> 00:08:05.280
+The protection should stop many attacks, so we lower our estimates.
+
+102
+00:08:05.980 --> 00:08:13.180
+We say twenty percent, and a loss between ten thousand and two hundred thousand euros.
+
+103
+00:08:13.920 --> 00:08:17.590
+That's our own judgement, so in real life you'd write down why.
+
+104
+00:08:18.670 --> 00:08:23.160
+Then we save, open the hypothesis, and run the simulation again.
+
+105
+00:08:24.610 --> 00:08:28.780
+With the protection, we'd lose about fourteen thousand euros a year.
+
+106
+00:08:29.660 --> 00:08:32.980
+So we avoid about forty and a half thousand.
+
+107
+00:08:34.190 --> 00:08:36.960
+The protection costs twenty-four thousand.
+
+108
+00:08:37.820 --> 00:08:40.990
+That leaves us about sixteen and a half thousand better off.
+
+109
+00:08:42.230 --> 00:08:50.400
+The app calls this the ROSI, the return on security investment, and here it's sixty-nine percent.
+
+110
+00:08:52.450 --> 00:08:55.220
+So, back to our finance director.
+
+111
+00:08:56.290 --> 00:09:01.880
+On our estimates, ransomware costs about fifty-four thousand euros a year.
+
+112
+00:09:02.840 --> 00:09:05.700
+With the protection, it's about fourteen thousand.
+
+113
+00:09:06.640 --> 00:09:09.980
+And yes, the protection is worth its price.
+
+114
+00:09:10.970 --> 00:09:17.880
+That's what CISO Assistant is for: an answer that finance can use, with the reasons right behind it.
+
+115
+00:09:19.330 --> 00:09:21.100
+That was the Risk section.
+
+116
+00:09:22.000 --> 00:09:28.700
+You get quick levels for every day, a method for regulators, and a price in euros when finance asks.
+
+117
+00:09:29.780 --> 00:09:34.890
+Next comes part eight, Compliance, where you check yourself against a standard.

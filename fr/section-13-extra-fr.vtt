@@ -1,0 +1,193 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.149
+CISO Assistant section par section.
+
+2
+00:00:03.849 --> 00:00:06.690
+Treizième et dernière partie : Extra.
+
+3
+00:00:07.390 --> 00:00:18.044
+Après cette vidéo, vous saurez ce que fait chaque page de la section Extra et qui peut l'utiliser, et vous aurez créé votre propre schéma de classification pour marquer un document.
+
+4
+00:00:19.894 --> 00:00:25.266
+La dernière section s'appelle « Extra », et elle façonne l'application elle-même.
+
+5
+00:00:25.966 --> 00:00:33.439
+Les autres sections contiennent vos fiches, alors que celle-ci contient les listes, les mots et les réglages qu'elles utilisent toutes.
+
+6
+00:00:34.139 --> 00:00:40.546
+La plupart de ses pages sont réservées aux administrateurs, car une petite erreur ici touche tout le monde.
+
+7
+00:00:41.816 --> 00:00:49.881
+« Étiquettes », « Terminologies », « Classifications d'objet » et « Classes d'actifs » concernent les mots et les étiquettes.
+
+8
+00:00:50.581 --> 00:00:59.799
+« Paramètres », « Sauvegarde et restauration » et « Expérimental » pilotent toute l'instance, et « Gérer les portails » est une option.
+
+9
+00:01:00.499 --> 00:01:04.362
+Le menu n'affiche que ce que votre rôle et les options permettent.
+
+10
+00:01:06.212 --> 00:01:11.406
+Une étiquette est une marque libre que vous pouvez poser sur presque n'importe quelle fiche.
+
+11
+00:01:12.106 --> 00:01:19.430
+La colonne d'utilisation compte les fiches qui portent chaque étiquette, donc les étiquettes voisines se fusionnent facilement.
+
+12
+00:01:20.700 --> 00:01:27.936
+« Terminologies » liste les champs dont votre organisation peut changer les choix, comme la relation avec un fournisseur.
+
+13
+00:01:28.636 --> 00:01:38.136
+Vous pouvez ajouter, réordonner, recolorer ou masquer des valeurs, et la sixième partie de la série « configurer » le montre en entier.
+
+14
+00:01:39.406 --> 00:01:46.065
+Une classe d'actifs dit quelle sorte de chose est un actif, comme un appareil, un logiciel ou des données.
+
+15
+00:01:46.765 --> 00:01:51.796
+Une classe peut avoir une classe parente, et vous pouvez ajouter vos propres classes.
+
+16
+00:01:53.646 --> 00:02:01.903
+« Paramètres » est le tableau de bord de toute l'instance, avec les options générales, les options de fonctionnalités et la connexion.
+
+17
+00:02:02.603 --> 00:02:10.298
+Un changement ici touche tout le monde, donc les parties un, deux et dix de la série « configurer » le détaillent.
+
+18
+00:02:11.568 --> 00:02:18.049
+« Sauvegarde et restauration » exporte la base de données, et elle peut aussi rétablir une sauvegarde.
+
+19
+00:02:18.749 --> 00:02:24.787
+Restaurer remplace les données, donc c'est réservé aux administrateurs et ne se fait qu'à dessein.
+
+20
+00:02:25.487 --> 00:02:30.163
+Avant tout changement qui touche beaucoup de fiches, faites d'abord une sauvegarde.
+
+21
+00:02:31.433 --> 00:02:37.633
+« Expérimental » réunit des outils encore à l'essai, et ils peuvent changer d'une version à l'autre.
+
+22
+00:02:38.333 --> 00:02:44.237
+Nous notons seulement que la page existe, et nous conseillons de l'utiliser sur une copie de test.
+
+23
+00:02:45.507 --> 00:02:53.098
+« Gérer les portails » construit des pages pour d'autres personnes, comme un lanceur interne avec des tuiles vers des pages choisies.
+
+24
+00:02:53.798 --> 00:03:00.738
+Un portail public, appelé centre de confiance, montre vos certifications à toute personne qui a le lien.
+
+25
+00:03:01.438 --> 00:03:06.499
+Les deux sont désactivés par défaut tant qu'un administrateur n'active pas la fonction.
+
+26
+00:03:08.349 --> 00:03:14.106
+Place au travail : le plus gros client d'Acme Demo marque ses documents avec ses propres niveaux.
+
+27
+00:03:14.806 --> 00:03:22.190
+Les niveaux sont Ouvert, Partenaire et Privé, et la page « Classifications d'objet » contient ces schémas.
+
+28
+00:03:22.890 --> 00:03:27.225
+Plusieurs schémas existent déjà dans cette démo, côte à côte.
+
+29
+00:03:28.495 --> 00:03:34.681
+Le schéma d'origine est TLP, le protocole des feux tricolores, et ses niveaux sont protégés.
+
+30
+00:03:35.381 --> 00:03:40.471
+Vous pouvez masquer ses niveaux, mais vous ne pouvez ni les supprimer ni les réordonner.
+
+31
+00:03:41.171 --> 00:03:46.084
+Les niveaux de notre client n'y figurent pas, donc nous ajoutons un schéma à nous.
+
+32
+00:03:47.354 --> 00:03:53.051
+Nous cliquons sur le bouton d'ajout, puis nous donnons au schéma un nom et un identifiant court.
+
+33
+00:03:53.751 --> 00:03:57.969
+Un schéma n'est qu'un conteneur, et tout son sens est dans ses niveaux.
+
+34
+00:03:58.669 --> 00:04:03.064
+Les schémas appartiennent à toute l'organisation et non à un seul domaine.
+
+35
+00:04:04.334 --> 00:04:08.107
+Chaque niveau a une couleur, une abréviation et un nom.
+
+36
+00:04:08.807 --> 00:04:14.490
+Nous ajoutons Ouvert en vert, Partenaire en orange et Privé en rouge, dans cet ordre.
+
+37
+00:04:15.190 --> 00:04:19.984
+L'ordre est le rang, donc les derniers niveaux sont plus sensibles que les premiers.
+
+38
+00:04:21.254 --> 00:04:27.765
+Nous ouvrons maintenant une politique dans « Documents » et nous la modifions, puis nous regardons ses champs.
+
+39
+00:04:28.465 --> 00:04:36.249
+Le champ « Classification » propose les niveaux de chaque schéma, le nôtre compris, et nous choisissons Partenaire.
+
+40
+00:04:38.099 --> 00:04:43.041
+Le niveau apparaît comme un badge coloré dans la liste des documents et dans le lecteur.
+
+41
+00:04:43.741 --> 00:04:50.726
+Aujourd'hui, ce n'est qu'un marquage visuel, et l'accès reste décidé par les domaines et les groupes d'utilisateurs.
+
+42
+00:04:52.576 --> 00:04:58.317
+Nous avons maintenant parcouru toutes les sections du menu, de la vue d'ensemble jusqu'à Extra.
+
+43
+00:04:59.017 --> 00:05:04.788
+Les premières sections contiennent vos fiches et vos règles, et celles du milieu font le travail quotidien.
+
+44
+00:05:05.488 --> 00:05:13.094
+Les tiers, la vie privée et la gestion de projet regardent vers l'extérieur et vers l'avant, et Extra façonne l'ensemble.
+
+45
+00:05:13.794 --> 00:05:19.654
+Merci d'avoir suivi cette série, et bonne continuation avec votre propre CISO Assistant.
+
+46
+00:05:20.924 --> 00:05:25.940
+Voilà pour la section « Extra », et pour la dernière partie de cette série.
+
+47
+00:05:26.640 --> 00:05:44.249
+Vous avez vu toutes les sections du menu : le début de la journée, qui voit quoi, le rayon des contenus, ce que vous protégez, le travail quotidien, les décisions, les risques, les preuves, les chiffres, les fournisseurs, le registre des données personnelles et les plans.
+
+48
+00:05:44.949 --> 00:05:46.902
+Merci de votre attention.

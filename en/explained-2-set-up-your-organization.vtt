@@ -1,0 +1,321 @@
+WEBVTT
+
+1
+00:00:01.002 --> 00:00:03.116
+CISO Assistant explained.
+
+2
+00:00:03.331 --> 00:00:06.015
+Part two: set up your organization.
+
+3
+00:00:06.222 --> 00:00:13.748
+After this video you will be able to lay out domains, perimeters and people, and to load the standards you work with.
+
+4
+00:00:16.935 --> 00:00:26.731
+In the menu on the left, Organization holds the structure of your company: Domains, Perimeters, Users, Teams and User groups.
+
+5
+00:00:26.924 --> 00:00:32.112
+Our example is Acme Demo, a made-up maker of connected home devices.
+
+6
+00:00:35.205 --> 00:00:37.802
+A domain is a container with walls.
+
+7
+00:00:37.981 --> 00:00:46.540
+Every audit, risk, asset and control is stored in one domain, and people only see the domains they have access to.
+
+8
+00:00:46.633 --> 00:00:50.318
+Global is the root, and Acme Demo sits under it.
+
+9
+00:00:53.457 --> 00:00:56.649
+Click Tree to see the same domains as a hierarchy.
+
+10
+00:00:56.857 --> 00:01:01.763
+Under Acme Demo are its sub-domains, here one workspace for each supplier.
+
+11
+00:01:04.869 --> 00:01:09.550
+A domain only needs a name, and it is created directly under Global.
+
+12
+00:01:09.766 --> 00:01:16.918
+Leave Create IAM groups ticked: the app then prepares the access groups of the domain, one for each role.
+
+13
+00:01:20.055 --> 00:01:21.520
+Open Acme Demo.
+
+14
+00:01:21.681 --> 00:01:31.377
+The tabs list what the domain isolates: sub-domains, perimeters, audits, risk assessments, assets and more, each with a count.
+
+15
+00:01:31.582 --> 00:01:35.115
+Tick Include sub-domains to count the levels below too.
+
+16
+00:01:38.177 --> 00:01:44.803
+A perimeter is a scope of work inside a domain: a product, a site or a project.
+
+17
+00:01:44.994 --> 00:01:50.520
+Acme Demo has a cloud platform, an assembly plant and an online store.
+
+18
+00:01:50.722 --> 00:01:54.226
+Audits and risk assessments are attached to a perimeter.
+
+19
+00:01:57.388 --> 00:01:59.437
+Open Device cloud platform.
+
+20
+00:01:59.641 --> 00:02:03.480
+Status says where this scope is in its life, here Production.
+
+21
+00:02:03.733 --> 00:02:06.321
+The tabs below gather the work done on it.
+
+22
+00:02:09.428 --> 00:02:11.402
+Users lists every account.
+
+23
+00:02:11.571 --> 00:02:16.503
+The columns show the user groups of each person and whether the account is active.
+
+24
+00:02:16.710 --> 00:02:19.126
+To add a colleague, click the add button.
+
+25
+00:02:22.301 --> 00:02:25.251
+Acme Demo hires an analyst, Nora.
+
+26
+00:02:25.375 --> 00:02:29.259
+Type her e-mail address: it is the only required field.
+
+27
+00:02:32.364 --> 00:02:34.853
+User groups decide what she may do.
+
+28
+00:02:35.013 --> 00:02:43.020
+Each group is one role on one domain: the Analyst group of Acme Demo gives the analyst role inside Acme Demo only.
+
+29
+00:02:43.244 --> 00:02:46.096
+Global groups give the role on every domain.
+
+30
+00:02:49.163 --> 00:02:51.683
+We save Nora without a group for now.
+
+31
+00:02:51.829 --> 00:03:00.429
+The warning above the buttons reminds you that a user has no permission by default: until she joins a group, she has access to nothing.
+
+32
+00:03:03.584 --> 00:03:07.850
+Nora is now in the list, active, with no user group yet.
+
+33
+00:03:08.023 --> 00:03:12.934
+Click the pencil on her row at any time to change her groups or her account.
+
+34
+00:03:16.076 --> 00:03:20.138
+Here are the groups the app created for Acme Demo, one for each role.
+
+35
+00:03:20.333 --> 00:03:22.693
+Reader can look but not change.
+
+36
+00:03:22.840 --> 00:03:26.147
+Analyst creates and edits the records of the domain.
+
+37
+00:03:26.392 --> 00:03:29.932
+Approver reads, and approves risk acceptances.
+
+38
+00:03:33.049 --> 00:03:39.796
+Domain manager does what an analyst does and also manages the domain, its user groups and its teams.
+
+39
+00:03:39.955 --> 00:03:47.300
+Respondent answers the audit requirements assigned to them and attaches evidence, and sees nothing else of the domain.
+
+40
+00:03:50.470 --> 00:03:53.695
+Groups that start with Global apply to every domain.
+
+41
+00:03:53.919 --> 00:04:02.115
+Global Administrator is the only role that manages users, libraries and settings, so keep it for very few people.
+
+42
+00:04:05.217 --> 00:04:10.933
+To give Nora her role, open the Analyst group of Acme Demo and click Add members.
+
+43
+00:04:11.092 --> 00:04:17.357
+Tick her name and confirm: she then has the analyst role in Acme Demo, and nowhere else.
+
+44
+00:04:17.572 --> 00:04:19.577
+Here we close without saving.
+
+45
+00:04:22.724 --> 00:04:30.715
+Teams describe how the company is organised: Acme Demo has one for the cloud platform, one for support, and more.
+
+46
+00:04:30.921 --> 00:04:34.742
+A team can be named as the owner of a control or a task.
+
+47
+00:04:37.865 --> 00:04:39.775
+Click the pencil to edit a team.
+
+48
+00:04:40.017 --> 00:04:43.212
+You choose its leader, deputies and members.
+
+49
+00:04:43.391 --> 00:04:48.550
+Under User groups, you list the groups whose rights the team passes on to these people.
+
+50
+00:04:51.687 --> 00:05:03.336
+In Catalog, Libraries is a store of ready-made packs: more than four hundred standards, regulations, control sets and risk matrices, from many countries.
+
+51
+00:05:03.519 --> 00:05:07.163
+The buttons above the table filter by what a pack contains.
+
+52
+00:05:10.253 --> 00:05:12.599
+Type in the search box, here CISA.
+
+53
+00:05:12.737 --> 00:05:19.513
+We pick the CISA Cybersecurity Performance Goals, a free set of practices from a public agency.
+
+54
+00:05:19.704 --> 00:05:21.461
+Click the eye to look inside.
+
+55
+00:05:24.562 --> 00:05:28.487
+A library can bring several kinds of objects at once.
+
+56
+00:05:28.678 --> 00:05:35.787
+This one has a framework, with its tree of requirements, thirty-seven reference controls and sixteen threats.
+
+57
+00:05:38.904 --> 00:05:42.433
+Click this icon at the end of the row to load the library.
+
+58
+00:05:42.597 --> 00:05:49.014
+Loading copies its content into your catalog, in the Global domain, so every domain can use it.
+
+59
+00:05:52.131 --> 00:06:01.104
+A message confirms the load, and the icon changes: it now unloads the library, which is possible as long as nothing uses it.
+
+60
+00:06:04.284 --> 00:06:06.945
+Frameworks lists what you can audit against.
+
+61
+00:06:07.141 --> 00:06:11.772
+The CISA framework is now there, next to the ones loaded before.
+
+62
+00:06:11.970 --> 00:06:13.428
+Click the eye to open it.
+
+63
+00:06:16.606 --> 00:06:18.989
+A framework carries its own scoring.
+
+64
+00:06:19.231 --> 00:06:24.506
+Here each requirement is scored from one to four, from Not Implemented to Fully Implemented.
+
+65
+00:06:24.668 --> 00:06:28.141
+Every audit based on this framework will use that scale.
+
+66
+00:06:31.226 --> 00:06:35.784
+Below, Associated requirements is the tree an auditor will go through.
+
+67
+00:06:35.944 --> 00:06:41.376
+Click a line to open it: Govern contains five goals, each with its description.
+
+68
+00:06:44.474 --> 00:06:49.476
+Mappings link the requirements of two frameworks, a source and a target.
+
+69
+00:06:49.656 --> 00:06:57.955
+With a mapping, the answers of an audit on one framework can be carried over to the other, so you do not assess the same thing twice.
+
+70
+00:07:01.070 --> 00:07:03.642
+Reference controls are model measures.
+
+71
+00:07:03.800 --> 00:07:09.701
+Loading added thirty-seven from CISA, each with a category and a function such as Govern.
+
+72
+00:07:09.922 --> 00:07:13.234
+When you plan your own measure, you start from one of these.
+
+73
+00:07:16.337 --> 00:07:18.586
+Threats are the things that can go wrong.
+
+74
+00:07:18.718 --> 00:07:28.017
+The Library column shows where each one comes from: this supply chain threat arrived with the CISA library, the other was written by Acme Demo.
+
+75
+00:07:31.126 --> 00:07:33.919
+A risk matrix sets how risks are rated.
+
+76
+00:07:34.099 --> 00:07:40.806
+This one crosses four levels of likelihood with four levels of impact, and the colour gives the risk level.
+
+77
+00:07:41.048 --> 00:07:43.848
+Every risk assessment uses one matrix.
+
+78
+00:07:46.958 --> 00:07:53.921
+You now know how domains and perimeters hold the work, and how user groups give each person a role on a domain.
+
+79
+00:07:54.137 --> 00:08:01.543
+You also know how libraries fill the catalog with frameworks, reference controls, threats and risk matrices.
+
+80
+00:08:01.729 --> 00:08:05.233
+Next, part three: run a compliance audit.

@@ -1,0 +1,345 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.149
+CISO Assistant section par section.
+
+2
+00:00:03.849 --> 00:00:06.794
+Sixième partie : la gouvernance.
+
+3
+00:00:07.494 --> 00:00:20.900
+Après cette vidéo, vous saurez à quoi sert chaque page de cette section, et vous aurez enregistré une exception de sécurité avec un responsable, une date de fin et une protection provisoire, puis vous l'aurez fait approuver.
+
+4
+00:00:22.750 --> 00:00:28.329
+Toute organisation a des règles de sécurité, et la réalité ne les suit pas toujours.
+
+5
+00:00:29.029 --> 00:00:33.868
+CISO Assistant réunit vos règles, vos risques, vos contrôles et vos preuves.
+
+6
+00:00:34.568 --> 00:00:45.163
+La section « Gouvernance », dans le menu à gauche, garde les décisions : ce qui a été promis, ce qui a été permis, qui était d'accord, et jusqu'à quand.
+
+7
+00:00:46.433 --> 00:00:53.402
+Notre cas : à l'usine Acme Demo de Brno, un testeur de ligne doit recevoir un correctif sous trente jours.
+
+8
+00:00:54.102 --> 00:00:57.373
+Or la ligne ne peut pas s'arrêter avant fin février.
+
+9
+00:00:58.073 --> 00:01:01.151
+Ces dix pages aident à traiter cela au grand jour.
+
+10
+00:01:01.851 --> 00:01:08.939
+« File des demandes », « Validations » et « Engagements » sont en option : un administrateur les active.
+
+11
+00:01:10.789 --> 00:01:12.787
+D'abord, les règles.
+
+12
+00:01:13.487 --> 00:01:17.882
+« Politiques » recense ce que l'organisation a décidé de suivre.
+
+13
+00:01:18.582 --> 00:01:22.637
+Une politique a un statut, et elle peut avoir un responsable.
+
+14
+00:01:23.337 --> 00:01:28.190
+Vous voyez donc quelles règles sont vraiment en vigueur, et lesquelles restent à faire.
+
+15
+00:01:29.460 --> 00:01:32.701
+Pourquoi la règle est-elle difficile à tenir à Brno ?
+
+16
+00:01:33.401 --> 00:01:40.297
+La page « Enjeux (ISO) » recense tout ce qui, dedans ou dehors, peut gêner votre sécurité.
+
+17
+00:01:40.997 --> 00:01:48.440
+Notre raison y figure déjà, en anglais dans ces données de démonstration : des équipements vieillissants à l'usine de Brno.
+
+18
+00:01:49.710 --> 00:01:55.437
+La page « Objectifs (ISO) » contient les buts, avec une échéance et une équipe.
+
+19
+00:01:56.137 --> 00:02:01.257
+Celui-ci dit que les vulnérabilités critiques des produits sont corrigées sous trente jours.
+
+20
+00:02:01.957 --> 00:02:08.630
+Dans notre histoire, l'usine s'impose la même limite pour ses machines, et notre testeur va la dépasser.
+
+21
+00:02:10.480 --> 00:02:12.967
+Comment découvre-t-on ce genre d'écart ?
+
+22
+00:02:13.667 --> 00:02:15.384
+Souvent lors d'une revue.
+
+23
+00:02:16.084 --> 00:02:19.857
+Un classeur de constats réunit tout ce qu'une revue a trouvé.
+
+24
+00:02:20.557 --> 00:02:26.388
+Celui-ci vient d'une visite de l'usine de Brno : cinq constats, dont quarante pour cent traités.
+
+25
+00:02:27.088 --> 00:02:31.497
+La page « Constats » liste les problèmes de tous les classeurs.
+
+26
+00:02:33.347 --> 00:02:36.677
+Une fois l'écart connu, quelqu'un doit décider.
+
+27
+00:02:37.377 --> 00:02:43.178
+Une acceptation de risque dit : nous connaissons ce risque, et nous acceptons de vivre avec.
+
+28
+00:02:43.878 --> 00:02:48.243
+La quatrième partie de la série « expliquée » en montre une.
+
+29
+00:02:48.943 --> 00:02:53.856
+Ici, c'est différent : nous dérogeons à une règle, et pour un temps seulement.
+
+30
+00:02:55.126 --> 00:02:57.154
+Une promesse suffirait-elle ?
+
+31
+00:02:57.854 --> 00:03:03.285
+Un engagement est une date que quelqu'un accepte de tenir, pour une mesure ou une tâche.
+
+32
+00:03:03.985 --> 00:03:09.119
+La colonne « État » indique s'il est en négociation, engagé ou tenu.
+
+33
+00:03:09.819 --> 00:03:13.341
+Mais une promesse seule n'autorise pas à enfreindre une règle.
+
+34
+00:03:14.611 --> 00:03:18.829
+Vos collègues peuvent aussi demander, avec un court formulaire.
+
+35
+00:03:19.529 --> 00:03:25.063
+Chaque demande arrive dans « File des demandes », où quelqu'un la prend en charge et décide.
+
+36
+00:03:25.763 --> 00:03:32.230
+Celle-ci, une demande de dérogation, vise à dépasser la limite de trente jours pour des caméras.
+
+37
+00:03:32.930 --> 00:03:36.260
+Notre cas est connu : allons droit au registre.
+
+38
+00:03:38.110 --> 00:03:40.936
+Ce registre est la page « Exceptions ».
+
+39
+00:03:41.636 --> 00:03:47.215
+Une exception est une autorisation écrite de s'écarter d'une règle, pour un temps limité.
+
+40
+00:03:47.915 --> 00:03:52.369
+Les colonnes montrent la gravité, le statut et la date d'expiration.
+
+41
+00:03:53.069 --> 00:03:56.428
+C'est cette date qui la sépare d'une mauvaise habitude.
+
+42
+00:03:57.128 --> 00:04:00.917
+Nous cliquons sur le bouton d'ajout, au-dessus du tableau.
+
+43
+00:04:02.187 --> 00:04:03.993
+Un formulaire s'ouvre.
+
+44
+00:04:04.693 --> 00:04:10.330
+Nous nommons l'exception, correctif du testeur reporté, et choisissons le domaine.
+
+45
+00:04:11.030 --> 00:04:17.970
+« Assigné à » désigne la personne qui en répond jusqu'au bout : Morgan, responsable de la ligne.
+
+46
+00:04:18.670 --> 00:04:24.797
+Pour « Niveau de gravité », nous choisissons « Haut », car la ligne dépend de ce testeur.
+
+47
+00:04:26.067 --> 00:04:34.146
+« Observation » contient la raison : le correctif exige un arrêt complet de la ligne, et le prochain est prévu le vingt-deux février.
+
+48
+00:04:34.846 --> 00:04:39.345
+C'est donc aussi la date d'expiration, le jour où la raison disparaît.
+
+49
+00:04:40.615 --> 00:04:44.921
+Nous avons relié le testeur sous « Actifs », puis enregistré.
+
+50
+00:04:45.621 --> 00:04:50.016
+Sur la page de l'exception, cette liste montre ce qu'elle touche.
+
+51
+00:04:50.716 --> 00:04:54.830
+« Mesures appliquées », les protections en place, est vide.
+
+52
+00:04:55.530 --> 00:04:59.082
+Jusqu'en février, rien ne couvre donc l'écart.
+
+53
+00:04:59.782 --> 00:05:04.339
+Pour y remédier, nous rouvrons l'exception avec le bouton « Modifier ».
+
+54
+00:05:06.189 --> 00:05:08.868
+Qu'est-ce qui protège le testeur en attendant ?
+
+55
+00:05:09.568 --> 00:05:15.324
+Il faut une mesure compensatoire : une autre protection, qui remplace celle qui manque.
+
+56
+00:05:16.024 --> 00:05:23.852
+Dans le formulaire, à côté de « Mesures appliquées », le bouton plus crée une nouvelle mesure, reliée à cette exception.
+
+57
+00:05:25.122 --> 00:05:32.284
+La nouvelle mesure s'appelle isoler le testeur de ligne : il est coupé du reste du réseau jusqu'à la pose du correctif.
+
+58
+00:05:32.984 --> 00:05:35.485
+Morgan en est aussi responsable.
+
+59
+00:05:36.185 --> 00:05:40.920
+L'usine vient de le faire, nous réglons donc le statut sur « Actif ».
+
+60
+00:05:41.620 --> 00:05:43.811
+L'écart est maintenant couvert.
+
+61
+00:05:45.661 --> 00:05:46.741
+Qui dit oui ?
+
+62
+00:05:47.441 --> 00:05:49.499
+Pas la personne qui demande.
+
+63
+00:05:50.199 --> 00:05:56.340
+Sur la page de l'exception, le bouton « Demander une validation » ouvre ce formulaire.
+
+64
+00:05:57.040 --> 00:06:02.974
+Nous choisissons Sam comme approbateur, et écrivons une courte note avec la date et la protection.
+
+65
+00:06:03.674 --> 00:06:07.492
+Tant que Sam n'a pas répondu, l'exception n'est qu'un brouillon.
+
+66
+00:06:08.762 --> 00:06:12.801
+Voici l'écran de Sam, connecté avec un autre compte.
+
+67
+00:06:13.501 --> 00:06:20.234
+La demande attend dans « Validations », sous « Reçues », avec notre note et un lien vers l'exception.
+
+68
+00:06:20.934 --> 00:06:23.687
+L'écart est couvert et la fin est proche.
+
+69
+00:06:24.387 --> 00:06:28.960
+Sam clique sur « Approuver », ajoute une courte note et confirme.
+
+70
+00:06:30.230 --> 00:06:34.447
+De retour sur l'exception, le statut indique « Approuvé ».
+
+71
+00:06:35.147 --> 00:06:37.870
+C'est la réponse de Sam qui l'a changé.
+
+72
+00:06:38.570 --> 00:06:44.608
+La page réunit la raison, la personne responsable, la gravité et le dernier jour.
+
+73
+00:06:45.308 --> 00:06:50.516
+C'est ce que vous montrez quand on demande pourquoi le testeur n'a pas reçu son correctif.
+
+74
+00:06:52.366 --> 00:06:53.728
+Et en février ?
+
+75
+00:06:54.428 --> 00:07:00.791
+Le « Calendrier », dans la section « Opérations », montre la date à tous ceux qui y ont accès.
+
+76
+00:07:01.491 --> 00:07:04.362
+Le point rouge du vingt-deux est notre exception.
+
+77
+00:07:05.062 --> 00:07:11.632
+Ce jour-là, la ligne s'arrête, le correctif est posé et Morgan passe le statut à « Résolu ».
+
+78
+00:07:12.902 --> 00:07:14.664
+Et si personne n'agit ?
+
+79
+00:07:15.364 --> 00:07:19.167
+La page « Analytiques » a un groupe « En retard ».
+
+80
+00:07:19.867 --> 00:07:24.217
+Il compte les exceptions encore approuvées, mais dont la date est passée.
+
+81
+00:07:24.917 --> 00:07:26.531
+Il y en a trois ici.
+
+82
+00:07:27.231 --> 00:07:31.833
+Voilà à quoi sert la gouvernance : une règle enfreinte ne se cache pas.
+
+83
+00:07:32.533 --> 00:07:35.685
+Elle a une raison, un responsable et une fin.
+
+84
+00:07:36.955 --> 00:07:44.487
+Voilà pour la section « Gouvernance » : des règles, des décisions et des promesses, réunies au même endroit.
+
+85
+00:07:45.187 --> 00:07:51.683
+Quand vous ne pouvez pas suivre une règle, écrivez-le, protégez l'écart et fixez le jour où il prend fin.
+
+86
+00:07:52.383 --> 00:07:57.681
+Ensuite, septième partie : « Risque », où vous pesez ce qui pourrait mal tourner.

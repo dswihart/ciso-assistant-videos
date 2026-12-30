@@ -1,0 +1,453 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:03.390
+CISO Assistant, section by section.
+
+2
+00:00:04.370 --> 00:00:06.800
+Part five: Operations.
+
+3
+00:00:08.020 --> 00:00:10.330
+Which of our security measures are late?
+
+4
+00:00:11.620 --> 00:00:17.200
+Today, we'll get the answer, and then we'll have it every Monday, without asking.
+
+5
+00:00:19.250 --> 00:00:25.320
+CISO Assistant keeps your security rules, risks, checks and proof in one place.
+
+6
+00:00:26.590 --> 00:00:30.180
+Operations is where all of that becomes daily work.
+
+7
+00:00:31.470 --> 00:00:34.170
+At Acme Demo, Alex looks after it.
+
+8
+00:00:35.260 --> 00:00:39.200
+And Alex has one question: which of our measures are late?
+
+9
+00:00:40.650 --> 00:00:44.570
+There are eight pages in this section, listed here in the menu.
+
+10
+00:00:45.730 --> 00:00:48.210
+We'll visit them with that question in mind.
+
+11
+00:00:49.090 --> 00:00:54.260
+And the last one, Workflows, will answer it for us, week after week.
+
+12
+00:00:55.710 --> 00:00:58.460
+The first page is the most important one.
+
+13
+00:00:59.340 --> 00:01:04.070
+Applied controls are the security measures that your company really runs.
+
+14
+00:01:04.960 --> 00:01:07.020
+In the demo, there are nineteen.
+
+15
+00:01:07.850 --> 00:01:10.610
+Each one has a status, and an ETA.
+
+16
+00:01:11.350 --> 00:01:12.620
+That's its target date.
+
+17
+00:01:13.740 --> 00:01:15.520
+So when is a control late?
+
+18
+00:01:16.430 --> 00:01:19.330
+When that date has passed, and it still isn't active.
+
+19
+00:01:20.780 --> 00:01:25.990
+A lot of controls depend on small jobs that come back again and again.
+
+20
+00:01:27.040 --> 00:01:29.220
+Here, they're called tasks.
+
+21
+00:01:30.130 --> 00:01:32.900
+There are twenty-four of them in this list.
+
+22
+00:01:33.850 --> 00:01:36.470
+For each one, you see when it's due next.
+
+23
+00:01:37.870 --> 00:01:44.270
+Control Plan shows the same tasks on a timeline, with one column for each month.
+
+24
+00:01:45.300 --> 00:01:50.110
+The Outstanding button counts the ones that are still waiting for somebody.
+
+25
+00:01:51.510 --> 00:01:53.750
+Would you rather see it by date?
+
+26
+00:01:54.860 --> 00:02:01.070
+The Calendar puts everything in the month on one page, and the legend explains the colors.
+
+27
+00:02:02.230 --> 00:02:04.980
+It's a good page to open on a Monday morning.
+
+28
+00:02:07.030 --> 00:02:09.320
+People also need to know the rules.
+
+29
+00:02:10.020 --> 00:02:12.530
+So Documents keeps the written texts.
+
+30
+00:02:13.400 --> 00:02:21.160
+There are thirteen of them here, in four kinds: policies, procedures, charters and meeting minutes.
+
+31
+00:02:22.110 --> 00:02:24.600
+And you can link a document to a control.
+
+32
+00:02:26.100 --> 00:02:27.810
+And when something goes wrong?
+
+33
+00:02:28.640 --> 00:02:30.580
+That goes into Incidents.
+
+34
+00:02:31.530 --> 00:02:34.940
+There are twelve in the demo, each with its own status.
+
+35
+00:02:35.910 --> 00:02:42.710
+If you look closely at an incident, you'll often find a control that was missing, or late.
+
+36
+00:02:44.210 --> 00:02:46.030
+X-rays is different.
+
+37
+00:02:46.750 --> 00:02:48.690
+It doesn't check your computers.
+
+38
+00:02:49.400 --> 00:02:51.110
+It checks your own records.
+
+39
+00:02:52.060 --> 00:02:57.000
+Here, it finds twenty errors, and nineteen hundred warnings.
+
+40
+00:02:57.910 --> 00:03:01.130
+So run it before you show your figures to anyone.
+
+41
+00:03:01.870 --> 00:03:04.140
+It's better if you find the gaps first.
+
+42
+00:03:06.190 --> 00:03:08.320
+So, which measures are late?
+
+43
+00:03:09.120 --> 00:03:11.570
+Somebody could make that list every Monday.
+
+44
+00:03:12.350 --> 00:03:14.950
+But at Acme Demo, nobody does.
+
+45
+00:03:15.910 --> 00:03:18.170
+This is a job for Workflows.
+
+46
+00:03:18.920 --> 00:03:23.440
+The page is there once an administrator has switched the feature on, as in this demo.
+
+47
+00:03:24.890 --> 00:03:27.100
+Five workflows are here already.
+
+48
+00:03:27.800 --> 00:03:29.730
+They're examples that come with the demo.
+
+49
+00:03:30.660 --> 00:03:33.960
+We'll build our own, with the add button above the list.
+
+50
+00:03:35.360 --> 00:03:37.570
+It starts with a small form.
+
+51
+00:03:38.330 --> 00:03:42.570
+We type a name, and keep the domain Acme Demo.
+
+52
+00:03:43.460 --> 00:03:45.200
+Then we click Save.
+
+53
+00:03:46.600 --> 00:03:48.450
+This is the builder.
+
+54
+00:03:49.450 --> 00:03:52.300
+On the left, you have the steps you can use.
+
+55
+00:03:53.230 --> 00:03:56.590
+In the middle, there's the canvas, where you put them together.
+
+56
+00:03:57.540 --> 00:03:59.390
+One box is already there.
+
+57
+00:04:00.170 --> 00:04:04.150
+It's the trigger, and it decides when a run begins.
+
+58
+00:04:05.600 --> 00:04:09.210
+First, the app has to look at our controls.
+
+59
+00:04:09.910 --> 00:04:15.290
+So we drag an Action onto the canvas, and draw a line from the trigger.
+
+60
+00:04:16.440 --> 00:04:21.750
+On the right, we choose Read objects, and then Applied control.
+
+61
+00:04:23.250 --> 00:04:25.700
+But we don't want all nineteen.
+
+62
+00:04:26.400 --> 00:04:27.930
+We want the late ones.
+
+63
+00:04:28.630 --> 00:04:31.630
+So under Filters, we set two conditions.
+
+64
+00:04:32.410 --> 00:04:34.780
+The ETA is lower than today.
+
+65
+00:04:35.480 --> 00:04:38.430
+And the word today always means the day of the run.
+
+66
+00:04:39.380 --> 00:04:42.010
+Then, the status isn't active.
+
+67
+00:04:42.800 --> 00:04:45.000
+So only unfinished work is left.
+
+68
+00:04:46.450 --> 00:04:49.080
+The next steps need to know what was found.
+
+69
+00:04:49.900 --> 00:04:51.870
+That's what a variable is for.
+
+70
+00:04:52.610 --> 00:04:55.650
+Think of it as a box with a label on it.
+
+71
+00:04:56.480 --> 00:04:58.060
+We fill two of them.
+
+72
+00:04:58.850 --> 00:05:03.900
+One holds the number of matches, and the other holds the name of the first one.
+
+73
+00:05:05.300 --> 00:05:08.220
+Then we add a second action, called Log.
+
+74
+00:05:09.180 --> 00:05:11.900
+It writes one line in the record of the run.
+
+75
+00:05:12.940 --> 00:05:16.820
+The line is made of normal words, plus our two variables.
+
+76
+00:05:17.730 --> 00:05:20.040
+Those go between double braces.
+
+77
+00:05:21.440 --> 00:05:22.460
+Does it work?
+
+78
+00:05:23.430 --> 00:05:24.300
+Let's try it.
+
+79
+00:05:25.550 --> 00:05:30.020
+We click Execute, at the top right, and it runs once.
+
+80
+00:05:31.260 --> 00:05:35.730
+Until we publish it, a run only uses our own permissions.
+
+81
+00:05:36.430 --> 00:05:38.830
+So trying it costs nothing.
+
+82
+00:05:40.280 --> 00:05:41.630
+There's the green tick.
+
+83
+00:05:42.500 --> 00:05:43.390
+It worked.
+
+84
+00:05:44.360 --> 00:05:47.160
+And the log line has real values in it.
+
+85
+00:05:48.270 --> 00:05:49.680
+Ten controls are late.
+
+86
+00:05:50.860 --> 00:05:55.230
+The first one is called Vulnerability handling and disclosure.
+
+87
+00:05:56.460 --> 00:05:59.110
+So now Alex has an answer for today.
+
+88
+00:06:00.560 --> 00:06:02.640
+Would you like to see how it got there?
+
+89
+00:06:03.490 --> 00:06:06.570
+Click the eye icon, Show on canvas.
+
+90
+00:06:07.780 --> 00:06:09.620
+The steps that ran are green.
+
+91
+00:06:10.390 --> 00:06:14.040
+If one had failed, it would be red, and you could read why.
+
+92
+00:06:15.540 --> 00:06:18.600
+But Alex doesn't want to click every week.
+
+93
+00:06:19.480 --> 00:06:21.080
+So we publish.
+
+94
+00:06:22.330 --> 00:06:26.750
+First, a window tells us that the workflow will run in our name.
+
+95
+00:06:27.780 --> 00:06:31.860
+It asks for one permission: to view applied controls.
+
+96
+00:06:33.050 --> 00:06:36.220
+A workflow can never do more than the person who publishes it.
+
+97
+00:06:37.720 --> 00:06:39.510
+Then it needs a clock.
+
+98
+00:06:40.620 --> 00:06:44.870
+We add a Schedule trigger, and connect it to the first step.
+
+99
+00:06:46.100 --> 00:06:55.340
+The timing is written as a short code, called a cron expression: thirty, eight, star, star, one.
+
+100
+00:06:56.540 --> 00:07:00.100
+That means Monday, at eight thirty, Prague time.
+
+101
+00:07:01.550 --> 00:07:04.680
+A new schedule always starts switched off.
+
+102
+00:07:05.510 --> 00:07:08.960
+That's on purpose, so nothing ever starts by surprise.
+
+103
+00:07:10.010 --> 00:07:11.200
+We publish again.
+
+104
+00:07:12.270 --> 00:07:15.740
+Then we turn it on, with the switch in the Triggers panel.
+
+105
+00:07:17.140 --> 00:07:21.520
+Now it says Enabled, and the panel shows when it'll run next.
+
+106
+00:07:22.640 --> 00:07:25.400
+From here on, nobody has to remember.
+
+107
+00:07:26.480 --> 00:07:28.860
+The list of late controls makes itself.
+
+108
+00:07:30.260 --> 00:07:32.930
+So, which measures are late?
+
+109
+00:07:33.910 --> 00:07:37.380
+Every Monday, CISO Assistant counts them for Alex.
+
+110
+00:07:38.150 --> 00:07:40.390
+And it doesn't have to stop at counting.
+
+111
+00:07:41.220 --> 00:07:45.830
+The same builder can create a control, or send you a summary by email.
+
+112
+00:07:47.280 --> 00:07:56.820
+That was Operations: controls, tasks, documents, dates and incidents, and a workflow that keeps watch for you.
+
+113
+00:07:57.889 --> 00:08:02.559
+Next comes part six, Governance, where the decisions are kept.

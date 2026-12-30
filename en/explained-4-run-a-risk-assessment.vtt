@@ -1,0 +1,361 @@
+WEBVTT
+
+1
+00:00:01.002 --> 00:00:03.118
+CISO Assistant explained.
+
+2
+00:00:03.353 --> 00:00:05.966
+Part four: run a risk assessment.
+
+3
+00:00:06.142 --> 00:00:15.416
+After this video you will be able to describe your assets, score a risk scenario on a matrix, decide how to treat it and show the result.
+
+4
+00:00:18.526 --> 00:00:21.293
+A risk assessment starts with what you protect.
+
+5
+00:00:21.463 --> 00:00:26.168
+In the menu on the left, open Assets management, then Assets.
+
+6
+00:00:26.357 --> 00:00:30.982
+Each row is an asset, with its type and its security targets.
+
+7
+00:00:34.095 --> 00:00:36.122
+Open Production line control.
+
+8
+00:00:36.328 --> 00:00:40.903
+Its type is Primary: a business activity that creates value.
+
+9
+00:00:41.060 --> 00:00:45.042
+Supporting assets are the systems that the activity runs on.
+
+10
+00:00:48.217 --> 00:00:55.540
+Depends on lists the supporting assets under it: the assembly controllers, a cluster and the SCADA server.
+
+11
+00:00:55.740 --> 00:00:59.089
+A risk on one of them is a risk for the activity.
+
+12
+00:01:02.186 --> 00:01:10.700
+On the right, Security targets say how much the asset needs integrity, availability and safety, here four on each.
+
+13
+00:01:13.799 --> 00:01:19.933
+A business impact analysis asks another question: how bad is an outage as time passes?
+
+14
+00:01:20.097 --> 00:01:24.389
+This one covers the Brno assembly line and three of its assets.
+
+15
+00:01:24.589 --> 00:01:26.332
+Click Impact over time.
+
+16
+00:01:29.538 --> 00:01:34.428
+For each asset, the table shows the impact from one hour to seven days.
+
+17
+00:01:34.641 --> 00:01:40.090
+For Production line control, the financial impact is critical after three days.
+
+18
+00:01:40.274 --> 00:01:44.475
+These figures justify the impact you choose in a risk scenario.
+
+19
+00:01:47.546 --> 00:01:50.593
+A risk matrix is the scale you score with.
+
+20
+00:01:50.755 --> 00:01:56.036
+Risk matrices are in the Catalog section of the menu and come from libraries.
+
+21
+00:01:56.201 --> 00:01:59.086
+Click the eye on the five by five matrix.
+
+22
+00:02:02.188 --> 00:02:06.395
+Each row is a likelihood, which the forms call probability.
+
+23
+00:02:06.578 --> 00:02:08.650
+Each column is an impact.
+
+24
+00:02:08.838 --> 00:02:15.689
+The colour of a cell is the risk level for that pair: likely and critical, for example, is red.
+
+25
+00:02:18.809 --> 00:02:26.755
+Below the grid, Risk levels explains the colours, from very low to very high, and says which levels are acceptable.
+
+26
+00:02:29.886 --> 00:02:34.263
+Now open Risk, then Risk assessments, in the menu on the left.
+
+27
+00:02:34.439 --> 00:02:38.186
+An assessment holds the risk scenarios of one perimeter.
+
+28
+00:02:38.379 --> 00:02:40.322
+Click the add button to create one.
+
+29
+00:02:43.440 --> 00:02:49.628
+Give the assessment a name, choose its domain, then its perimeter: here the Brno assembly plant.
+
+30
+00:02:49.804 --> 00:02:52.704
+The perimeter says what the assessment covers.
+
+31
+00:02:55.801 --> 00:03:00.135
+Then choose the Risk matrix: every scenario will be scored on it.
+
+32
+00:03:00.323 --> 00:03:03.595
+Risk tolerance, just below, is optional.
+
+33
+00:03:03.787 --> 00:03:07.917
+If you set it, the Within tolerance column checks each scenario.
+
+34
+00:03:08.070 --> 00:03:09.295
+Then click Save.
+
+35
+00:03:12.469 --> 00:03:15.747
+The new assessment opens, with no scenario yet.
+
+36
+00:03:15.922 --> 00:03:18.697
+A scenario is one way things can go wrong.
+
+37
+00:03:18.932 --> 00:03:24.262
+Click Add risk scenario, name it, here ransomware stops packing, and save.
+
+38
+00:03:27.479 --> 00:03:32.319
+The scenario appears as a row in the assessment, still without any level.
+
+39
+00:03:32.491 --> 00:03:35.446
+Click the pencil at the end of the row to describe it.
+
+40
+00:03:38.589 --> 00:03:40.305
+The edit form opens.
+
+41
+00:03:40.487 --> 00:03:45.053
+Assets says what is hit: the production line and its SCADA server.
+
+42
+00:03:45.260 --> 00:03:49.174
+Threats says how: ransomware, a threat from the catalog.
+
+43
+00:03:52.256 --> 00:03:58.860
+Under Current risk, Existing controls lists what already protects you: here a backup restore test.
+
+44
+00:03:59.050 --> 00:04:03.860
+Then score the risk as it is today: likely, with a critical impact.
+
+45
+00:04:04.036 --> 00:04:06.182
+The matrix answers: high.
+
+46
+00:04:09.305 --> 00:04:11.367
+A high risk needs a decision.
+
+47
+00:04:11.526 --> 00:04:19.363
+Treatment decision, at the top, says whether the risk is mitigated, accepted, avoided or transferred.
+
+48
+00:04:19.540 --> 00:04:22.918
+We choose Mitigated, which means adding controls.
+
+49
+00:04:26.013 --> 00:04:33.761
+Under Residual risk, Extra controls are the controls you plan to add: network segmentation and change management.
+
+50
+00:04:33.944 --> 00:04:37.985
+Then score the risk once they are in place: here it falls to low.
+
+51
+00:04:38.148 --> 00:04:39.237
+Click Save.
+
+52
+00:04:42.336 --> 00:04:54.006
+Back in the assessment, one row tells the whole story: the threat, the existing controls, the current level in red, the extra controls and the residual level in green.
+
+53
+00:04:57.226 --> 00:05:00.056
+Click Action plan at the top of the assessment.
+
+54
+00:05:00.239 --> 00:05:06.943
+The two extra controls are listed with their status, progress and target date, under ETA.
+
+55
+00:05:07.084 --> 00:05:10.145
+This is the to-do list the assessment produces.
+
+56
+00:05:13.253 --> 00:05:16.481
+Back in the assessment, click Risk trajectory.
+
+57
+00:05:16.632 --> 00:05:22.188
+On Current risk, our scenario sits on a red cell, where likely meets critical.
+
+58
+00:05:25.306 --> 00:05:27.075
+Click Residual risk.
+
+59
+00:05:27.248 --> 00:05:30.535
+The same scenario has moved to a green cell.
+
+60
+00:05:30.702 --> 00:05:34.258
+The two positions show what the planned controls will buy you.
+
+61
+00:05:37.344 --> 00:05:40.632
+A real assessment holds many scenarios.
+
+62
+00:05:40.812 --> 00:05:42.995
+This enterprise review has nine.
+
+63
+00:05:43.244 --> 00:05:48.419
+Three buttons sum it up: Action plan, Analytics and Risk trajectory.
+
+64
+00:05:48.602 --> 00:05:49.933
+Click Analytics.
+
+65
+00:05:53.049 --> 00:06:00.032
+Treatment distribution shows how the nine risks are handled: eight are mitigated and one is accepted.
+
+66
+00:06:00.221 --> 00:06:04.302
+The chart on its left spreads the scenarios over the threats they use.
+
+67
+00:06:07.409 --> 00:06:15.583
+Assets at risk counts the scenarios that touch each asset: the online store web front comes first, with three.
+
+68
+00:06:15.803 --> 00:06:19.143
+Strength of knowledge shows how sure you are of your scores.
+
+69
+00:06:22.277 --> 00:06:27.795
+On the full assessment, Risk trajectory shows all nine scenarios on one grid.
+
+70
+00:06:28.001 --> 00:06:29.953
+Eight of them move towards green.
+
+71
+00:06:33.020 --> 00:06:38.346
+Some risks are not worth reducing further: someone with authority must accept them.
+
+72
+00:06:38.542 --> 00:06:45.391
+A risk acceptance, in the Governance section, names the scenarios, an Approver and an Expiry date.
+
+73
+00:06:45.565 --> 00:06:49.704
+Submit sends it to the approver, who accepts or rejects it.
+
+74
+00:06:52.817 --> 00:06:55.047
+The app offers two other methods.
+
+75
+00:06:55.230 --> 00:06:58.505
+EBIOS RM guides you through five workshops.
+
+76
+00:06:58.685 --> 00:07:05.680
+The first three set the scope, name the risk origins, and build strategic scenarios with your stakeholders.
+
+77
+00:07:08.767 --> 00:07:13.480
+Workshop four details the attack paths as operational scenarios.
+
+78
+00:07:13.668 --> 00:07:17.771
+Workshop five generates a risk assessment like the one we made.
+
+79
+00:07:17.983 --> 00:07:20.055
+A tick marks each finished step.
+
+80
+00:07:23.240 --> 00:07:29.134
+CRQ studies, short for cyber risk quantification, are the quantitative method.
+
+81
+00:07:29.335 --> 00:07:33.342
+Each scenario gets a probability and a loss range in money.
+
+82
+00:07:33.588 --> 00:07:46.845
+A simulation gives the yearly loss to expect, in Current ALE and Residual ALE: for ransomware, 379 thousand euros today and 72 thousand after treatment.
+
+83
+00:07:49.967 --> 00:07:51.404
+Not sure how to score?
+
+84
+00:07:51.590 --> 00:07:58.905
+The Scoring assistant, in the Risk section, asks about the attacker, the weakness and the business damage.
+
+85
+00:07:59.097 --> 00:08:02.280
+Tick Ignore to answer the technical questions instead.
+
+86
+00:08:05.398 --> 00:08:14.652
+At the bottom, the answers become a Probability, an Impact and a Risk level on your matrix: here very likely, serious and medium.
+
+87
+00:08:14.891 --> 00:08:17.031
+A starting point for your scenario.
+
+88
+00:08:20.091 --> 00:08:27.597
+A risk assessment links assets, threats and controls, and scores each scenario before and after treatment.
+
+89
+00:08:27.780 --> 00:08:32.982
+Acceptances, analytics and the two other methods build on the same objects.
+
+90
+00:08:33.163 --> 00:08:36.399
+Next, part five: day-to-day work.

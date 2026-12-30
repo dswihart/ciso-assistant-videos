@@ -1,0 +1,97 @@
+WEBVTT
+
+1
+00:00:00.998 --> 00:00:03.083
+CISO Assistant on your phone.
+
+2
+00:00:03.345 --> 00:00:05.303
+Part twelve: compliance.
+
+3
+00:00:08.422 --> 00:00:11.330
+Open the menu and tap Compliance.
+
+4
+00:00:11.522 --> 00:00:16.762
+It holds a summary, your audits, technical postures and evidences.
+
+5
+00:00:19.876 --> 00:00:23.514
+Summary groups your audits by framework or by domain.
+
+6
+00:00:23.738 --> 00:00:27.953
+Search for a framework, then tap its card to open the report.
+
+7
+00:00:31.073 --> 00:00:39.489
+The report adds up every audit of that framework, so you see how many requirements are compliant, partial or not yet assessed.
+
+8
+00:00:42.609 --> 00:00:46.271
+Under Audits, search for your audit and tap the eye.
+
+9
+00:00:46.399 --> 00:00:49.567
+This example uses a NIST CSF audit.
+
+10
+00:00:52.695 --> 00:00:54.999
+Below the charts are the audit buttons.
+
+11
+00:00:55.190 --> 00:01:00.247
+Table mode shows all the requirements on one long page, ready to assess.
+
+12
+00:01:03.342 --> 00:01:06.613
+The Progress bar shows how far the audit is.
+
+13
+00:01:06.785 --> 00:01:12.093
+Table of Contents jumps to a section, and requirements follow one under another.
+
+14
+00:01:15.184 --> 00:01:21.115
+On each requirement, tap a result, such as Partially compliant, then a status.
+
+15
+00:01:21.298 --> 00:01:23.868
+You do it all without leaving the page.
+
+16
+00:01:26.950 --> 00:01:32.335
+On the audit, Action plan lists the linked controls with status and progress.
+
+17
+00:01:32.539 --> 00:01:38.238
+Analytics gives the overview, and Flash mode lets you update controls one by one.
+
+18
+00:01:41.303 --> 00:01:49.092
+The Evidences button lists every proof attached to this audit, directly or through its controls, with its status.
+
+19
+00:01:52.253 --> 00:01:56.150
+From the Evidences page, this button opens the review queue.
+
+20
+00:01:59.234 --> 00:02:04.581
+Pick an item under To review, read the file, then tap Approve or Reject.
+
+21
+00:02:07.710 --> 00:02:11.506
+Technical postures hold automated checks of your systems.
+
+22
+00:02:11.684 --> 00:02:15.619
+The Current posture shows the pass rate and the assets covered.
+
+23
+00:02:18.737 --> 00:02:22.545
+You have followed compliance from the summary down to the evidence.
+
+24
+00:02:22.735 --> 00:02:25.907
+Next, part thirteen: metrology.

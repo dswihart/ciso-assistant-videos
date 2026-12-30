@@ -1,0 +1,181 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.149
+CISO Assistant section par section.
+
+2
+00:00:03.849 --> 00:00:06.972
+Douzième partie : la gestion de projet.
+
+3
+00:00:07.672 --> 00:00:22.646
+Après cette vidéo, vous saurez à quoi servent les projets, les collections, les matrices de responsabilités et les homologations, et vous aurez monté un projet d'homologation avec sa charte, son budget, son équipe et sa décision formelle.
+
+4
+00:00:24.496 --> 00:00:28.980
+Un objectif comme l'homologation d'une usine demande un plan autour de lui.
+
+5
+00:00:29.680 --> 00:00:35.614
+Le plan dit qui pilote, qui fait quoi, pour quand, pour combien, et qui décide.
+
+6
+00:00:36.314 --> 00:00:42.839
+« Gestion de projet » porte ce plan, et un administrateur active ce module récent par une option.
+
+7
+00:00:44.109 --> 00:00:49.141
+La section compte quatre pages, et les « Projets » sont les plans eux-mêmes.
+
+8
+00:00:49.841 --> 00:00:55.745
+Les « Collections » regroupent les audits, les preuves et les politiques dont un projet dépend.
+
+9
+00:00:56.445 --> 00:01:04.391
+Les « Matrices de responsabilités » disent qui fait quoi, et les « Homologations » consignent une décision formelle.
+
+10
+00:01:05.661 --> 00:01:12.438
+Un projet a un « Type » : portefeuille, programme ou projet, et ils s'empilent les uns sur les autres.
+
+11
+00:01:13.138 --> 00:01:18.791
+Chaque ligne montre le statut, la couleur de santé, le responsable et l'avancement.
+
+12
+00:01:19.491 --> 00:01:25.987
+Un périmètre est ce que vous évaluez, alors qu'un projet planifie le travail pour atteindre un objectif.
+
+13
+00:01:27.257 --> 00:01:33.502
+Une collection est un lot choisi à la main d'enregistrements comme des audits, des preuves et des politiques.
+
+14
+00:01:34.202 --> 00:01:38.730
+Elle n'a pas de statut propre, et créer un projet en crée une du même nom.
+
+15
+00:01:40.000 --> 00:01:46.511
+Une matrice de responsabilités est un tableau d'activités et de personnes, avec un rôle dans chaque case.
+
+16
+00:01:47.211 --> 00:01:52.997
+Le « Modèle » fixe la famille de rôles, et nous en construirons une dans la suite.
+
+17
+00:01:54.267 --> 00:02:01.207
+Une homologation est une autorisation formelle donnée par une autorité, avec un statut et une date d'expiration.
+
+18
+00:02:01.907 --> 00:02:06.021
+Nous en construirons une aussi, mais il nous faut d'abord le projet.
+
+19
+00:02:07.871 --> 00:02:13.923
+Place au travail : un client exige l'homologation de sécurité de l'usine de Brno en six mois.
+
+20
+00:02:14.623 --> 00:02:22.125
+Un audit, des politiques, une exception et quatre personnes sont concernés, donc nous cliquons sur le bouton d'ajout.
+
+21
+00:02:23.395 --> 00:02:30.409
+Le « Type » reste Projet, et « Assigné à » est la personne qui pilote le projet au quotidien.
+
+22
+00:02:31.109 --> 00:02:35.948
+Le statut est « Planification », et la case en bas crée la collection liée.
+
+23
+00:02:37.218 --> 00:02:44.425
+À l'enregistrement, le projet s'ouvre avec son statut, sa santé, sa priorité et son avancement en haut.
+
+24
+00:02:45.125 --> 00:02:53.885
+Dessous se trouvent les onglets « Charte », « Suivi », « Périmètre », « Liens » et « Personnes », que nous remplissons tour à tour.
+
+25
+00:02:55.155 --> 00:03:02.021
+L'onglet « Charte » contient les raisons : « Finalité » dit pourquoi et « Objectifs » dit quoi.
+
+26
+00:03:02.721 --> 00:03:09.054
+« Critères de succès » dit comment nous saurons, et cela répond à la question posée six mois plus tard.
+
+27
+00:03:10.324 --> 00:03:16.213
+Dans l'onglet « Suivi », nous fixons les dates de début et de fin et le « Budget prévu ».
+
+28
+00:03:16.913 --> 00:03:21.634
+Le chiffre est fictif, et le détail des coûts vit sur les mesures elles-mêmes.
+
+29
+00:03:22.904 --> 00:03:27.565
+L'onglet « Liens » montre la collection créée en même temps que le projet.
+
+30
+00:03:28.265 --> 00:03:34.007
+Cette collection est le périmètre, donc l'audit, les politiques et l'exception y entrent.
+
+31
+00:03:35.277 --> 00:03:41.581
+Viennent ensuite les personnes : nous créons une matrice de responsabilités avec un nom et un « Modèle ».
+
+32
+00:03:42.281 --> 00:03:51.144
+RACI compte quatre rôles, réalisateur, approbateur, consulté et informé, et le modèle est verrouillé après l'enregistrement.
+
+33
+00:03:52.414 --> 00:03:58.511
+Nous ajoutons les personnes en colonnes et les activités en lignes, et un clic sur une case donne un rôle.
+
+34
+00:03:59.211 --> 00:04:04.020
+La règle à vérifier est que chaque activité a exactement un approbateur.
+
+35
+00:04:05.290 --> 00:04:13.236
+De retour sur le projet, l'onglet « Liens » liste les matrices de responsabilités, et nous y rattachons la nôtre.
+
+36
+00:04:13.936 --> 00:04:18.627
+Le plan, le périmètre et les personnes sont maintenant sur une seule page.
+
+37
+00:04:19.897 --> 00:04:26.778
+Voici la partie formelle : nous démarrons une homologation avec une catégorie, un statut et la collection.
+
+38
+00:04:27.478 --> 00:04:33.708
+L'autorité est celle qui décide, soit une entité enregistrée, soit un nom en texte libre.
+
+39
+00:04:34.978 --> 00:04:42.495
+Sous « Plus », la « Checklist » est un audit, et son avancement pilote la barre de progression de l'homologation.
+
+40
+00:04:43.195 --> 00:04:49.247
+Personne ne saisit de pourcentage, et la date de commission et la durée donnent la date d'expiration.
+
+41
+00:04:51.097 --> 00:04:56.055
+La page montre la décision, la collection et l'avancement de la checklist.
+
+42
+00:04:56.755 --> 00:05:04.050
+Le projet dit comment avance le travail, la matrice dit qui s'en charge, et l'homologation dit ce qui a été décidé.
+
+43
+00:05:05.320 --> 00:05:11.757
+Voilà pour la section « Gestion de projet » : le plan autour du travail que les autres sections mesurent.
+
+44
+00:05:12.457 --> 00:05:17.310
+C'est la partie la plus récente de l'application : attendez-vous à des évolutions.
+
+45
+00:05:18.010 --> 00:05:25.187
+Ensuite, treizième et dernière partie : « Extra », les listes et les réglages qui façonnent toute l'application.

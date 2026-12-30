@@ -1,0 +1,237 @@
+WEBVTT
+
+1
+00:00:00.941 --> 00:00:03.940
+Adapter CISO Assistant à votre organisation.
+
+2
+00:00:04.747 --> 00:00:07.490
+Première partie : raccourcir le menu.
+
+3
+00:00:08.301 --> 00:00:15.361
+L’application est faite pour toutes sortes d’organisations, elle montre donc au départ bien plus que ce dont chacune a besoin.
+
+4
+00:00:16.213 --> 00:00:20.294
+Dans cette série, quelques choix suffisent pour l’adapter à la vôtre.
+
+5
+00:00:24.178 --> 00:00:28.070
+Un CISO est la personne chargée de la sécurité de l’information.
+
+6
+00:00:28.901 --> 00:00:36.898
+CISO Assistant réunit ce travail en un seul endroit : les règles que suit une organisation, ses risques, ses audits et les preuves.
+
+7
+00:00:37.864 --> 00:00:40.860
+Chacun voit ce qui est fait et ce qui reste à faire.
+
+8
+00:00:41.747 --> 00:00:44.803
+Mais cela ne marche que si les gens s’en servent vraiment.
+
+9
+00:00:48.546 --> 00:00:55.719
+Voici ce que voit Robin, qui travaille dans notre entreprise fictive, Acme Demo, dont les données sont en anglais.
+
+10
+00:00:56.557 --> 00:01:00.054
+Le menu à gauche a tant de parties qu’elles ne tiennent pas à l’écran.
+
+11
+00:01:00.906 --> 00:01:05.525
+Il semble finir à « Gestion des tiers », mais il y en a d’autres plus bas.
+
+12
+00:01:09.292 --> 00:01:14.309
+Il faut faire défiler le menu pour voir apparaître « Vie privée » et « Extra ».
+
+13
+00:01:15.149 --> 00:01:19.470
+On se perdait dans ce long menu, et certains n’ouvraient plus l’application.
+
+14
+00:01:20.283 --> 00:01:24.119
+À la fin de cette vidéo, le menu entier tiendra à l’écran.
+
+15
+00:01:27.888 --> 00:01:31.564
+Un administrateur peut raccourcir le menu pour tout le monde.
+
+16
+00:01:32.456 --> 00:01:36.109
+Chez Acme Demo, c’est Alex, et voici son écran.
+
+17
+00:01:36.916 --> 00:01:43.707
+Alex fait défiler le menu à gauche, clique sur « Extra » pour l’ouvrir, puis sur « Paramètres ».
+
+18
+00:01:47.552 --> 00:01:50.951
+Alex clique ensuite sur l’onglet « Fonctionnalités ».
+
+19
+00:01:51.841 --> 00:01:54.935
+C’est simplement la liste des parties de l’application.
+
+20
+00:01:55.743 --> 00:01:58.148
+Une tuile bleue et cochée est activée.
+
+21
+00:01:59.014 --> 00:02:03.403
+Une tuile blanche est désactivée, et certaines sont blanches dès le départ.
+
+22
+00:02:07.235 --> 00:02:10.067
+Alex descend jusqu’au groupe « Opérations ».
+
+23
+00:02:10.901 --> 00:02:16.510
+Pour chaque tuile bleue, Alex se pose une seule question : est-ce que quelqu’un s’en sert ici ?
+
+24
+00:02:17.287 --> 00:02:20.960
+« Métriques » suit des chiffres dans le temps, mois après mois.
+
+25
+00:02:21.815 --> 00:02:25.568
+Acme Demo est petite, et personne n’a le temps de le faire.
+
+26
+00:02:29.398 --> 00:02:32.242
+Alex clique donc sur la tuile « Métriques ».
+
+27
+00:02:33.111 --> 00:02:37.186
+La coche disparaît et la tuile devient blanche : elle est désactivée.
+
+28
+00:02:40.997 --> 00:02:47.715
+Dans le même groupe, « Incidents » est le journal de ce qui s’est mal passé, par exemple un ordinateur perdu.
+
+29
+00:02:48.560 --> 00:02:54.947
+Acme Demo l’a essayé quelque temps, mais le support informatique note déjà tout cela dans son propre outil.
+
+30
+00:02:55.739 --> 00:02:59.971
+Personne ne veut le faire deux fois : Alex clique aussi sur cette tuile.
+
+31
+00:03:03.740 --> 00:03:08.988
+Un groupe plus bas se trouve « Tiers », que le menu appelle « Gestion des tiers ».
+
+32
+00:03:09.848 --> 00:03:12.492
+Cette partie sert à suivre les fournisseurs.
+
+33
+00:03:13.395 --> 00:03:18.710
+L’équipe des achats le fait déjà avec sa propre liste, donc Alex la désactive aussi.
+
+34
+00:03:22.437 --> 00:03:28.441
+Vers la fin de la page, « Vie privée » contient les listes sur les données personnelles que la loi demande.
+
+35
+00:03:29.364 --> 00:03:34.533
+Un avocat externe les tient pour Acme Demo, donc Alex désactive cette partie.
+
+36
+00:03:35.355 --> 00:03:41.146
+Les tuiles bleues à côté peuvent rester ainsi : toute la partie « Vie privée » quitte le menu.
+
+37
+00:03:44.880 --> 00:03:48.043
+Jusqu’ici, rien n’a changé pour personne.
+
+38
+00:03:48.855 --> 00:03:54.683
+Alex clique sur « Enregistrer », en bas de la page, et un message confirme la mise à jour.
+
+39
+00:03:55.678 --> 00:03:58.143
+Le choix vaut pour toute l’organisation.
+
+40
+00:03:58.972 --> 00:04:01.823
+Il suffit à chacun d’actualiser la page.
+
+41
+00:04:05.612 --> 00:04:08.507
+Revenons à Robin, sur la même page qu’avant.
+
+42
+00:04:09.372 --> 00:04:15.840
+Une fois la page actualisée, « Métriques », « Gestion des tiers » et « Vie privée » ont disparu.
+
+43
+00:04:16.640 --> 00:04:20.679
+Le menu entier tient maintenant à l’écran, jusqu’à « Extra ».
+
+44
+00:04:24.432 --> 00:04:27.563
+« Incidents » était une ligne dans « Opérations ».
+
+45
+00:04:28.404 --> 00:04:33.918
+Robin clique sur « Opérations » pour l’ouvrir, et cette ligne n’est plus dans la liste.
+
+46
+00:04:34.772 --> 00:04:37.133
+Tout ce qui y était noté est-il perdu ?
+
+47
+00:04:37.957 --> 00:04:40.094
+Non, c’est seulement hors de vue.
+
+48
+00:04:43.857 --> 00:04:47.867
+Supposons qu’Acme Demo veuille finalement utiliser « Incidents ».
+
+49
+00:04:48.674 --> 00:04:54.654
+Alex retourne dans l’onglet « Fonctionnalités » et clique sur la tuile, qui redevient bleue.
+
+50
+00:04:55.486 --> 00:05:00.096
+Puis Alex clique sur « Enregistrer », car sans cela rien ne change.
+
+51
+00:05:03.817 --> 00:05:09.225
+Robin actualise la page, ouvre « Opérations » et clique sur « Incidents ».
+
+52
+00:05:10.022 --> 00:05:13.070
+Tout ce qui avait été noté est encore dans la liste.
+
+53
+00:05:13.927 --> 00:05:19.697
+Vous pouvez donc désactiver une partie sans crainte, et la faire revenir le jour où vous en avez besoin.
+
+54
+00:05:23.455 --> 00:05:25.394
+Voilà pourquoi c’est important.
+
+55
+00:05:26.221 --> 00:05:30.463
+Robin clique sur « Conformité », puis sur « Audits ».
+
+56
+00:05:31.326 --> 00:05:37.964
+Un audit vérifie si l’on suit un ensemble de règles, et la colonne « Avancement » montre où en est chacun.
+
+57
+00:05:38.730 --> 00:05:44.787
+Quand on trouve son travail, on le tient à jour, et chacun peut se fier à ce que montre l’application.
+
+58
+00:05:48.519 --> 00:05:53.237
+Vos collègues ont maintenant un menu court : ils trouvent leur travail et le tiennent à jour.
+
+59
+00:05:54.285 --> 00:05:58.745
+Ensuite, la deuxième partie : donner un numéro à chaque fiche.

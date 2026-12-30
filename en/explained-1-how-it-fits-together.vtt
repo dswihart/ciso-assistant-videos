@@ -1,0 +1,349 @@
+WEBVTT
+
+1
+00:00:01.002 --> 00:00:03.116
+CISO Assistant explained.
+
+2
+00:00:03.349 --> 00:00:05.721
+Part one: how it fits together.
+
+3
+00:00:05.902 --> 00:00:13.571
+After this video you will be able to name the main objects of the app, say how they link to each other, and find them in the menu.
+
+4
+00:00:16.636 --> 00:00:20.945
+A risk and compliance tool answers four questions in one place.
+
+5
+00:00:21.134 --> 00:00:22.541
+What must we comply with?
+
+6
+00:00:22.825 --> 00:00:24.006
+What could go wrong?
+
+7
+00:00:24.214 --> 00:00:25.536
+What do we do about it?
+
+8
+00:00:25.788 --> 00:00:27.095
+And how do we prove it?
+
+9
+00:00:30.272 --> 00:00:34.318
+After you sign in, CISO Assistant opens on Analytics.
+
+10
+00:00:34.512 --> 00:00:39.699
+The menu is on the left, the page is in the middle, and Search is at the top right.
+
+11
+00:00:42.806 --> 00:00:44.720
+The menu follows your work.
+
+12
+00:00:44.923 --> 00:00:47.158
+Overview holds the dashboards.
+
+13
+00:00:47.327 --> 00:00:58.183
+Organization holds domains and people, Catalog holds ready-made content, Assets management lists what you protect, and Operations holds the daily work.
+
+14
+00:01:01.274 --> 00:01:04.126
+Governance holds policies and findings.
+
+15
+00:01:04.280 --> 00:01:08.856
+Risk and Compliance hold risk assessments, audits and evidence.
+
+16
+00:01:09.055 --> 00:01:15.459
+Metrology, Third parties and Privacy cover metrics, suppliers and personal data.
+
+17
+00:01:15.567 --> 00:01:21.077
+Project management and Extra, at the bottom, hold projects and settings.
+
+18
+00:01:24.200 --> 00:01:26.248
+Here is the whole app as one map.
+
+19
+00:01:26.415 --> 00:01:32.740
+Libraries on the left feed your work, a domain holds it, and analytics reads it from the top.
+
+20
+00:01:32.922 --> 00:01:35.446
+Let us follow the map box by box.
+
+21
+00:01:38.559 --> 00:01:39.895
+Start with the frame.
+
+22
+00:01:40.117 --> 00:01:46.341
+A domain is a space for one organization or one unit, and it decides who can see what.
+
+23
+00:01:46.518 --> 00:01:51.400
+A perimeter is a scope inside it, such as a product or a site.
+
+24
+00:01:54.500 --> 00:01:57.136
+Under Organization, click Domains.
+
+25
+00:01:57.303 --> 00:02:02.015
+The List and Tree buttons switch between a table and a tree of domains.
+
+26
+00:02:02.185 --> 00:02:08.057
+Our made-up company is the Acme Demo domain, a maker of connected home devices.
+
+27
+00:02:08.224 --> 00:02:10.347
+Click the eye on its row to open it.
+
+28
+00:02:13.441 --> 00:02:17.389
+Lower on the page, the domain lists everything it holds.
+
+29
+00:02:17.565 --> 00:02:25.520
+Each tab is one kind of object with a count: audits, risk assessments, assets, applied controls and more.
+
+30
+00:02:25.720 --> 00:02:31.288
+The Perimeters tab is open: a product, a plant, an online store.
+
+31
+00:02:34.411 --> 00:02:36.672
+You do not start from a blank page.
+
+32
+00:02:36.845 --> 00:02:44.836
+A library is a ready-made package of content: frameworks, reference controls, threats and risk matrices.
+
+33
+00:02:47.943 --> 00:02:50.396
+Under Catalog, click Libraries.
+
+34
+00:02:50.561 --> 00:02:57.960
+The buttons at the top filter by what a library brings, such as reference controls, risk matrices and threats.
+
+35
+00:02:58.162 --> 00:03:05.153
+Here Frameworks is on, and we searched for the NIST Cybersecurity Framework, NIST CSF for short.
+
+36
+00:03:08.278 --> 00:03:12.654
+A framework is a list of requirements, such as NIST CSF.
+
+37
+00:03:12.894 --> 00:03:19.059
+An audit takes one framework and checks your organization against it, one requirement at a time.
+
+38
+00:03:22.209 --> 00:03:25.046
+Under Compliance, Audits lists every audit.
+
+39
+00:03:25.293 --> 00:03:33.884
+This one checks the Acme Demo domain against one framework, NIST CSF, and the bar on its row shows how far it has progressed.
+
+40
+00:03:34.078 --> 00:03:35.545
+Click the eye to open it.
+
+41
+00:03:38.748 --> 00:03:42.884
+Inside the audit, the requirements of the framework form a tree.
+
+42
+00:03:43.132 --> 00:03:48.181
+Each one gets its own result, and the coloured bars add the results up for each group.
+
+43
+00:03:48.349 --> 00:03:51.343
+This requirement about backups is compliant.
+
+44
+00:03:51.524 --> 00:03:55.079
+Next, we open the applied control that answers it.
+
+45
+00:03:58.178 --> 00:04:03.165
+An applied control is something you really do, such as testing your backups.
+
+46
+00:04:03.352 --> 00:04:08.733
+It can start from a reference control in a library, and evidence proves that it is done.
+
+47
+00:04:11.866 --> 00:04:14.929
+Here is the applied control Backup restore test.
+
+48
+00:04:15.118 --> 00:04:21.469
+The reference control line shows where it comes from, and its status says whether it is really in place.
+
+49
+00:04:24.590 --> 00:04:31.688
+The tabs below show its links: evidence, requirement assessments, risk scenarios and assets.
+
+50
+00:04:31.860 --> 00:04:37.784
+The open tab lists the requirements this control answers, with our backup requirement among them.
+
+51
+00:04:37.986 --> 00:04:42.778
+One control can answer several requirements and reduce several risks.
+
+52
+00:04:45.912 --> 00:04:49.279
+Evidence is the proof, as a file or a link.
+
+53
+00:04:49.469 --> 00:04:55.453
+This report has a status and an expiry date, so the app can warn you when the proof gets old.
+
+54
+00:04:58.564 --> 00:04:59.992
+Now the risk side.
+
+55
+00:05:00.194 --> 00:05:01.938
+Assets are what you protect.
+
+56
+00:05:02.128 --> 00:05:10.917
+A risk assessment lists scenarios: a threat hits an asset, a risk matrix rates it, and applied controls bring the risk down.
+
+57
+00:05:14.085 --> 00:05:24.534
+Under Assets management, Assets lists what matters to the company: primary assets such as customer accounts, and supporting assets such as the mobile app.
+
+58
+00:05:24.750 --> 00:05:30.770
+For each asset you say how much confidentiality, integrity and availability it needs.
+
+59
+00:05:33.870 --> 00:05:39.344
+In this risk assessment, the first scenario is ransomware halting an assembly line.
+
+60
+00:05:39.585 --> 00:05:46.690
+Its existing control is our Backup restore test, and more controls bring the level from very high down to low.
+
+61
+00:05:49.814 --> 00:05:53.825
+Further down, the same scenarios sit on the risk matrix.
+
+62
+00:05:53.992 --> 00:05:58.477
+The higher and the further right a scenario is, the worse the risk.
+
+63
+00:05:58.665 --> 00:06:01.481
+The matrix itself comes from a library.
+
+64
+00:06:04.563 --> 00:06:11.753
+The same domain also keeps findings from tests and audits, incidents, third parties and privacy records.
+
+65
+00:06:11.933 --> 00:06:14.805
+Later parts of this series come back to each of them.
+
+66
+00:06:17.929 --> 00:06:21.455
+Under Operations, Incidents records what went wrong.
+
+67
+00:06:21.687 --> 00:06:26.114
+Each incident has a status, a severity and a detection source.
+
+68
+00:06:29.234 --> 00:06:39.500
+Under Governance, a findings binder groups the findings of one test or audit, such as a penetration test, and shows how far their treatment has progressed.
+
+69
+00:06:42.603 --> 00:06:47.791
+Under Third parties, Entities lists suppliers, partners and customers.
+
+70
+00:06:47.948 --> 00:06:51.300
+Each one has a relationship with you and can be assessed.
+
+71
+00:06:54.411 --> 00:06:59.588
+Under Privacy, Processings is the register of what you do with personal data.
+
+72
+00:06:59.757 --> 00:07:04.044
+Each row is one processing, with its status and its nature.
+
+73
+00:07:07.189 --> 00:07:10.326
+Because everything is linked, the app can add it all up.
+
+74
+00:07:10.600 --> 00:07:16.107
+Analytics reads your controls, audits and risks, and turns them into figures.
+
+75
+00:07:16.286 --> 00:07:20.302
+The same figures feed the reports, which part nine covers.
+
+76
+00:07:23.417 --> 00:07:32.096
+The first tab opens with four figures: Active controls, Average progress, Non compliant items and Risk scenarios.
+
+77
+00:07:32.282 --> 00:07:35.557
+Below them, the app lists what is urgent or late.
+
+78
+00:07:38.654 --> 00:07:43.856
+To jump anywhere, click Search at the top right, or press Control and K.
+
+79
+00:07:43.932 --> 00:07:47.958
+Pick a page from the list, or type its name to go there directly.
+
+80
+00:07:51.031 --> 00:07:56.173
+If no page matches your words, press Enter to search inside every object.
+
+81
+00:07:56.383 --> 00:08:04.666
+For restore test, the app finds our applied control, its evidence and a task: the links of the map, in one list.
+
+82
+00:08:07.779 --> 00:08:08.959
+That is the map.
+
+83
+00:08:09.118 --> 00:08:17.993
+Libraries feed audits and risk assessments, applied controls answer both, evidence proves them, and analytics reads it all.
+
+84
+00:08:18.182 --> 00:08:23.159
+A separate series of short tutorials shows CISO Assistant on a phone.
+
+85
+00:08:26.342 --> 00:08:32.906
+CISO Assistant keeps requirements, risks, controls and evidence in one place, and links them.
+
+86
+00:08:33.061 --> 00:08:36.830
+Once you know the map, every page is easy to place.
+
+87
+00:08:37.046 --> 00:08:40.399
+Next, part two: set up your organization.

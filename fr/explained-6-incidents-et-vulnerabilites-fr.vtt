@@ -1,0 +1,353 @@
+WEBVTT
+
+1
+00:00:00.937 --> 00:00:02.893
+CISO Assistant expliqué.
+
+2
+00:00:03.735 --> 00:00:06.983
+Sixième partie : incidents et vulnérabilités.
+
+3
+00:00:07.864 --> 00:00:16.949
+Après cette vidéo, vous saurez consigner un incident de la première alerte à sa clôture, suivre les faiblesses connues et voir le travail de suivi qu'ils entraînent.
+
+4
+00:00:20.805 --> 00:00:25.486
+Dans le menu à gauche, ouvrez « Opérations », puis « Incidents ».
+
+5
+00:00:26.326 --> 00:00:31.710
+Un incident demande une réponse : une attaque, une panne, un portable perdu.
+
+6
+00:00:35.456 --> 00:00:37.251
+Chaque ligne est un incident.
+
+7
+00:00:38.082 --> 00:00:41.344
+Pour en déclarer un, cliquez sur le bouton d'ajout.
+
+8
+00:00:42.161 --> 00:00:48.221
+Notre histoire fictive : une nuit, un compte administrateur se connecte au cloud des appareils.
+
+9
+00:00:52.098 --> 00:00:57.868
+Donnez à l'incident un identifiant et un nom clair, décrivez les faits et choisissez son domaine.
+
+10
+00:00:58.732 --> 00:01:01.820
+« Remonté le » est le moment où votre équipe l'a su.
+
+11
+00:01:05.551 --> 00:01:09.855
+Le champ de détection dit si l'alerte vient de votre équipe ou de l'extérieur.
+
+12
+00:01:10.801 --> 00:01:12.778
+Le statut de départ est nouveau.
+
+13
+00:01:13.669 --> 00:01:19.453
+Pour « Niveau de gravité », nous choisissons modérée : l'impact n'est pas encore clair.
+
+14
+00:01:23.286 --> 00:01:26.567
+Sous « Plus », reliez ce que l'incident touche.
+
+15
+00:01:27.361 --> 00:01:35.042
+« Qualifications » dit ce qui est en jeu, « Actifs » désigne les systèmes touchés et « Menaces » le type d'attaque.
+
+16
+00:01:35.927 --> 00:01:38.256
+Puis cliquez sur « Enregistrer ».
+
+17
+00:01:42.024 --> 00:01:44.179
+L'incident a maintenant sa page.
+
+18
+00:01:45.030 --> 00:01:48.228
+Ses détails sont à gauche, avec l'actif en lien.
+
+19
+00:01:49.077 --> 00:01:52.905
+À droite, « Ajouter un événement » alimente l'historique.
+
+20
+00:01:56.682 --> 00:01:58.499
+Une entrée est un fait daté.
+
+21
+00:01:59.359 --> 00:02:07.521
+Choisissez son « Type », vérifiez « Horodatage », écrivez une « Entrée » courte et détaillez sous « Observation ».
+
+22
+00:02:08.345 --> 00:02:10.597
+Vous pouvez joindre des « Preuves ».
+
+23
+00:02:14.466 --> 00:02:21.676
+Après « Enregistrer », l'entrée apparaît plus bas, dans l'onglet « Historique », avec son heure et son auteur.
+
+24
+00:02:22.568 --> 00:02:24.750
+L'historique se lit comme un récit.
+
+25
+00:02:28.502 --> 00:02:31.407
+L'équipe confirme que le mot de passe a été volé.
+
+26
+00:02:32.268 --> 00:02:41.637
+Sur la page de modification, passez « Statut » à en cours et « Niveau de gravité » à majeure, puis cliquez sur « Enregistrer ».
+
+27
+00:02:45.392 --> 00:02:47.111
+Revenez à l'historique.
+
+28
+00:02:47.966 --> 00:02:53.355
+CISO Assistant a ajouté deux entrées : le changement de statut et celui de gravité.
+
+29
+00:02:54.192 --> 00:02:58.571
+Elles ne peuvent pas être supprimées : vous pouvez seulement y ajouter une note.
+
+30
+00:03:02.319 --> 00:03:05.793
+Chaque action de la réponse devient une entrée d'atténuation.
+
+31
+00:03:06.612 --> 00:03:10.879
+Ici, le mot de passe est réinitialisé et les sessions sont fermées.
+
+32
+00:03:11.727 --> 00:03:14.797
+On saura ce qui a été fait, quand et par qui.
+
+33
+00:03:18.513 --> 00:03:21.029
+Pourquoi cette connexion était-elle possible ?
+
+34
+00:03:21.864 --> 00:03:31.900
+Cette fenêtre, ouverte par la main de l'onglet « Vulnérabilités », relie une fiche existante : le serveur Kubernetes joignable depuis le réseau d'entreprise.
+
+35
+00:03:35.672 --> 00:03:38.965
+La vulnérabilité est maintenant rattachée à l'incident.
+
+36
+00:03:39.843 --> 00:03:45.299
+Sa ligne en dit déjà long : exploitable, gravité haute, échéance dépassée.
+
+37
+00:03:49.072 --> 00:03:54.086
+Dans l'onglet « Mesures appliquées », reliez les mesures qui évitent une récidive.
+
+38
+00:03:55.038 --> 00:03:58.780
+Ici, la séparation des réseaux, encore en cours.
+
+39
+00:03:59.781 --> 00:04:02.510
+L'incident est une bonne raison de la terminer.
+
+40
+00:04:06.266 --> 00:04:08.203
+Certaines suites sont ponctuelles.
+
+41
+00:04:09.105 --> 00:04:13.319
+Dans l'onglet « Tâches », le bouton d'ajout ouvre ce formulaire.
+
+42
+00:04:14.231 --> 00:04:17.122
+Donnez un nom et une « Date d'échéance ».
+
+43
+00:04:17.938 --> 00:04:20.563
+La tâche est créée déjà reliée à l'incident.
+
+44
+00:04:24.338 --> 00:04:28.070
+La tâche est dans la liste, et les onglets comptent ce qui est relié.
+
+45
+00:04:28.930 --> 00:04:31.784
+Toutes les suites de l'incident partent de sa page.
+
+46
+00:04:35.547 --> 00:04:39.475
+Quand la situation est sûre, ouvrez la page de modification.
+
+47
+00:04:40.306 --> 00:04:44.623
+Renseignez « Résolu le » et passez « Statut » à résolu.
+
+48
+00:04:48.323 --> 00:04:56.216
+Plus bas, écrivez la « Résolution », ce que vous avez fait, et la « Cause racine », pourquoi cela a pu arriver.
+
+49
+00:04:57.079 --> 00:04:59.404
+Puis cliquez sur « Enregistrer ».
+
+50
+00:05:03.174 --> 00:05:08.276
+Après le bilan, une dernière modification passe « Statut » à fermé.
+
+51
+00:05:09.129 --> 00:05:16.600
+Un incident fermé reste : sa page garde les dates, la « Résolution », la « Cause racine » et ses liens.
+
+52
+00:05:17.430 --> 00:05:22.489
+Une fausse alerte reçoit le statut rejeté ; aucun des deux ne compte plus comme ouvert.
+
+53
+00:05:26.269 --> 00:05:30.929
+L'historique garde tout dans l'ordre, de la détection en bas à la fermeture en haut.
+
+54
+00:05:31.808 --> 00:05:34.131
+C'est ce que vous montrez à un auditeur.
+
+55
+00:05:37.945 --> 00:05:47.304
+Le bouton « Exporter » produit un rapport : un fichier texte modifiable, ou un PDF avec les détails et tout l'historique, prêt à partager.
+
+56
+00:05:51.040 --> 00:05:57.441
+Voyons l'autre versant : dans le menu à gauche, ouvrez « Risque », puis « Vulnérabilités ».
+
+57
+00:05:58.290 --> 00:06:02.378
+Une vulnérabilité est une faiblesse connue, exploitée ou non.
+
+58
+00:06:03.197 --> 00:06:08.278
+Le bouton d'ajout en crée une, avec un formulaire proche de celui d'un incident.
+
+59
+00:06:12.045 --> 00:06:23.063
+Le statut dit où en est une faiblesse : potentielle, donc soupçonnée, exploitable, donc confirmée, et elle peut finir atténuée, corrigée ou non exploitable.
+
+60
+00:06:23.910 --> 00:06:26.287
+La gravité dit si elle est sérieuse.
+
+61
+00:06:27.144 --> 00:06:35.180
+La colonne « SLA », le délai convenu, compare la « Date d'échéance » à aujourd'hui et affiche les retards en rouge.
+
+62
+00:06:38.922 --> 00:06:40.972
+Ouvrez celle de notre incident.
+
+63
+00:06:41.788 --> 00:06:49.603
+La carte à droite la résume : gravité, statut et retard, puis les dates de détection, d'échéance et de correction.
+
+64
+00:06:53.331 --> 00:06:55.168
+Les onglets montrent ses liens.
+
+65
+00:06:55.977 --> 00:06:58.681
+« Actifs » : ce qui porte la faiblesse.
+
+66
+00:06:59.506 --> 00:07:02.752
+« Mesures appliquées » : ce qui la corrige ou la réduit.
+
+67
+00:07:03.569 --> 00:07:05.949
+« Exceptions » : un délai accepté.
+
+68
+00:07:09.704 --> 00:07:13.875
+Ouvrez l'onglet « Incidents » : notre incident fermé y figure.
+
+69
+00:07:14.804 --> 00:07:19.412
+Les liens vont dans les deux sens : on voit ici que cette faiblesse a déjà servi.
+
+70
+00:07:23.189 --> 00:07:28.267
+Sur la page de modification, mettez la fiche à jour quand la situation change.
+
+71
+00:07:29.083 --> 00:07:36.057
+La règle réseau en place, passez « Statut » à atténuée ou corrigée : l'alerte de retard disparaît.
+
+72
+00:07:36.920 --> 00:07:39.619
+Ici, nous cliquons sur « Annuler ».
+
+73
+00:07:43.422 --> 00:07:49.794
+Les faiblesses arrivent souvent par lots : un test d'intrusion, un audit, des signalements externes.
+
+74
+00:07:50.607 --> 00:07:57.043
+Sous « Gouvernance », les « Classeurs de constats » regroupent chaque lot, avec sa progression.
+
+75
+00:08:00.774 --> 00:08:06.790
+Ouvrez un classeur, puis un constat : ici, une faiblesse signalée de l'extérieur.
+
+76
+00:08:07.685 --> 00:08:12.512
+Ses onglets le relient aux vulnérabilités qu'il a révélées et aux mesures qui y répondent.
+
+77
+00:08:13.463 --> 00:08:15.957
+Les constats alimentent donc le même suivi.
+
+78
+00:08:19.706 --> 00:08:21.487
+Voici la mesure reliée.
+
+79
+00:08:22.344 --> 00:08:28.106
+Ses onglets comptent les constats, vulnérabilités et incidents qui en dépendent, dont le nôtre.
+
+80
+00:08:29.057 --> 00:08:31.231
+Cela justifie sa priorité.
+
+81
+00:08:35.038 --> 00:08:38.287
+Dernière étape : « Analytiques », en haut du menu.
+
+82
+00:08:39.076 --> 00:08:45.469
+Dans l'onglet « Synthèse », un encadré compte les incidents ouverts et les vulnérabilités en retard.
+
+83
+00:08:46.343 --> 00:08:49.466
+L'onglet « Opérations » détaille les incidents.
+
+84
+00:08:53.224 --> 00:09:01.974
+Voici sa section « Incidents » : le total, ceux du mois et ceux encore ouverts, puis des graphiques par gravité et par qualification.
+
+85
+00:09:02.819 --> 00:09:04.269
+Le nôtre y est compté.
+
+86
+00:09:08.052 --> 00:09:15.280
+Un incident garde son historique, ses liens et son rapport, et une vulnérabilité montre où elle en est et ce qui la corrige.
+
+87
+00:09:16.131 --> 00:09:21.163
+Les deux mènent à des mesures, des tâches et des constats que vous suivez dans les analytiques.
+
+88
+00:09:22.009 --> 00:09:25.022
+Ensuite, septième partie : les tiers.

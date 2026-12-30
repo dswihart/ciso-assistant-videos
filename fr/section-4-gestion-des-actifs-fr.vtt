@@ -1,0 +1,213 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.149
+CISO Assistant section par section.
+
+2
+00:00:03.849 --> 00:00:07.223
+Quatrième partie : la gestion des actifs.
+
+3
+00:00:07.923 --> 00:00:17.364
+Après cette vidéo, vous saurez lister ce que vous protégez, relier ce qui dépend l'un de l'autre, et mesurer à quelle vitesse une panne devient inacceptable.
+
+4
+00:00:19.214 --> 00:00:24.940
+Un risque pèse toujours sur quelque chose, comme un service, un système ou des données.
+
+5
+00:00:25.640 --> 00:00:29.740
+La section « Gestion des actifs » liste ces choses.
+
+6
+00:00:30.440 --> 00:00:36.433
+Elle pose aussi une question difficile : si cela s'arrête, à quelle vitesse cela fait-il mal ?
+
+7
+00:00:37.703 --> 00:00:39.819
+La section compte deux pages.
+
+8
+00:00:40.519 --> 00:00:48.066
+« Actifs » est l'inventaire, et « Bilan d'Impact sur l'Activité » étudie ce que coûte une panne au fil du temps.
+
+9
+00:00:48.766 --> 00:00:52.806
+La seconde page demande que sa fonctionnalité soit activée.
+
+10
+00:00:54.076 --> 00:01:00.172
+Chaque ligne est un actif, avec un « Type » et les cibles de sécurité dont il a besoin.
+
+11
+00:01:00.872 --> 00:01:06.495
+Un actif peut être une activité, un jeu de données, un serveur ou une personne.
+
+12
+00:01:07.765 --> 00:01:14.010
+Un actif primaire est ce dont l'entreprise a besoin, et un actif support est ce sur quoi il repose.
+
+13
+00:01:14.710 --> 00:01:20.910
+« Production line control » est primaire, et il dépend des automates et des serveurs listés dessous.
+
+14
+00:01:22.180 --> 00:01:31.414
+Les « Cibles de sécurité » disent combien l'actif exige de confidentialité, d'intégrité, de disponibilité et plus encore.
+
+15
+00:01:32.114 --> 00:01:41.155
+Les indicateurs de restauration comptent trois durées, RTO, RPO et MTD, qui décrivent la rapidité et l'ampleur de la reprise.
+
+16
+00:01:42.425 --> 00:01:51.673
+Les onglets en dessous montrent ce qui pointe vers cet actif, comme des audits, des constats, des scénarios de risque, des incidents et des mesures.
+
+17
+00:01:52.373 --> 00:01:57.744
+On peut donc demander, depuis un actif, ce qui le menace et ce qui le protège.
+
+18
+00:01:59.595 --> 00:02:07.851
+Voici le travail : Acme Demo lance un service de support client, et le responsable demande combien de temps il peut être arrêté.
+
+19
+00:02:08.551 --> 00:02:13.346
+D'abord nous enregistrons ce qu'il est, donc nous cliquons sur le bouton d'ajout.
+
+20
+00:02:14.616 --> 00:02:22.636
+Nous nommons l'actif, choisissons le domaine Acme Demo et gardons le type primaire, car l'entreprise a besoin de ce service.
+
+21
+00:02:23.336 --> 00:02:27.065
+Il nous faut ensuite enregistrer le système qui le fait tourner.
+
+22
+00:02:28.335 --> 00:02:35.290
+Le service repose sur un système de tickets, que nous créons donc comme deuxième actif, de type support.
+
+23
+00:02:35.990 --> 00:02:41.051
+Dans le champ « Est une dépendance de ↑ », nous choisissons le service qu'il soutient.
+
+24
+00:02:42.321 --> 00:02:47.648
+Sur la page du service, « Dépend de ↓ » liste maintenant le système de tickets.
+
+25
+00:02:48.348 --> 00:02:52.492
+Un risque sur ce système est donc aussi un risque pour le service.
+
+26
+00:02:54.342 --> 00:02:57.109
+Venons-en à la question du responsable.
+
+27
+00:02:57.809 --> 00:03:04.172
+Un bilan d'impact demande quelle est la gravité d'une panne après une heure, après un jour et après une semaine.
+
+28
+00:03:04.872 --> 00:03:07.314
+Nous choisissons de démarrer un bilan.
+
+29
+00:03:08.584 --> 00:03:14.666
+Nous choisissons le périmètre étudié, et la matrice de risque dont l'échelle d'impact donne les niveaux.
+
+30
+00:03:15.366 --> 00:03:17.778
+Ensuite nous enregistrons l'étude.
+
+31
+00:03:19.048 --> 00:03:24.272
+L'étude s'ouvre vide, donc nous incluons un actif et choisissons le service.
+
+32
+00:03:24.972 --> 00:03:29.322
+Trois cases demandent si la reprise est écrite, testée et atteinte.
+
+33
+00:03:30.022 --> 00:03:34.728
+Elle est écrite mais jamais testée, donc nous cochons seulement la première.
+
+34
+00:03:35.998 --> 00:03:45.084
+Les métriques de restauration montrent maintenant le point faible : la documentation est à 100 %, alors que les tests et les objectifs sont à zéro.
+
+35
+00:03:45.784 --> 00:03:49.232
+Le plan existe, mais il n'a jamais été essayé.
+
+36
+00:03:49.932 --> 00:03:54.120
+Nous ouvrons ensuite l'entrée de l'actif pour ajouter la courbe du temps.
+
+37
+00:03:55.390 --> 00:03:59.430
+Une étape dit qu'après cette durée, l'impact est de ce niveau.
+
+38
+00:04:00.130 --> 00:04:05.013
+Nous fixons une heure, la qualification financière et l'impact mineur.
+
+39
+00:04:05.713 --> 00:04:09.117
+Une étape reste vraie jusqu'au début de la suivante.
+
+40
+00:04:10.387 --> 00:04:16.158
+Nous ajoutons quatre heures avec un impact significatif, et un jour avec un impact sérieux.
+
+41
+00:04:16.858 --> 00:04:22.200
+Chaque étape a une justification, ici que les clients résilient après un jour.
+
+42
+00:04:22.900 --> 00:04:26.540
+Une raison permet à un lecteur de contester les chiffres.
+
+43
+00:04:27.810 --> 00:04:32.457
+La page de l'évaluation liste maintenant les trois étapes avec leur impact.
+
+44
+00:04:33.157 --> 00:04:36.842
+L'impact passe de mineur à sérieux en une seule journée.
+
+45
+00:04:38.112 --> 00:04:45.229
+De retour sur l'étude, « Impact dans le temps » met tous les actifs dans une grille, avec les moments en colonnes.
+
+46
+00:04:45.929 --> 00:04:50.857
+Pour le service, l'impact est mineur après une heure et sérieux après un jour.
+
+47
+00:04:51.557 --> 00:04:54.576
+C'est la réponse à la question du responsable.
+
+48
+00:04:56.426 --> 00:05:02.286
+L'étude montre aussi la suite : faire un test de restauration et cocher la case « testée ».
+
+49
+00:05:02.986 --> 00:05:09.363
+Une impression devient une liste de tâches, et les scénarios de risque peuvent maintenant utiliser ces chiffres.
+
+50
+00:05:10.063 --> 00:05:14.858
+Ensuite, partie cinq : les opérations, le travail quotidien.
+
+51
+00:05:16.128 --> 00:05:23.009
+Voilà la gestion des actifs : une liste de ce qui compte, et une étude de ce que coûte une panne au fil du temps.
+
+52
+00:05:23.709 --> 00:05:28.711
+Scénarios de risque, incidents et vulnérabilités renvoient tous à ces fiches.
+
+53
+00:05:29.411 --> 00:05:34.042
+Ensuite, partie cinq : Opérations, le travail quotidien.

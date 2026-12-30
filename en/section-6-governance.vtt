@@ -1,0 +1,429 @@
+WEBVTT
+
+1
+00:00:00.450 --> 00:00:03.400
+CISO Assistant, section by section.
+
+2
+00:00:04.420 --> 00:00:06.600
+Part six: Governance.
+
+3
+00:00:07.900 --> 00:00:11.910
+Sometimes, you can't follow your own security rule.
+
+4
+00:00:13.030 --> 00:00:21.160
+Today, we'll do that properly: with a reason, an end date, a safeguard, and someone else's approval.
+
+5
+00:00:23.210 --> 00:00:26.330
+Every organization has security rules.
+
+6
+00:00:27.030 --> 00:00:29.890
+And real life doesn't always follow them.
+
+7
+00:00:30.970 --> 00:00:37.310
+CISO Assistant keeps your rules, risks, checks and proof in one place.
+
+8
+00:00:38.370 --> 00:00:46.200
+The Governance section is where the decisions live: what was promised, what was allowed, who agreed, and until when.
+
+9
+00:00:47.700 --> 00:00:49.280
+Here's our case.
+
+10
+00:00:49.980 --> 00:00:56.580
+In the Acme Demo plant in Brno, a line tester needs a security patch within thirty days.
+
+11
+00:00:57.320 --> 00:01:00.380
+But the line can't stop before the end of February.
+
+12
+00:01:01.330 --> 00:01:02.650
+So what do we do?
+
+13
+00:01:03.950 --> 00:01:07.150
+These ten pages help us deal with it openly.
+
+14
+00:01:08.190 --> 00:01:13.090
+Three of them, Requests queue, Validations and Commitments, are optional.
+
+15
+00:01:13.880 --> 00:01:15.990
+An administrator switches them on.
+
+16
+00:01:18.090 --> 00:01:20.610
+First, the rules themselves.
+
+17
+00:01:21.540 --> 00:01:25.350
+Policies lists what the organization has decided to follow.
+
+18
+00:01:26.360 --> 00:01:30.420
+A policy has a status, and it can have a person in charge.
+
+19
+00:01:31.140 --> 00:01:35.610
+So you can see which rules really work, and which are still to do.
+
+20
+00:01:37.060 --> 00:01:40.440
+Why is the rule so hard to keep in Brno?
+
+21
+00:01:41.360 --> 00:01:50.170
+The page Issues, with ISO in brackets, lists whatever can get in the way of your security, inside or outside.
+
+22
+00:01:51.140 --> 00:01:57.530
+And here's our reason, already written down: ageing factory equipment at the Brno plant.
+
+23
+00:01:58.980 --> 00:02:00.720
+Next, the goals.
+
+24
+00:02:01.420 --> 00:02:07.240
+They're on the page Objectives, also with ISO in brackets, each with a due date and a team.
+
+25
+00:02:08.520 --> 00:02:13.920
+This one says that critical product vulnerabilities are fixed within thirty days.
+
+26
+00:02:14.790 --> 00:02:18.550
+In our story, the plant sets the same limit for its own machines.
+
+27
+00:02:19.340 --> 00:02:21.180
+And our tester will miss it.
+
+28
+00:02:23.230 --> 00:02:25.730
+How do gaps like this come to light?
+
+29
+00:02:26.830 --> 00:02:28.590
+Often, in a review.
+
+30
+00:02:29.840 --> 00:02:33.790
+A findings binder holds everything that one review found.
+
+31
+00:02:34.780 --> 00:02:41.220
+This one comes from a walk through the Brno plant: five findings, and forty percent of them are treated.
+
+32
+00:02:42.360 --> 00:02:47.250
+The page Findings lists the problems of all the binders together.
+
+33
+00:02:49.250 --> 00:02:53.530
+Once you know about a gap, somebody has to decide.
+
+34
+00:02:54.520 --> 00:02:59.830
+A risk acceptance says: we know this risk, and we agree to live with it.
+
+35
+00:03:00.840 --> 00:03:03.650
+The explained series shows one, in part four.
+
+36
+00:03:04.630 --> 00:03:06.620
+But our case is different.
+
+37
+00:03:07.460 --> 00:03:10.660
+We're breaking a rule, and only for a while.
+
+38
+00:03:12.110 --> 00:03:14.180
+So, would a promise do?
+
+39
+00:03:15.290 --> 00:03:21.460
+A commitment is a date that someone agrees to keep, for a control or a task.
+
+40
+00:03:22.760 --> 00:03:28.360
+The State column shows whether it's in negotiation, committed or fulfilled.
+
+41
+00:03:29.500 --> 00:03:33.440
+But a promise alone doesn't give you permission to break a rule.
+
+42
+00:03:34.840 --> 00:03:38.080
+Colleagues can ask for help too, with a short form.
+
+43
+00:03:39.200 --> 00:03:44.120
+Each request arrives in the Requests queue, where somebody picks it up and decides.
+
+44
+00:03:45.420 --> 00:03:47.770
+This one is a derogation request.
+
+45
+00:03:48.540 --> 00:03:51.660
+It asks to miss the thirty-day limit for some cameras.
+
+46
+00:03:52.460 --> 00:03:55.800
+We already know our case, so we go straight to the register.
+
+47
+00:03:57.800 --> 00:04:00.970
+And that register is the page Exceptions.
+
+48
+00:04:02.130 --> 00:04:07.680
+An exception is written permission to step away from a rule, for a limited time.
+
+49
+00:04:08.900 --> 00:04:12.760
+You see the severity, the status and the expiration date.
+
+50
+00:04:14.040 --> 00:04:17.740
+That date is what separates an exception from a bad habit.
+
+51
+00:04:19.040 --> 00:04:21.810
+We click the add button, above the table.
+
+52
+00:04:23.210 --> 00:04:24.760
+A form opens.
+
+53
+00:04:25.510 --> 00:04:30.910
+We name the exception, line tester patch delay, and choose the domain.
+
+54
+00:04:32.210 --> 00:04:36.200
+Assigned to is the person who answers for it until the end.
+
+55
+00:04:36.910 --> 00:04:38.900
+That's Morgan, who runs the line.
+
+56
+00:04:40.030 --> 00:04:43.070
+And Severity is how serious the gap is.
+
+57
+00:04:43.920 --> 00:04:47.330
+We say High, because the line depends on this tester.
+
+58
+00:04:48.780 --> 00:04:51.130
+Observation holds the reason.
+
+59
+00:04:51.920 --> 00:04:58.710
+The patch needs a full stop of the line, and the next one is planned for the twenty-second of February.
+
+60
+00:04:59.570 --> 00:05:02.110
+So that's our Expiration date too.
+
+61
+00:05:02.950 --> 00:05:05.740
+It's the day when the reason disappears.
+
+62
+00:05:07.190 --> 00:05:10.490
+We linked the tester under Assets, and saved.
+
+63
+00:05:11.550 --> 00:05:16.190
+Now the exception has its own page, and this list shows what it touches.
+
+64
+00:05:17.300 --> 00:05:20.890
+But look at Applied controls, the protections in place.
+
+65
+00:05:21.880 --> 00:05:22.710
+It's empty.
+
+66
+00:05:23.620 --> 00:05:26.450
+So until February, nothing covers the gap.
+
+67
+00:05:27.360 --> 00:05:28.310
+Let's change that.
+
+68
+00:05:29.300 --> 00:05:32.430
+We open the exception again, with the Edit button.
+
+69
+00:05:34.430 --> 00:05:37.090
+What protects the tester in the meantime?
+
+70
+00:05:37.790 --> 00:05:40.640
+We need a compensating control.
+
+71
+00:05:41.410 --> 00:05:45.010
+That's another protection, standing in for the missing one.
+
+72
+00:05:45.850 --> 00:05:53.440
+In the form, next to Applied controls, the plus button creates a new control that's linked to this exception.
+
+73
+00:05:54.890 --> 00:05:57.690
+We call it isolate the line tester.
+
+74
+00:05:58.650 --> 00:06:02.720
+The machine is cut off from the rest of the network until the patch is in.
+
+75
+00:06:03.660 --> 00:06:05.670
+Morgan is in charge here too.
+
+76
+00:06:06.730 --> 00:06:11.190
+The plant has just done this, so we set the status to Active.
+
+77
+00:06:12.140 --> 00:06:13.960
+And now, the gap is covered.
+
+78
+00:06:16.010 --> 00:06:17.870
+But who says yes?
+
+79
+00:06:18.570 --> 00:06:20.140
+Not the person who asks.
+
+80
+00:06:20.970 --> 00:06:26.360
+On the page of the exception, the button Request validation opens this form.
+
+81
+00:06:27.390 --> 00:06:32.980
+We choose Sam as the approver, and write a short note with the date and the safeguard.
+
+82
+00:06:33.910 --> 00:06:37.190
+Until Sam answers, the exception is only a draft.
+
+83
+00:06:38.590 --> 00:06:42.170
+Now we're looking at Sam's screen, signed in with another account.
+
+84
+00:06:43.410 --> 00:06:50.020
+The request is waiting in Validations, under Received, with our note and a link to the exception.
+
+85
+00:06:50.970 --> 00:06:53.660
+The gap is covered, and the end is near.
+
+86
+00:06:54.580 --> 00:06:59.050
+So Sam clicks Approve, adds a short note, and confirms.
+
+87
+00:07:00.450 --> 00:07:04.530
+Back on the exception, the status now says Approved.
+
+88
+00:07:05.380 --> 00:07:06.580
+Nobody typed that.
+
+89
+00:07:07.330 --> 00:07:09.200
+Sam's answer changed it.
+
+90
+00:07:10.160 --> 00:07:16.620
+And on one page we have the reason, the person in charge, the severity and the last day.
+
+91
+00:07:17.750 --> 00:07:22.870
+So when somebody asks why the tester wasn't patched, this is what you show them.
+
+92
+00:07:24.920 --> 00:07:27.230
+And what happens in February?
+
+93
+00:07:28.470 --> 00:07:33.800
+The Calendar, in the Operations section, shows the date to everyone with access.
+
+94
+00:07:34.700 --> 00:07:38.080
+The red dot on the twenty-second is our exception.
+
+95
+00:07:39.230 --> 00:07:43.040
+On that day the line stops, and the patch goes in.
+
+96
+00:07:44.040 --> 00:07:47.010
+Then Morgan sets the status to Resolved.
+
+97
+00:07:48.510 --> 00:07:50.700
+But what if nobody acts?
+
+98
+00:07:51.540 --> 00:07:54.640
+The Analytics page has a group called Overdue.
+
+99
+00:07:55.420 --> 00:07:57.400
+It counts the lapsed exceptions.
+
+100
+00:07:58.100 --> 00:08:00.930
+Those are still approved, but past their date.
+
+101
+00:08:02.020 --> 00:08:03.780
+Here, there are three.
+
+102
+00:08:04.910 --> 00:08:06.930
+And that's what governance is for.
+
+103
+00:08:07.760 --> 00:08:09.680
+A broken rule isn't hidden.
+
+104
+00:08:10.380 --> 00:08:13.950
+It has a reason, an owner and an end.
+
+105
+00:08:15.450 --> 00:08:22.980
+That was the Governance section: rules, decisions and promises, all in one place.
+
+106
+00:08:24.100 --> 00:08:30.480
+When you can't follow a rule, write it down, protect the gap, and set the day it ends.
+
+107
+00:08:31.620 --> 00:08:36.650
+Next comes part seven, Risk, where you weigh what could go wrong.

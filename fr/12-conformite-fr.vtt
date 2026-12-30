@@ -1,0 +1,97 @@
+WEBVTT
+
+1
+00:00:00.940 --> 00:00:03.529
+CISO Assistant sur votre téléphone.
+
+2
+00:00:04.328 --> 00:00:07.063
+Douzième partie : la conformité.
+
+3
+00:00:10.879 --> 00:00:13.696
+Ouvrez le menu et touchez « Conformité ».
+
+4
+00:00:14.556 --> 00:00:19.217
+On y trouve une synthèse, vos audits, les postures techniques et les preuves.
+
+5
+00:00:23.081 --> 00:00:27.181
+« Synthèse » regroupe vos audits par référentiel ou par domaine.
+
+6
+00:00:28.119 --> 00:00:32.584
+Cherchez un référentiel, puis touchez sa carte pour ouvrir le rapport.
+
+7
+00:00:36.448 --> 00:00:44.434
+Le rapport additionne tous les audits de ce référentiel : on voit combien d'exigences sont conformes, partielles ou pas encore évaluées.
+
+8
+00:00:48.218 --> 00:00:51.826
+Sous « Audits », cherchez votre audit et touchez l'œil.
+
+9
+00:00:52.735 --> 00:00:55.983
+Cet exemple utilise un audit NIST CSF.
+
+10
+00:00:59.783 --> 00:01:02.587
+Sous les graphiques se trouvent les boutons de l'audit.
+
+11
+00:01:03.450 --> 00:01:08.542
+« Mode tableau » affiche toutes les exigences sur une longue page, prêtes à évaluer.
+
+12
+00:01:12.319 --> 00:01:16.096
+La barre « Progression » montre l'avancement de l'audit.
+
+13
+00:01:16.966 --> 00:01:21.547
+« Table des matières » mène à une section, et les exigences se suivent.
+
+14
+00:01:25.418 --> 00:01:32.430
+Sur chaque exigence, touchez un résultat, par exemple « Partiellement conforme », puis un statut.
+
+15
+00:01:33.260 --> 00:01:35.363
+Tout se fait sans quitter la page.
+
+16
+00:01:39.136 --> 00:01:44.633
+Sur l'audit, « Plan d'action » liste les mesures liées, avec statut et avancement.
+
+17
+00:01:45.470 --> 00:01:50.641
+« Analytiques » donne la vue d'ensemble, « Mode flash » les met à jour une à une.
+
+18
+00:01:54.454 --> 00:02:02.134
+Le bouton « Preuves » liste toutes les preuves rattachées à cet audit, directement ou par ses mesures, avec leur statut.
+
+19
+00:02:05.888 --> 00:02:10.788
+Depuis la page « Preuves », ce bouton ouvre la file des preuves à examiner.
+
+20
+00:02:14.564 --> 00:02:21.934
+Choisissez un élément dans « À examiner », lisez le fichier, puis touchez « Approuver » ou « Rejeter ».
+
+21
+00:02:25.721 --> 00:02:30.008
+Les postures techniques regroupent des contrôles automatiques de vos systèmes.
+
+22
+00:02:30.824 --> 00:02:35.096
+« Posture actuelle » donne le taux de réussite et les actifs couverts.
+
+23
+00:02:38.904 --> 00:02:42.928
+Vous avez suivi la conformité, de la synthèse jusqu'à la preuve.
+
+24
+00:02:43.888 --> 00:02:47.219
+Ensuite, treizième partie : les métriques.

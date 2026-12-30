@@ -1,0 +1,281 @@
+WEBVTT
+
+1
+00:00:00.941 --> 00:00:03.936
+Adapter CISO Assistant à votre organisation.
+
+2
+00:00:04.749 --> 00:00:08.581
+Dixième partie : se connecter avec le compte de l'entreprise.
+
+3
+00:00:09.425 --> 00:00:16.538
+CISO Assistant est l'endroit où toute une organisation suit ses règles de sécurité, ses risques et ce qui reste à faire.
+
+4
+00:00:17.412 --> 00:00:22.829
+Cela ne marche que si chacun y entre facilement, et si les personnes qui partent n'y entrent plus.
+
+5
+00:00:23.578 --> 00:00:31.354
+Après cette vidéo, vous saurez éviter à vos collègues un mot de passe de plus, et vous connaîtrez l'ordre sûr pour le mettre en place.
+
+6
+00:00:35.101 --> 00:00:40.173
+Clara travaille chez Acme Demo et se connecte chaque matin avec son compte d'entreprise.
+
+7
+00:00:41.007 --> 00:00:45.213
+CISO Assistant lui demande un mot de passe de plus, et elle l'oublie.
+
+8
+00:00:46.020 --> 00:00:52.267
+Et quand quelqu'un part, l'informatique ferme le compte d'entreprise, mais le compte ici reste ouvert.
+
+9
+00:00:56.069 --> 00:00:57.631
+Voici le résultat.
+
+10
+00:00:58.446 --> 00:01:01.917
+Clara est dans CISO Assistant avec son compte d'entreprise.
+
+11
+00:01:02.765 --> 00:01:04.671
+Elle n'a aucun mot de passe ici.
+
+12
+00:01:05.481 --> 00:01:10.827
+C'est l'authentification unique, ou SSO : un seul compte ouvre plusieurs programmes.
+
+13
+00:01:11.717 --> 00:01:14.103
+Elle est comprise dans l'édition gratuite.
+
+14
+00:01:17.909 --> 00:01:20.244
+C'est le travail d'un administrateur.
+
+15
+00:01:21.165 --> 00:01:26.913
+Ouvrez « Organisation », puis « Utilisateurs », et cliquez sur le bouton d'ajout.
+
+16
+00:01:27.736 --> 00:01:30.843
+Nous commençons par une seule personne, Clara.
+
+17
+00:01:31.659 --> 00:01:36.217
+Saisissez exactement l'adresse de son compte d'entreprise : elle relie les deux.
+
+18
+00:01:37.051 --> 00:01:41.016
+Choisissez son groupe, ici Lecteur, et enregistrez.
+
+19
+00:01:41.860 --> 00:01:45.092
+Le crayon dans la liste permet ensuite d'ajouter son nom.
+
+20
+00:01:48.857 --> 00:01:52.303
+Nous sommes maintenant dans un autre programme, Keycloak.
+
+21
+00:01:53.203 --> 00:01:58.212
+Il vérifie les comptes d'Acme Demo, et seul le service informatique y travaille.
+
+22
+00:01:59.116 --> 00:02:02.149
+Il y ajoute CISO Assistant et vous donne trois choses.
+
+23
+00:02:02.991 --> 00:02:07.622
+Voici la première, l'ID du client : notre nom dans ce programme.
+
+24
+00:02:08.546 --> 00:02:13.703
+Les deux autres sont sur d'autres pages : un secret, et l'adresse de ce serveur.
+
+25
+00:02:17.522 --> 00:02:22.222
+L'informatique a besoin d'une adresse : celle où l'on revient après la connexion.
+
+26
+00:02:23.045 --> 00:02:28.188
+C'est l'adresse de votre CISO Assistant, suivie de la terminaison que vous voyez ici.
+
+27
+00:02:29.021 --> 00:02:35.048
+La documentation contient des guides pour Microsoft Entra ID, Okta et Google Workspace.
+
+28
+00:02:38.751 --> 00:02:41.702
+Encore une vérification pour l'informatique.
+
+29
+00:02:42.562 --> 00:02:48.980
+« Courriel vérifié » doit être activé : l'entreprise confirme que cette adresse est bien celle de Clara.
+
+30
+00:02:49.832 --> 00:02:52.587
+Sinon, CISO Assistant la refuse.
+
+31
+00:02:53.470 --> 00:02:59.149
+En général, Microsoft Entra ID n'envoie pas cette confirmation : suivez son guide.
+
+32
+00:03:02.943 --> 00:03:04.943
+Retour dans CISO Assistant.
+
+33
+00:03:05.773 --> 00:03:12.066
+En bas du menu, ouvrez « Extra », puis « Paramètres », et l'onglet « SSO ».
+
+34
+00:03:12.894 --> 00:03:15.073
+Cochez « Activer le SSO ».
+
+35
+00:03:15.923 --> 00:03:23.776
+Laissez « Forcer la connexion SSO » décoché : les mots de passe marchent encore, donc une erreur ne bloque personne.
+
+36
+00:03:24.644 --> 00:03:30.912
+Sous « Fournisseur », choisissez « OpenID Connect », la langue commune des deux programmes.
+
+37
+00:03:34.734 --> 00:03:40.515
+Copiez les trois valeurs reçues dans « ID client », « Secret » et « URL du serveur ».
+
+38
+00:03:41.415 --> 00:03:43.682
+Remplacez le zéro s'il y en a un.
+
+39
+00:03:44.461 --> 00:03:50.015
+Le secret est un mot de passe entre les deux programmes : il n'a pas sa place dans un e-mail ordinaire.
+
+40
+00:03:50.905 --> 00:03:52.949
+Cliquez sur « Enregistrer ».
+
+41
+00:03:56.680 --> 00:04:02.276
+Nous nous déconnectons, et la page de connexion a un nouveau bouton : « Connectez-vous en SSO ».
+
+42
+00:04:03.121 --> 00:04:11.245
+Dans votre entreprise, faites ce test dans une fenêtre de navigation privée, et restez connecté comme administrateur dans la première.
+
+43
+00:04:12.138 --> 00:04:14.254
+Clara clique sur le nouveau bouton.
+
+44
+00:04:18.025 --> 00:04:21.387
+Voici la page de connexion d'Acme Demo elle-même.
+
+45
+00:04:22.241 --> 00:04:25.689
+Clara saisit son adresse et son mot de passe d'entreprise.
+
+46
+00:04:26.554 --> 00:04:29.532
+CISO Assistant ne voit jamais ce mot de passe.
+
+47
+00:04:33.253 --> 00:04:34.596
+Clara est entrée.
+
+48
+00:04:35.444 --> 00:04:41.577
+Elle voit les audits, mais le bouton d'ajout en haut à droite n'est pas là, car elle est dans le groupe des lecteurs.
+
+49
+00:04:42.465 --> 00:04:47.166
+Son compte d'entreprise ouvre la porte, son groupe décide de ce qu'elle peut faire.
+
+50
+00:04:50.992 --> 00:04:54.925
+Un jour, la connexion de l'entreprise peut tomber en panne.
+
+51
+00:04:55.782 --> 00:05:03.388
+Pour ce jour-là, ajoutez un administrateur à part dans « Utilisateurs », avec le groupe Global - Administrateur.
+
+52
+00:05:04.286 --> 00:05:10.368
+Ouvrez-le avec le crayon et, tout en bas, cliquez sur « définir un mot de passe temporaire ».
+
+53
+00:05:11.279 --> 00:05:17.347
+Saisissez-en un long ici, cliquez sur « Définir le mot de passe », et gardez-le sous clé.
+
+54
+00:05:21.127 --> 00:05:22.790
+Ouvrez encore ce compte.
+
+55
+00:05:23.644 --> 00:05:27.575
+Cochez « Exclure du SSO forcé », et enregistrez.
+
+56
+00:05:28.391 --> 00:05:33.359
+Quand nous forcerons le SSO dans un instant, ce compte gardera son mot de passe.
+
+57
+00:05:37.084 --> 00:05:40.764
+Testez maintenant, car l'étape suivante est sans retour.
+
+58
+00:05:41.754 --> 00:05:45.600
+Nous nous connectons avec le compte de secours, et cela marche.
+
+59
+00:05:46.391 --> 00:05:51.910
+Connectez-vous ensuite avec votre propre compte administrateur par « Connectez-vous en SSO ».
+
+60
+00:05:52.790 --> 00:05:58.649
+Et vérifiez dans « Utilisateurs » que chaque collègue a un compte avec son adresse d'entreprise.
+
+61
+00:06:02.427 --> 00:06:07.517
+Faites d'abord une sauvegarde : « Extra », puis « Sauvegarde et restauration ».
+
+62
+00:06:08.352 --> 00:06:12.578
+Cochez ensuite « Forcer la connexion SSO » et enregistrez.
+
+63
+00:06:13.424 --> 00:06:17.091
+Désormais, tous les autres passent par le compte d'entreprise.
+
+64
+00:06:17.931 --> 00:06:22.630
+Leurs mots de passe sont supprimés, et décocher la case ne les fait pas revenir.
+
+65
+00:06:26.425 --> 00:06:32.903
+Nouveau test : le compte de secours entre, et Clara aussi, avec le seul mot de passe qu'elle connaît.
+
+66
+00:06:33.739 --> 00:06:40.243
+Le jour de son départ, l'informatique ferme son compte d'entreprise, et elle ne peut plus se connecter ici.
+
+67
+00:06:41.072 --> 00:06:46.918
+Ouvrez alors son compte dans « Utilisateurs » avec le crayon, et décochez « Actif ».
+
+68
+00:06:50.693 --> 00:06:56.322
+Retenez l'ordre : d'abord une personne pour le test, puis un administrateur de secours.
+
+69
+00:06:57.283 --> 00:07:02.557
+Testez ce compte et le vôtre, et, en tout dernier, l'obligation pour tous.
+
+70
+00:07:03.359 --> 00:07:06.636
+Ensuite, onzième partie : vos données dans Excel.

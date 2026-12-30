@@ -1,0 +1,333 @@
+WEBVTT
+
+1
+00:00:01.002 --> 00:00:03.115
+CISO Assistant explained.
+
+2
+00:00:03.341 --> 00:00:05.615
+Part seven: third parties.
+
+3
+00:00:05.776 --> 00:00:14.859
+After this video you will be able to register a supplier, record what it provides and under which contract, and assess it with a questionnaire.
+
+4
+00:00:17.998 --> 00:00:21.087
+In the menu on the left, open Third parties.
+
+5
+00:00:21.270 --> 00:00:22.965
+It has seven pages.
+
+6
+00:00:23.148 --> 00:00:26.083
+We follow one made-up supplier through all of them.
+
+7
+00:00:29.271 --> 00:00:31.779
+Overview opens on Vendor posture.
+
+8
+00:00:31.973 --> 00:00:39.413
+Each row is a criticality tier, and each card is a third party with the compliance of its latest questionnaire.
+
+9
+00:00:42.542 --> 00:00:48.567
+Entities lists every outside organisation you deal with, such as suppliers and partners.
+
+10
+00:00:48.796 --> 00:00:50.542
+Click this button to add one.
+
+11
+00:00:53.719 --> 00:00:54.980
+Choose a domain.
+
+12
+00:00:55.191 --> 00:00:58.609
+Relationship says what the entity is to you, here Supplier.
+
+13
+00:00:58.791 --> 00:01:02.334
+Tier says how critical it is: we start with Standard.
+
+14
+00:01:02.524 --> 00:01:03.745
+Then click Save.
+
+15
+00:01:06.933 --> 00:01:14.663
+The record shows the identity of the supplier on the left and its tier on the right, with the Force tier button to change it.
+
+16
+00:01:17.776 --> 00:01:23.249
+Criticality is your own scale for ranking third parties, most critical first.
+
+17
+00:01:23.464 --> 00:01:26.450
+Each tier shows how many entities it holds.
+
+18
+00:01:26.621 --> 00:01:29.241
+You can reorder the tiers and add your own.
+
+19
+00:01:32.387 --> 00:01:37.968
+Each tier can have a Compliance target, the share a supplier of that tier should reach.
+
+20
+00:01:38.171 --> 00:01:42.658
+The overview then sorts suppliers into below target and meets target.
+
+21
+00:01:42.858 --> 00:01:44.484
+Here no target is set.
+
+22
+00:01:47.620 --> 00:01:56.138
+Representatives are your contact people at each third party, listed here with their entity and role, and a mark for the preferred contact.
+
+23
+00:01:59.264 --> 00:02:01.993
+Type the e-mail address and choose the entity.
+
+24
+00:02:02.222 --> 00:02:08.016
+With Create user ticked, the person also gets an account limited to the questionnaires of that supplier.
+
+25
+00:02:08.184 --> 00:02:10.654
+We close this form without saving.
+
+26
+00:02:13.784 --> 00:02:18.488
+A solution is a product or service that a third party provides to you.
+
+27
+00:02:18.639 --> 00:02:24.725
+Each solution has its own tier, because one supplier may run a vital service and a minor one.
+
+28
+00:02:27.897 --> 00:02:33.674
+Name the solution, choose the supplier as Provider, and give the solution its own tier.
+
+29
+00:02:33.873 --> 00:02:38.782
+Our supplier will store database backups, so this solution is Important.
+
+30
+00:02:41.942 --> 00:02:48.765
+Further down, Assets links the solution to the assets that rely on it, here the primary database.
+
+31
+00:02:48.945 --> 00:02:52.476
+If the supplier fails, you see at once what is affected.
+
+32
+00:02:52.664 --> 00:02:53.889
+Then click Save.
+
+33
+00:02:57.055 --> 00:03:06.575
+Contracts holds the agreements behind those services, with their status, dates, provider, beneficiary and the solutions they cover.
+
+34
+00:03:09.711 --> 00:03:13.402
+Set Status to Active and enter the start and end dates.
+
+35
+00:03:13.572 --> 00:03:18.797
+The end date matters most: it tells you when to renew or to prepare your exit.
+
+36
+00:03:21.924 --> 00:03:30.554
+Below, choose the supplier as Provider, then the solutions that the contract covers, each shown with the name of its supplier first.
+
+37
+00:03:30.743 --> 00:03:31.969
+Then click Save.
+
+38
+00:03:35.157 --> 00:03:40.649
+Back on the page of the supplier, the tabs now count one solution and one contract.
+
+39
+00:03:40.834 --> 00:03:43.908
+Everything about this supplier is reached from here.
+
+40
+00:03:47.024 --> 00:03:50.737
+An entity assessment is one review of one third party.
+
+41
+00:03:50.896 --> 00:03:55.876
+The list shows its status, its progress, the due date and the conclusion.
+
+42
+00:03:56.106 --> 00:03:57.939
+Click this button to start one.
+
+43
+00:04:01.036 --> 00:04:05.272
+Name the assessment and choose the entity; the domain follows.
+
+44
+00:04:05.437 --> 00:04:13.499
+Under Audit, Create audit is already selected: the assessment comes with a questionnaire, and that questionnaire is an audit.
+
+45
+00:04:16.691 --> 00:04:19.026
+Framework is the list of questions.
+
+46
+00:04:19.201 --> 00:04:22.492
+We choose a simple vendor due diligence questionnaire.
+
+47
+00:04:22.710 --> 00:04:25.994
+Any framework loaded in your catalog can be used.
+
+48
+00:04:29.156 --> 00:04:36.544
+Field visibility sets, field by field, what the auditor and the respondent can edit, read or not see.
+
+49
+00:04:36.752 --> 00:04:41.961
+By default the respondent gives answers and evidence, while the result stays with you.
+
+50
+00:04:45.049 --> 00:04:49.632
+Then select the solutions in scope and the representatives who must answer.
+
+51
+00:04:49.839 --> 00:04:52.670
+Only contacts who have an account are offered.
+
+52
+00:04:52.859 --> 00:04:54.930
+Set a due date and click Save.
+
+53
+00:04:58.116 --> 00:05:02.981
+The assessment links the entity, its solutions and the audit that was just created.
+
+54
+00:05:03.158 --> 00:05:06.419
+The rings and the compliance chart are empty for now.
+
+55
+00:05:09.491 --> 00:05:12.413
+Send questionnaire e-mails the representatives.
+
+56
+00:05:12.605 --> 00:05:18.134
+Each one signs in, sees only this questionnaire, and answers question by question.
+
+57
+00:05:18.342 --> 00:05:22.933
+In this demo no representative has an account, so we do not send it.
+
+58
+00:05:26.068 --> 00:05:30.861
+Below, Questionnaire shows what the supplier is asked, grouped by topic.
+
+59
+00:05:33.987 --> 00:05:44.527
+The questionnaire is an ordinary audit, as in part three, but its domain is a workspace named after the supplier, so its representatives reach nothing else.
+
+60
+00:05:44.724 --> 00:05:47.687
+Table mode puts every question on one page.
+
+61
+00:05:50.791 --> 00:05:56.926
+Each question has its Result, its Status, and the evidence and observation of the supplier.
+
+62
+00:05:57.145 --> 00:06:02.542
+Here we review without online answers: set Result, then set Status to Done.
+
+63
+00:06:05.624 --> 00:06:08.170
+We review all forty-six questions.
+
+64
+00:06:08.358 --> 00:06:15.741
+The bar at the top shows the progress and the share of each result: mostly compliant, with two non compliant.
+
+65
+00:06:18.839 --> 00:06:23.340
+Back on the assessment, the chart shows the compliance of this supplier.
+
+66
+00:06:23.523 --> 00:06:25.878
+The figures come straight from the audit.
+
+67
+00:06:26.061 --> 00:06:30.237
+Later, New revision starts a new round for the same supplier.
+
+68
+00:06:33.349 --> 00:06:35.801
+On the edit page, open More.
+
+69
+00:06:35.980 --> 00:06:40.840
+Conclusion is your verdict: approved, a warning or a blocker.
+
+70
+00:06:41.055 --> 00:06:43.830
+Two gaps remain, so we choose Warning.
+
+71
+00:06:44.064 --> 00:06:47.322
+We also set Status to Done, then click Save.
+
+72
+00:06:50.521 --> 00:06:54.450
+In the list, our assessment now shows Done and Warning.
+
+73
+00:06:54.707 --> 00:07:02.022
+The review progress is full, while the completion stays at zero, because the supplier did not answer online.
+
+74
+00:07:05.163 --> 00:07:07.298
+Last, the criticality.
+
+75
+00:07:07.498 --> 00:07:12.979
+This supplier now holds our database backups, so the standard tier is too low.
+
+76
+00:07:13.085 --> 00:07:17.656
+On the tier card, we choose Important and give the reason for the change.
+
+77
+00:07:20.763 --> 00:07:25.941
+The tier is updated, and the Tier history tab keeps every change with its reason.
+
+78
+00:07:26.217 --> 00:07:29.945
+Later, anyone can see what was decided and why.
+
+79
+00:07:32.983 --> 00:07:38.536
+On the overview, our supplier now sits in the Important tier with its compliance figure.
+
+80
+00:07:38.741 --> 00:07:43.139
+Not started means that the supplier has not answered online yet.
+
+81
+00:07:46.230 --> 00:07:55.080
+That is third-party management: entities with a tier, their representatives, solutions and contracts, and assessments built on an audit.
+
+82
+00:07:55.270 --> 00:07:58.400
+One supplier went from registration to a conclusion.
+
+83
+00:07:58.605 --> 00:08:01.185
+Next, part eight: privacy.

@@ -1,0 +1,329 @@
+WEBVTT
+
+1
+00:00:00.937 --> 00:00:02.895
+CISO Assistant expliqué.
+
+2
+00:00:03.749 --> 00:00:06.198
+Huitième partie : la vie privée.
+
+3
+00:00:07.053 --> 00:00:17.792
+Après cette vidéo, vous saurez tenir votre registre des traitements, répondre à temps à une demande de droits, enregistrer une violation de données et faire une pré-analyse d’impact.
+
+4
+00:00:21.600 --> 00:00:25.041
+Dans le menu à gauche, cliquez sur « Vie privée ».
+
+5
+00:00:25.928 --> 00:00:34.444
+Vous y trouvez le registre des traitements, les données personnelles, les demandes des personnes, les violations de données et les analyses d’impact.
+
+6
+00:00:38.284 --> 00:00:48.503
+« Vue d'ensemble » additionne tout le dossier : catégories de données personnelles, traitements documentés, destinataires, demandes ouvertes et violations ouvertes.
+
+7
+00:00:52.293 --> 00:00:56.984
+La carte colore chaque pays où un sous-traitant ou un transfert manipule vos données.
+
+8
+00:00:57.813 --> 00:01:04.857
+À droite, chaque case est une catégorie de données : plus elle est grande, plus il y a de fiches de cette catégorie.
+
+9
+00:01:08.602 --> 00:01:18.636
+Plus bas, « Vue sur le flux de données » se lit de gauche à droite : une catégorie de données, le traitement qui l’utilise, puis la base légale qui l’autorise.
+
+10
+00:01:22.416 --> 00:01:24.855
+« Traitements » est le registre lui-même.
+
+11
+00:01:25.693 --> 00:01:29.289
+Une ligne est une activité qui utilise des données personnelles.
+
+12
+00:01:30.191 --> 00:01:34.309
+Notre exemple inventé : Lookout camera video storage.
+
+13
+00:01:35.153 --> 00:01:37.260
+Le bouton œil de sa ligne l’ouvre.
+
+14
+00:01:41.136 --> 00:01:50.495
+Deux onglets séparent la liste : « Registre des traitements » pour ce que votre entreprise décide, « Registre des sous-traitants » pour ce que vous faites pour vos clients.
+
+15
+00:01:51.321 --> 00:01:54.247
+Le bouton de téléchargement exporte la liste.
+
+16
+00:01:58.018 --> 00:02:06.521
+Le traitement s’ouvre sur sa fiche d’identité : domaine et périmètres, description, nature des opérations, statut et votre rôle.
+
+17
+00:02:10.347 --> 00:02:13.944
+En dessous, chaque onglet est une partie de la fiche.
+
+18
+00:02:14.755 --> 00:02:23.457
+« Données à caractère personnel » liste chaque catégorie utilisée, sa conservation, sa suppression et les actifs qui la stockent.
+
+19
+00:02:27.241 --> 00:02:34.674
+Ouvrez une fiche, ici les clips vidéo : conservation, politique de suppression, caractère sensible.
+
+20
+00:02:35.541 --> 00:02:39.789
+En dessous, « Actifs » la relie aux systèmes qui la contiennent.
+
+21
+00:02:43.532 --> 00:02:50.957
+« Personnes concernées » dit à qui sont les données : propriétaires de caméras, membres du foyer, visiteurs et enfants.
+
+22
+00:02:51.796 --> 00:02:55.770
+La présence d’enfants est une raison de regarder ce traitement de plus près.
+
+23
+00:02:59.539 --> 00:03:05.388
+« Finalités » dit pourquoi les données sont utilisées, chaque finalité ayant sa base légale.
+
+24
+00:03:06.277 --> 00:03:11.808
+Conserver les clips repose sur le contrat, répondre à la police sur une obligation légale.
+
+25
+00:03:15.574 --> 00:03:22.871
+« Destinataires des données » liste ceux qui reçoivent les données : une équipe interne, un prestataire ou une autorité.
+
+26
+00:03:23.727 --> 00:03:26.881
+Cela répond aux personnes qui demandent qui voit leurs données.
+
+27
+00:03:30.639 --> 00:03:34.578
+« Sous-traitants » liste les entreprises qui traitent les données pour vous.
+
+28
+00:03:35.466 --> 00:03:38.255
+Chacune a son pays et un lien vers le contrat.
+
+29
+00:03:42.003 --> 00:03:46.405
+« Transferts de données » consigne les données qui partent vers un autre pays.
+
+30
+00:03:47.258 --> 00:03:56.388
+Cliquez sur « Ajouter un transfert de données », choisissez le pays et le mécanisme, décrivez les garanties, puis cliquez sur « Enregistrer ».
+
+31
+00:04:00.160 --> 00:04:05.164
+Le transfert appartient maintenant au traitement, avec le pays et son mécanisme.
+
+32
+00:04:06.027 --> 00:04:08.195
+Le registre montre où vont les données.
+
+33
+00:04:11.936 --> 00:04:19.392
+Une analyse d’impact relative à la protection des données, ou AIPD, est due quand un traitement est risqué pour les personnes.
+
+34
+00:04:20.250 --> 00:04:24.013
+La page « AIPD » montre où en est chaque traitement.
+
+35
+00:04:24.850 --> 00:04:30.095
+Le nôtre n’a pas de pré-analyse : cliquez sur « Lancer la pré-analyse AIPD ».
+
+36
+00:04:33.873 --> 00:04:36.477
+La pré-analyse propose neuf critères.
+
+37
+00:04:37.374 --> 00:04:45.236
+Des caméras dans des logements, c’est une surveillance systématique, et les enfants sont des personnes vulnérables : nous cochons les deux.
+
+38
+00:04:46.046 --> 00:04:49.245
+Deux critères ou plus, et l’analyse est requise.
+
+39
+00:04:53.005 --> 00:04:55.856
+Une dernière question porte sur les exemptions.
+
+40
+00:04:56.692 --> 00:04:59.505
+Le résultat indique « AIPD requise ».
+
+41
+00:05:00.371 --> 00:05:04.507
+Cliquez sur « Soumettre » : il est inscrit aussitôt sur le traitement.
+
+42
+00:05:05.332 --> 00:05:08.557
+Le formulaire rempli reste comme justification.
+
+43
+00:05:12.321 --> 00:05:15.353
+L’analyse est un second formulaire, plus long.
+
+44
+00:05:16.163 --> 00:05:21.920
+Il reprend la fiche du traitement, note les risques pour les personnes et se termine par une décision.
+
+45
+00:05:22.730 --> 00:05:28.728
+Ici, nous choisissons « Mettre en œuvre sous conditions » et écrivons ces conditions en dessous.
+
+46
+00:05:32.475 --> 00:05:40.006
+Dans le formulaire de modification, « Statut » suit la vie de la fiche, du brouillon à la révision puis à l’approbation.
+
+47
+00:05:40.798 --> 00:05:47.588
+« Rôle RGPD » dit si vous êtes responsable de traitement ou sous-traitant, donc dans quel registre va la fiche.
+
+48
+00:05:51.323 --> 00:06:01.974
+Juste en dessous, « Mesures associées » relie le traitement aux mesures qui le protègent, comme les mises à jour progressives des caméras, les mêmes que dans le reste de l’application.
+
+49
+00:06:02.770 --> 00:06:04.818
+Cliquez sur « Enregistrer ».
+
+50
+00:06:08.575 --> 00:06:16.802
+L’onglet « Historique du besoin d'AIPD » garde le changement fait par la pré-analyse : quand, par qui et depuis quelle source.
+
+51
+00:06:17.627 --> 00:06:23.593
+Au-dessus des onglets, « Exporter XLSX » télécharge tout le traitement dans un tableur.
+
+52
+00:06:27.446 --> 00:06:32.991
+« Données à caractère personnel », dans le menu, montre les mêmes fiches pour tous les traitements.
+
+53
+00:06:33.818 --> 00:06:37.976
+Vous y voyez par exemple où sont conservées les données de carte bancaire.
+
+54
+00:06:41.744 --> 00:06:50.902
+« Exercice de droits » est le journal des demandes des personnes : accès, suppression, rectification, portabilité, opposition.
+
+55
+00:06:51.696 --> 00:06:54.742
+Chaque ligne a un statut et une date d’échéance.
+
+56
+00:06:58.471 --> 00:07:02.176
+Un propriétaire de caméra demande une copie de ses clips.
+
+57
+00:07:02.985 --> 00:07:12.431
+Dans la nouvelle demande, choisissez le domaine, gardez la date d’arrivée dans « Demandé le », puis choisissez le type de demande et le statut « Nouveau ».
+
+58
+00:07:16.235 --> 00:07:19.482
+« Traitements » relie la demande au traitement concerné.
+
+59
+00:07:20.344 --> 00:07:25.926
+Laissez « Date d'échéance » vide : l’application la fixe un mois après la demande.
+
+60
+00:07:26.856 --> 00:07:28.892
+Cliquez sur « Enregistrer ».
+
+61
+00:07:32.663 --> 00:07:41.021
+La demande est dans la liste avec le statut « Nouveau », et l’échéance a été remplie pour vous : un mois après la demande, le délai légal.
+
+62
+00:07:44.804 --> 00:07:47.539
+Cliquez sur le bouton crayon pour la traiter.
+
+63
+00:07:48.407 --> 00:07:53.387
+Passez « Statut » à « En cours » pendant que vous préparez la réponse.
+
+64
+00:07:57.156 --> 00:08:05.014
+Une fois la réponse envoyée, notez ce qui a été fait dans « Observation » et passez « Statut » à « Terminé ».
+
+65
+00:08:05.869 --> 00:08:08.704
+La fiche prouve que vous avez répondu dans le délai.
+
+66
+00:08:12.488 --> 00:08:20.027
+Grâce au lien, le traitement affiche la demande dans son onglet « Exercice de droits », avec son statut « Terminé ».
+
+67
+00:08:20.881 --> 00:08:25.387
+Avec le temps, cet onglet montre quels traitements attirent le plus de demandes.
+
+68
+00:08:29.299 --> 00:08:39.793
+« Violations de données » consigne chaque incident touchant des données personnelles : date de découverte, type, niveau de risque, statut et nombre de personnes concernées.
+
+69
+00:08:43.559 --> 00:08:47.941
+Pour déclarer une violation, le bouton d’ajout ouvre ce formulaire.
+
+70
+00:08:48.836 --> 00:08:51.529
+Indiquez la date de découverte et le type.
+
+71
+00:08:52.345 --> 00:08:59.425
+« Niveau de risque » décide de la suite : tracer, notifier l’autorité, ou notifier aussi les personnes.
+
+72
+00:09:03.202 --> 00:09:05.300
+Trois sections contiennent le reste.
+
+73
+00:09:06.157 --> 00:09:10.244
+« Analyse de risque » compte les personnes touchées et relie les traitements.
+
+74
+00:09:11.041 --> 00:09:17.300
+« Autorités » note quelle autorité a été prévenue et quand, et « Traitement » les mesures prises.
+
+75
+00:09:21.060 --> 00:09:24.429
+Voici une violation plus ancienne sur notre traitement.
+
+76
+00:09:25.275 --> 00:09:30.927
+Son niveau de risque est élevé : le statut est allé jusqu’à « Personnes concernées notifiées ».
+
+77
+00:09:34.672 --> 00:09:43.761
+Ce bouton télécharge une fiche de notification construite à partir de l’enregistrement, pour commencer la notification à l’autorité avec vos propres faits.
+
+78
+00:09:47.527 --> 00:09:55.632
+De retour sur « Vue d'ensemble », « Demandes ouvertes » ne compte que les demandes qui ne sont pas terminées : la nôtre n’y figure plus.
+
+79
+00:09:56.362 --> 00:09:59.939
+Cette page montre si les demandes et les violations s’accumulent.
+
+80
+00:10:03.785 --> 00:10:12.918
+Le traitement est le centre du dossier vie privée : données personnelles, finalités, destinataires, transferts et mesures y sont tous rattachés.
+
+81
+00:10:13.756 --> 00:10:16.411
+Les demandes et les violations renvoient vers lui.
+
+82
+00:10:17.231 --> 00:10:22.302
+Partie suivante, la dernière, la neuvième : mesurer et rendre compte.

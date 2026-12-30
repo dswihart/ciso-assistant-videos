@@ -1,0 +1,433 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:03.530
+CISO Assistant, section by section.
+
+2
+00:00:04.500 --> 00:00:06.540
+Part nine: Metrology.
+
+3
+00:00:07.840 --> 00:00:14.490
+The board has a question, and we're going to turn two simple counts into an answer that keeps itself up to date.
+
+4
+00:00:16.490 --> 00:00:21.930
+CISO Assistant keeps your rules, risks, checks and proof in one place.
+
+5
+00:00:22.720 --> 00:00:27.480
+But some questions need numbers that only you have, followed month after month.
+
+6
+00:00:28.390 --> 00:00:30.360
+That's what Metrology is for.
+
+7
+00:00:31.110 --> 00:00:33.700
+It's in the menu on the left, with three pages.
+
+8
+00:00:34.630 --> 00:00:37.830
+You can switch this feature off, but it's on by default.
+
+9
+00:00:39.280 --> 00:00:40.670
+Here's today's question.
+
+10
+00:00:41.380 --> 00:00:44.890
+Someone at Acme Demo leaves a laptop on a train.
+
+11
+00:00:45.740 --> 00:00:47.750
+Can a stranger read what's on it?
+
+12
+00:00:48.880 --> 00:00:50.600
+Not if the disk is encrypted.
+
+13
+00:00:51.420 --> 00:00:54.420
+That means it's scrambled for anyone without the key.
+
+14
+00:00:55.320 --> 00:00:59.140
+So the board asks: how many of our laptops are encrypted?
+
+15
+00:01:00.080 --> 00:01:01.790
+Two counts are already in the app.
+
+16
+00:01:03.840 --> 00:01:08.320
+We open the first page in the menu, Metric definitions.
+
+17
+00:01:09.600 --> 00:01:11.940
+A definition says what you measure.
+
+18
+00:01:12.900 --> 00:01:20.470
+It has a name, a description and a unit, such as a percentage, hours, or a plain count.
+
+19
+00:01:21.770 --> 00:01:26.780
+And here are ours: encrypted laptops, and laptops in service.
+
+20
+00:01:28.230 --> 00:01:30.500
+You don't have to invent every one.
+
+21
+00:01:31.620 --> 00:01:37.660
+Here's the same page, now with six ready-made definitions about backup and recovery.
+
+22
+00:01:38.790 --> 00:01:44.960
+They come from a library called Core Cybersecurity Metrics, which has twenty-five in all.
+
+23
+00:01:46.070 --> 00:01:51.370
+You load it once from the Catalog, and its definitions appear here, beside your own.
+
+24
+00:01:52.770 --> 00:01:55.700
+The second page is Metric instances.
+
+25
+00:01:56.400 --> 00:02:02.560
+An instance is one definition, followed in one domain, which is one part of the organization.
+
+26
+00:02:03.700 --> 00:02:05.580
+Now look at the Status column.
+
+27
+00:02:06.550 --> 00:02:08.710
+Active means that it's being followed.
+
+28
+00:02:09.630 --> 00:02:13.330
+Stale means that no new value arrived in time.
+
+29
+00:02:14.110 --> 00:02:17.360
+So the figure is old, and you shouldn't rely on it.
+
+30
+00:02:18.760 --> 00:02:21.620
+Let's open encrypted laptops.
+
+31
+00:02:22.770 --> 00:02:29.110
+On the right, Record a value is a short form: the number, and the month it belongs to.
+
+32
+00:02:30.320 --> 00:02:34.230
+Just below, you see the current value, one hundred and two.
+
+33
+00:02:35.490 --> 00:02:37.990
+Laptops in service has the same form.
+
+34
+00:02:38.800 --> 00:02:44.290
+And once everything's set up, these two counts are the only thing anyone types each month.
+
+35
+00:02:46.340 --> 00:02:51.490
+So, one hundred and two are encrypted, out of one hundred and twenty in service.
+
+36
+00:02:52.650 --> 00:02:53.510
+Is that good?
+
+37
+00:02:54.670 --> 00:02:57.670
+A percentage would tell us, and the app can work it out.
+
+38
+00:02:58.680 --> 00:03:05.050
+Back in the list, we tick encrypted laptops first, then laptops in service.
+
+39
+00:03:06.010 --> 00:03:08.110
+The first will be divided by the second.
+
+40
+00:03:09.210 --> 00:03:12.670
+A bar appears, and we click Compute from selection.
+
+41
+00:03:14.120 --> 00:03:17.630
+A window opens, with our two counts at the top.
+
+42
+00:03:18.600 --> 00:03:22.940
+Below them is the Formula, a small calculation that you set up once.
+
+43
+00:03:23.710 --> 00:03:26.170
+The text in the field is only an example.
+
+44
+00:03:26.880 --> 00:03:36.250
+So we click Ratio, and the app fills it in for real: encrypted laptops, times one hundred, divided by laptops in service.
+
+45
+00:03:37.750 --> 00:03:43.080
+On the right, Latest result answers at once: eighty-five.
+
+46
+00:03:44.020 --> 00:03:47.890
+It works out the months before as well, so we can see the way up.
+
+47
+00:03:48.900 --> 00:03:50.290
+Nothing's saved yet.
+
+48
+00:03:50.990 --> 00:03:54.900
+So this is the moment to compare it with a month that you already know.
+
+49
+00:03:56.400 --> 00:03:59.070
+But is eighty-five percent enough?
+
+50
+00:04:00.030 --> 00:04:01.510
+That depends on the goal.
+
+51
+00:04:02.810 --> 00:04:09.350
+We name the metric, choose percentage as its unit, and set a Target value of ninety-five.
+
+52
+00:04:10.550 --> 00:04:15.080
+Direction is Higher is better, so the app knows which way is good.
+
+53
+00:04:16.380 --> 00:04:20.490
+The goal is a decision, so agree on it with the board first.
+
+54
+00:04:21.290 --> 00:04:23.690
+Then we click Create metric.
+
+55
+00:04:25.140 --> 00:04:29.640
+The new metric opens, and its history is already there.
+
+56
+00:04:30.810 --> 00:04:35.720
+There's one value for each month, from sixty percent up to eighty-five.
+
+57
+00:04:37.020 --> 00:04:40.760
+The app works it out again whenever one of the two counts changes.
+
+58
+00:04:41.840 --> 00:04:43.710
+Nobody types a percentage here.
+
+59
+00:04:44.410 --> 00:04:46.720
+So nobody can type a wrong one.
+
+60
+00:04:48.820 --> 00:04:52.070
+But the board wants to know: are we there yet?
+
+61
+00:04:53.100 --> 00:04:55.870
+We'd like the page to say so, in a word.
+
+62
+00:04:56.980 --> 00:05:01.950
+Further down, Use in a formula lets one metric feed another.
+
+63
+00:05:02.750 --> 00:05:05.820
+So we put a second metric on top of the first.
+
+64
+00:05:06.540 --> 00:05:09.950
+And this one will give us a word instead of a number.
+
+65
+00:05:11.400 --> 00:05:13.040
+The same window opens.
+
+66
+00:05:13.740 --> 00:05:19.060
+We set Result to Level, which means a word from a short list.
+
+67
+00:05:20.150 --> 00:05:23.450
+This time, we type a short rule ourselves.
+
+68
+00:05:24.410 --> 00:05:28.510
+If the rate is below ninety-five, say Behind.
+
+69
+00:05:29.420 --> 00:05:31.690
+Otherwise, say On target.
+
+70
+00:05:32.950 --> 00:05:36.730
+Both words appear under Levels, and we keep the worst one first.
+
+71
+00:05:37.580 --> 00:05:40.650
+And on the right, it already says Behind.
+
+72
+00:05:42.100 --> 00:05:44.270
+We name it, and create it.
+
+73
+00:05:45.310 --> 00:05:49.560
+And here's the answer, in one word: Behind.
+
+74
+00:05:50.860 --> 00:05:52.860
+The rate went up every month.
+
+75
+00:05:53.630 --> 00:05:55.950
+But it has never reached ninety-five.
+
+76
+00:05:58.000 --> 00:06:00.580
+The board shouldn't have to search for this.
+
+77
+00:06:01.280 --> 00:06:04.410
+That's what the third page, Dashboards, is for.
+
+78
+00:06:05.110 --> 00:06:07.840
+You put the figures for one audience together.
+
+79
+00:06:08.910 --> 00:06:11.360
+We've made an empty dashboard for the board.
+
+80
+00:06:12.420 --> 00:06:17.560
+Our rate is a metric that we made ourselves, so we click Add custom metric.
+
+81
+00:06:19.060 --> 00:06:21.070
+We pick the encryption rate.
+
+82
+00:06:21.930 --> 00:06:25.090
+For the chart type, we take KPI Card.
+
+83
+00:06:25.790 --> 00:06:31.740
+KPI is short for key performance indicator, and the card is simply one large figure.
+
+84
+00:06:32.890 --> 00:06:37.400
+Show target puts the goal under it, and the Preview shows how it will look.
+
+85
+00:06:38.250 --> 00:06:39.050
+We save it.
+
+86
+00:06:40.240 --> 00:06:42.840
+Then we add the status in the same way.
+
+87
+00:06:44.290 --> 00:06:47.960
+Each figure now has its own box, called a widget.
+
+88
+00:06:49.030 --> 00:06:51.670
+New widgets land one below the other.
+
+89
+00:06:52.560 --> 00:06:57.100
+So we drag the status to the right of the rate, and then we click Save.
+
+90
+00:06:58.600 --> 00:07:00.520
+And here's the finished page.
+
+91
+00:07:01.430 --> 00:07:05.140
+On the left, eighty-five percent, with its target.
+
+92
+00:07:06.240 --> 00:07:10.590
+The small green arrow compares it with last month: up two percent.
+
+93
+00:07:11.670 --> 00:07:14.790
+On the right, the verdict: Behind.
+
+94
+00:07:15.930 --> 00:07:18.170
+The board understands it in seconds.
+
+95
+00:07:18.910 --> 00:07:22.940
+And Export PDF turns it into a file for the meeting.
+
+96
+00:07:24.990 --> 00:07:28.980
+Now IT encrypts thirteen more laptops.
+
+97
+00:07:29.680 --> 00:07:31.390
+So what do we have to update?
+
+98
+00:07:32.420 --> 00:07:33.730
+Just one number.
+
+99
+00:07:34.800 --> 00:07:40.860
+On encrypted laptops, we record one hundred and fifteen for this month, and click Save.
+
+100
+00:07:41.800 --> 00:07:46.620
+We don't touch the percentage, the status, or the page for the board.
+
+101
+00:07:48.070 --> 00:07:54.080
+Back on the board page, the rate is now ninety-five point eight percent, above its target.
+
+102
+00:07:54.840 --> 00:07:56.950
+And the word is On target.
+
+103
+00:07:58.120 --> 00:08:03.470
+The green arrow still compares with last month, so it now says up fifteen percent.
+
+104
+00:08:04.710 --> 00:08:06.680
+And that's what Metrology is for.
+
+105
+00:08:07.760 --> 00:08:13.670
+You turn a question that matters into a number you can follow, and the answer keeps itself up to date.
+
+106
+00:08:15.170 --> 00:08:22.360
+That was the Metrology section: a question, a number to follow, and a page that shows it.
+
+107
+00:08:23.460 --> 00:08:27.180
+You record what you know, and the app works out the rest.
+
+108
+00:08:28.300 --> 00:08:33.940
+Next comes part ten, Third parties, the companies you depend on.

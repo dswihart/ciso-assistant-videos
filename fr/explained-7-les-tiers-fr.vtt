@@ -1,0 +1,337 @@
+WEBVTT
+
+1
+00:00:00.937 --> 00:00:02.887
+CISO Assistant expliqué.
+
+2
+00:00:03.746 --> 00:00:06.004
+Septième partie : les tiers.
+
+3
+00:00:06.868 --> 00:00:15.211
+Après cette vidéo, vous saurez enregistrer un fournisseur, noter ce qu'il fournit et sous quel contrat, et l'évaluer avec un questionnaire.
+
+4
+00:00:19.007 --> 00:00:22.744
+Dans le menu à gauche, ouvrez « Gestion des tiers ».
+
+5
+00:00:23.627 --> 00:00:25.633
+La section compte sept pages.
+
+6
+00:00:26.458 --> 00:00:29.611
+Nous y suivons un fournisseur fictif de bout en bout.
+
+7
+00:00:33.392 --> 00:00:37.143
+« Vue d'ensemble » s'ouvre sur « Posture des fournisseurs ».
+
+8
+00:00:38.029 --> 00:00:44.744
+Chaque ligne est un niveau de criticité, et chaque carte est un tiers avec la conformité de son dernier questionnaire.
+
+9
+00:00:48.538 --> 00:00:54.537
+« Entités » liste toutes les organisations extérieures, comme les fournisseurs et les partenaires.
+
+10
+00:00:55.418 --> 00:00:58.134
+Cliquez sur ce bouton pour en ajouter une.
+
+11
+00:01:01.874 --> 00:01:03.428
+Choisissez un domaine.
+
+12
+00:01:04.319 --> 00:01:09.145
+« Relation » dit ce que l'entité est pour vous, ici « Fournisseur ».
+
+13
+00:01:10.056 --> 00:01:14.836
+« Niveau » dit à quel point elle est critique : nous commençons par « Standard ».
+
+14
+00:01:15.804 --> 00:01:18.357
+Cliquez ensuite sur « Enregistrer ».
+
+15
+00:01:22.142 --> 00:01:29.667
+La fiche montre l'identité du fournisseur à gauche et son niveau à droite, avec le bouton « Imposer le niveau » pour le changer.
+
+16
+00:01:33.418 --> 00:01:39.473
+« Criticité » est votre propre échelle pour classer les tiers, du plus critique au moins critique.
+
+17
+00:01:40.307 --> 00:01:43.189
+Chaque niveau indique combien d'entités il contient.
+
+18
+00:01:44.014 --> 00:01:47.051
+Vous pouvez réordonner les niveaux et ajouter les vôtres.
+
+19
+00:01:50.957 --> 00:01:57.499
+Chaque niveau peut avoir une « Cible de conformité », la part qu'un fournisseur de ce niveau doit atteindre.
+
+20
+00:01:58.441 --> 00:02:02.453
+La vue d'ensemble range alors les fournisseurs sous la cible ou à la cible.
+
+21
+00:02:03.325 --> 00:02:05.906
+Ici, aucune cible n'est fixée.
+
+22
+00:02:09.697 --> 00:02:18.405
+Les représentants sont vos interlocuteurs chez chaque tiers, présentés ici avec leur entité et leur rôle, et une marque pour le contact privilégié.
+
+23
+00:02:22.188 --> 00:02:25.185
+Saisissez l'adresse e-mail et choisissez l'entité.
+
+24
+00:02:26.080 --> 00:02:33.843
+Si « Créer un utilisateur » est coché, la personne reçoit aussi un compte limité aux questionnaires de ce fournisseur.
+
+25
+00:02:34.743 --> 00:02:37.478
+Nous fermons ce formulaire sans enregistrer.
+
+26
+00:02:41.243 --> 00:02:44.908
+Une solution est un produit ou un service qu'un tiers vous fournit.
+
+27
+00:02:45.742 --> 00:02:52.611
+Chaque solution a son propre niveau, car un même fournisseur peut assurer un service vital et un service mineur.
+
+28
+00:02:56.476 --> 00:03:03.664
+Nommez la solution, indiquez le fournisseur dans le champ « Fournisseur », et donnez à la solution son propre niveau.
+
+29
+00:03:04.535 --> 00:03:10.292
+Notre fournisseur conservera les sauvegardes de la base de données : la solution est « Important ».
+
+30
+00:03:14.041 --> 00:03:20.875
+Plus bas, « Actifs » relie la solution aux actifs qui en dépendent, ici la base de données principale.
+
+31
+00:03:21.777 --> 00:03:25.878
+Si le fournisseur fait défaut, vous voyez aussitôt ce qui est touché.
+
+32
+00:03:26.766 --> 00:03:29.308
+Cliquez ensuite sur « Enregistrer ».
+
+33
+00:03:33.055 --> 00:03:42.333
+« Contrats » réunit les accords derrière ces services, avec leur statut, leurs dates, le fournisseur, le bénéficiaire et les solutions couvertes.
+
+34
+00:03:46.089 --> 00:03:51.561
+Réglez « Statut » sur « Actif » et saisissez les dates de début et de fin.
+
+35
+00:03:52.390 --> 00:03:57.392
+La date de fin compte le plus : elle vous dit quand renouveler ou préparer votre sortie.
+
+36
+00:04:01.134 --> 00:04:11.175
+En dessous, indiquez le fournisseur dans le champ « Fournisseur », puis les solutions que le contrat couvre, chacune affichée avec le nom de son fournisseur en premier.
+
+37
+00:04:12.012 --> 00:04:14.567
+Cliquez ensuite sur « Enregistrer ».
+
+38
+00:04:18.331 --> 00:04:24.018
+De retour sur la page du fournisseur, les onglets comptent maintenant une solution et un contrat.
+
+39
+00:04:24.873 --> 00:04:28.343
+Tout ce qui concerne ce fournisseur est accessible d'ici.
+
+40
+00:04:32.105 --> 00:04:35.140
+Une évaluation d'entité est une revue d'un tiers.
+
+41
+00:04:36.002 --> 00:04:41.223
+La liste montre son statut, son avancement, la date d'échéance et la conclusion.
+
+42
+00:04:42.042 --> 00:04:44.707
+Cliquez sur ce bouton pour en lancer une.
+
+43
+00:04:48.436 --> 00:04:52.406
+Nommez l'évaluation et choisissez l'entité ; le domaine suit.
+
+44
+00:04:53.260 --> 00:05:01.917
+Sous « Audit », « Créer un audit » est déjà sélectionné : l'évaluation vient avec un questionnaire, et ce questionnaire est un audit.
+
+45
+00:05:05.714 --> 00:05:08.595
+« Référentiel » est la liste des questions.
+
+46
+00:05:09.412 --> 00:05:13.670
+Nous choisissons un questionnaire simple de vérification des fournisseurs.
+
+47
+00:05:14.553 --> 00:05:17.609
+Tout référentiel de votre catalogue peut servir.
+
+48
+00:05:21.401 --> 00:05:29.146
+« Visibilité des champs » règle, champ par champ, ce que l'auditeur et le répondant peuvent modifier, lire ou ne pas voir.
+
+49
+00:05:30.092 --> 00:05:35.909
+Par défaut, le répondant donne les réponses et les preuves, et le résultat reste entre vos mains.
+
+50
+00:05:39.649 --> 00:05:44.448
+Sélectionnez ensuite les solutions concernées et les représentants qui doivent répondre.
+
+51
+00:05:45.456 --> 00:05:48.366
+Seuls les contacts qui ont un compte sont proposés.
+
+52
+00:05:49.253 --> 00:05:52.865
+Fixez une date d'échéance et cliquez sur « Enregistrer ».
+
+53
+00:05:56.637 --> 00:06:01.563
+L'évaluation relie l'entité, ses solutions et l'audit qui vient d'être créé.
+
+54
+00:06:02.417 --> 00:06:05.956
+Les anneaux et le graphique de conformité sont vides pour l'instant.
+
+55
+00:06:09.703 --> 00:06:13.367
+« Envoyer le questionnaire » envoie un e-mail aux représentants.
+
+56
+00:06:14.198 --> 00:06:19.501
+Chacun se connecte, ne voit que ce questionnaire, et répond question par question.
+
+57
+00:06:20.298 --> 00:06:24.427
+Ici, aucun représentant n'a de compte : nous ne l'envoyons pas.
+
+58
+00:06:28.170 --> 00:06:34.416
+En dessous, « Questionnaire » montre ce qui est demandé au fournisseur, regroupé par thème.
+
+59
+00:06:38.212 --> 00:06:47.922
+Le questionnaire est un audit ordinaire, comme dans la troisième partie, mais son domaine est un espace au nom du fournisseur : ses représentants n'accèdent à rien d'autre.
+
+60
+00:06:48.883 --> 00:06:52.515
+« Mode tableau » réunit toutes les questions sur une page.
+
+61
+00:06:56.269 --> 00:07:02.555
+Chaque question a son résultat, son statut, ainsi que la preuve et l'observation du fournisseur.
+
+62
+00:07:03.455 --> 00:07:11.536
+Ici, la revue se fait sans réponses en ligne : réglez « Résultat », puis mettez « Statut » sur « Terminé ».
+
+63
+00:07:15.276 --> 00:07:17.817
+Nous passons en revue les quarante-six questions.
+
+64
+00:07:18.621 --> 00:07:25.248
+La barre du haut montre l'avancement et la part de chaque résultat : surtout conforme, avec deux non conformes.
+
+65
+00:07:29.076 --> 00:07:34.427
+De retour sur l'évaluation, le graphique montre la conformité de ce fournisseur.
+
+66
+00:07:35.334 --> 00:07:37.997
+Les chiffres viennent directement de l'audit.
+
+67
+00:07:38.836 --> 00:07:43.778
+Plus tard, « Nouvelle révision » lance un nouveau tour pour le même fournisseur.
+
+68
+00:07:47.671 --> 00:07:51.240
+Sur la page de modification, ouvrez « Plus ».
+
+69
+00:07:51.934 --> 00:07:57.239
+« Conclusion » est votre verdict : approuvé, une mise en garde ou un blocage.
+
+70
+00:07:58.055 --> 00:07:59.686
+Il reste deux écarts.
+
+71
+00:08:00.588 --> 00:08:05.543
+Nous choisissons « Attention » et mettons « Statut » sur « Terminé ».
+
+72
+00:08:06.407 --> 00:08:08.946
+Cliquez ensuite sur « Enregistrer ».
+
+73
+00:08:12.721 --> 00:08:18.124
+Dans la liste, notre évaluation affiche maintenant « Terminé » et « Attention ».
+
+74
+00:08:18.926 --> 00:08:26.179
+L'avancement de la revue est complet, alors que le remplissage reste à zéro, car le fournisseur n'a pas répondu en ligne.
+
+75
+00:08:29.952 --> 00:08:32.150
+Enfin, la criticité.
+
+76
+00:08:33.020 --> 00:08:39.013
+Ce fournisseur détient maintenant les sauvegardes de notre base de données : le niveau standard est trop bas.
+
+77
+00:08:39.840 --> 00:08:45.325
+Sur la carte du niveau, nous choisissons « Important » et donnons le motif du changement.
+
+78
+00:08:49.068 --> 00:08:55.407
+Le niveau est mis à jour, et l'onglet « Historique des niveaux » garde chaque changement avec son motif.
+
+79
+00:08:56.251 --> 00:09:00.554
+Plus tard, chacun peut voir ce qui a été décidé, et pourquoi.
+
+80
+00:09:04.319 --> 00:09:11.615
+Sur la vue d'ensemble, notre fournisseur figure maintenant au niveau « Important » avec son chiffre de conformité.
+
+81
+00:09:12.506 --> 00:09:17.259
+« Non commencé » signifie que le fournisseur n'a pas encore répondu en ligne.
+
+82
+00:09:21.011 --> 00:09:30.726
+Voilà la gestion des tiers : des entités avec un niveau, leurs représentants, leurs solutions et leurs contrats, et des évaluations qui reposent sur un audit.
+
+83
+00:09:31.572 --> 00:09:35.082
+Un fournisseur est passé de l'enregistrement à la conclusion.
+
+84
+00:09:35.889 --> 00:09:39.140
+Ensuite, huitième partie : la vie privée.

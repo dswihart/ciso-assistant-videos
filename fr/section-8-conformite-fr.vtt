@@ -1,0 +1,301 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:03.149
+CISO Assistant section par section.
+
+2
+00:00:03.849 --> 00:00:06.735
+Huitième partie : la conformité.
+
+3
+00:00:07.435 --> 00:00:15.988
+Vous verrez à quoi sert chaque page de cette section, et vous suivrez un contrôle en échec sur un portable, de la mesure à la correction prouvée.
+
+4
+00:00:17.838 --> 00:00:24.704
+CISO Assistant réunit les règles de sécurité, les risques, le travail et les preuves d'une organisation.
+
+5
+00:00:25.404 --> 00:00:31.204
+La section « Conformité », dans le menu à gauche, compare tout cela à une norme.
+
+6
+00:00:31.904 --> 00:00:36.566
+Elle répond à une question : suivez-vous les règles, et pouvez-vous le prouver ?
+
+7
+00:00:37.836 --> 00:00:46.463
+Un auditeur demande à Alex, chez Acme Demo : vos portables sont-ils protégés en ce moment, et pas seulement le jour du dernier audit ?
+
+8
+00:00:47.163 --> 00:00:53.777
+La section compte quatre pages : « Synthèse », « Audits », « Postures techniques » et « Preuves ».
+
+9
+00:00:54.477 --> 00:00:57.023
+Voyons jusqu'où chacune nous mène.
+
+10
+00:00:58.873 --> 00:01:01.684
+« Synthèse » offre la vue la plus large.
+
+11
+00:01:02.384 --> 00:01:07.445
+Chaque carte est un référentiel, une norme ou une loi à laquelle vous vous comparez.
+
+12
+00:01:08.145 --> 00:01:13.265
+C'est parfait pour la direction, mais trop large pour une question sur des portables.
+
+13
+00:01:14.535 --> 00:01:17.865
+Descendons donc d'un niveau, dans « Audits ».
+
+14
+00:01:18.565 --> 00:01:27.103
+Dans un audit, une personne parcourt une norme, exigence par exigence, et la colonne « Avancement » montre où elle en est.
+
+15
+00:01:27.803 --> 00:01:32.109
+C'est un travail soigné, mais il décrit les jours où il a été fait.
+
+16
+00:01:33.379 --> 00:01:38.411
+« Preuves » garde la preuve elle-même, comme les rapports et les documents signés.
+
+17
+00:01:39.111 --> 00:01:44.911
+Ce rapport dit que le disque de chaque portable est chiffré, donc illisible pour un voleur.
+
+18
+00:01:45.611 --> 00:01:50.657
+Mais regardez « Date d'expiration » : le premier avril 2026.
+
+19
+00:01:51.357 --> 00:01:53.385
+Cette preuve est trop ancienne.
+
+20
+00:01:55.235 --> 00:01:58.713
+Un audit est une photo, et les photos vieillissent.
+
+21
+00:01:59.413 --> 00:02:07.788
+Les « Postures techniques » donnent une image en direct : une liste de contrôles techniques, mesurés régulièrement sur de vraies machines.
+
+22
+00:02:08.488 --> 00:02:14.126
+Cette page est désactivée par défaut, et un administrateur l'active dans les paramètres.
+
+23
+00:02:15.396 --> 00:02:20.605
+En voici une qui tourne déjà, pour les serveurs des services en ligne d'Acme Demo.
+
+24
+00:02:21.305 --> 00:02:24.368
+Un scanner a envoyé ses résultats chaque nuit.
+
+25
+00:02:25.068 --> 00:02:32.926
+En dix jours, le taux de réussite, la part des contrôles réussis, est passé de moins de 50 à 90 pour cent.
+
+26
+00:02:34.776 --> 00:02:39.363
+Les portables n'ont pas encore de posture, alors Alex en ajoute une.
+
+27
+00:02:40.063 --> 00:02:47.166
+Le formulaire demande un nom, un domaine, soit la partie de l'entreprise concernée, et un référentiel.
+
+28
+00:02:47.866 --> 00:02:53.504
+Ici, c'est une courte liste : dix contrôles simples que chaque portable doit réussir.
+
+29
+00:02:54.774 --> 00:03:00.160
+Plus bas, une case est déjà cochée : « Créer une évaluation de constats associée ».
+
+30
+00:03:00.860 --> 00:03:06.054
+Elle prépare un dossier, appelé classeur de constats, pour les problèmes à venir.
+
+31
+00:03:06.754 --> 00:03:10.454
+Nous la gardons, car chaque échec doit être suivi.
+
+32
+00:03:11.154 --> 00:03:13.877
+Puis nous cliquons sur « Enregistrer ».
+
+33
+00:03:15.147 --> 00:03:19.971
+Dans l'onglet « Exécutions », chaque envoi de résultats sera une ligne.
+
+34
+00:03:20.671 --> 00:03:23.779
+Un scanner pourrait les envoyer seul chaque nuit.
+
+35
+00:03:24.479 --> 00:03:30.161
+Pour montrer le principe, nous saisissons à la main ceux de deux portables contrôlés par Sam.
+
+36
+00:03:30.861 --> 00:03:33.318
+Les autres suivront de la même façon.
+
+37
+00:03:34.018 --> 00:03:37.421
+Nous cliquons sur « Nouvelle exécution manuelle ».
+
+38
+00:03:38.691 --> 00:03:44.241
+Nous choisissons le premier portable, celui des ventes, et les dix contrôles apparaissent.
+
+39
+00:03:44.941 --> 00:03:46.436
+Tout est en ordre.
+
+40
+00:03:47.136 --> 00:03:52.951
+Nous cliquons sur « Appliquer aux non renseignés », et chaque contrôle vide passe à « Succès ».
+
+41
+00:03:53.651 --> 00:03:57.854
+Puis nous enregistrons, et les dix résultats forment une exécution.
+
+42
+00:03:59.124 --> 00:04:01.832
+Le second portable vient de l'atelier.
+
+43
+00:04:02.532 --> 00:04:09.650
+Neuf contrôles réussissent, mais le premier, « Le disque est chiffré », reçoit le résultat « Échec ».
+
+44
+00:04:10.350 --> 00:04:14.404
+Le commentaire dit pourquoi : le chiffrement est désactivé.
+
+45
+00:04:15.104 --> 00:04:17.842
+Nous enregistrons aussi cette exécution.
+
+46
+00:04:19.692 --> 00:04:26.514
+Sur la posture, « Taux de réussite » indique 95 pour cent : dix-neuf succès et un échec.
+
+47
+00:04:27.214 --> 00:04:31.180
+Les actifs sont ce que nous protégeons, ici les portables.
+
+48
+00:04:31.880 --> 00:04:36.438
+« Actifs couverts » indique deux sur deux : les deux ont des résultats.
+
+49
+00:04:37.138 --> 00:04:42.687
+Un portable que personne n'a ajouté n'est pas compté : la liste doit être complète.
+
+50
+00:04:43.957 --> 00:04:50.897
+Plus bas, les mêmes résultats deviennent une grille, avec une colonne par portable et une ligne par contrôle.
+
+51
+00:04:51.597 --> 00:04:54.897
+Le vert est un succès, le rouge un échec.
+
+52
+00:04:55.597 --> 00:05:01.812
+La seule case rouge, sur la première ligne, montre le problème : le portable de l'atelier.
+
+53
+00:05:03.662 --> 00:05:05.867
+Voir un problème ne le règle pas.
+
+54
+00:05:06.567 --> 00:05:14.410
+L'onglet « Plan d'action » ne liste que ce qui ne réussit pas : le contrôle, le portable et ce qui a été observé.
+
+55
+00:05:15.110 --> 00:05:21.635
+La prochaine mesure remplacera ce résultat : il faut donc une tâche durable, avec un responsable.
+
+56
+00:05:22.335 --> 00:05:25.088
+Nous cliquons sur « Créer un constat ».
+
+57
+00:05:26.358 --> 00:05:30.072
+L'application a créé le constat dans notre classeur.
+
+58
+00:05:30.772 --> 00:05:33.717
+Nous l'ouvrons et cliquons sur « Modifier ».
+
+59
+00:05:34.417 --> 00:05:43.902
+« Niveau de gravité » est à « Haut », « Assigné à » indique Sam, et « ETA », la date prévue de la correction, est dans une semaine.
+
+60
+00:05:44.602 --> 00:05:46.245
+Puis nous enregistrons.
+
+61
+00:05:48.095 --> 00:05:53.038
+Sam active le chiffrement, mais sa parole seule ne serait qu'une promesse.
+
+62
+00:05:53.738 --> 00:06:00.944
+Nous mesurons donc à nouveau le même portable, dans une nouvelle exécution, et le premier contrôle est à « Succès ».
+
+63
+00:06:01.644 --> 00:06:06.172
+Nous n'enregistrons que lui, car les neuf autres résultats ne changent pas.
+
+64
+00:06:07.442 --> 00:06:08.952
+La posture suit.
+
+65
+00:06:09.652 --> 00:06:14.876
+« Taux de réussite » est maintenant à 100 pour cent : vingt résultats, vingt succès.
+
+66
+00:06:15.576 --> 00:06:22.827
+L'application calcule ce chiffre d'après le dernier résultat de chaque contrôle, sur chaque portable de cette posture.
+
+67
+00:06:24.097 --> 00:06:28.950
+Ce chiffre changera encore, alors Alex garde aussi une preuve qui reste.
+
+68
+00:06:29.650 --> 00:06:38.514
+Sur la page du constat, sous « Preuves », nous ajoutons le nouveau rapport de chiffrement, avec une « Date d'expiration » dans six mois.
+
+69
+00:06:39.214 --> 00:06:43.949
+Nous enregistrons, et avec cette preuve, Alex peut clore le constat.
+
+70
+00:06:45.799 --> 00:06:49.514
+Alors, les portables sont-ils protégés en ce moment ?
+
+71
+00:06:50.214 --> 00:06:59.935
+Pour les deux que nous avons mesurés, l'onglet « Actifs » dit oui : dix contrôles sur dix, 100 pour cent de réussite et la date de la dernière exécution.
+
+72
+00:07:00.635 --> 00:07:04.601
+« Exporter en Excel » en fait un fichier pour l'auditeur.
+
+73
+00:07:05.301 --> 00:07:09.726
+Voilà le but de la conformité : une réponse datée et prouvée.
+
+74
+00:07:10.996 --> 00:07:20.259
+Voilà pour la section « Conformité » : les audits pour le regard approfondi, les postures techniques pour aujourd'hui, et les preuves derrière les deux.
+
+75
+00:07:20.959 --> 00:07:26.523
+Ensuite, neuvième partie : « Métriques », où vous suivez vos propres chiffres dans le temps.

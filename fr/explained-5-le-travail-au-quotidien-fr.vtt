@@ -1,0 +1,381 @@
+WEBVTT
+
+1
+00:00:00.937 --> 00:00:02.889
+CISO Assistant expliqué.
+
+2
+00:00:03.738 --> 00:00:06.688
+Cinquième partie : le travail au quotidien.
+
+3
+00:00:07.522 --> 00:00:16.812
+Après cette vidéo, vous saurez faire vivre vos mesures semaine après semaine, avec des responsables, des preuves, des tâches récurrentes et un suivi.
+
+4
+00:00:20.570 --> 00:00:23.829
+Une mesure ne vous protège que si quelqu'un la fait vivre.
+
+5
+00:00:24.801 --> 00:00:27.664
+Nous suivons une équipe fictive chez Acme Demo.
+
+6
+00:00:28.494 --> 00:00:34.110
+Dans le menu à gauche, cliquez sur « Opérations », puis sur « Mesures appliquées ».
+
+7
+00:00:37.876 --> 00:00:42.214
+Une mesure appliquée est une mesure de sécurité réellement en place chez vous.
+
+8
+00:00:43.022 --> 00:00:49.479
+Chaque ligne montre sa priorité, son statut, sa catégorie et son ETA, la date cible.
+
+9
+00:00:50.317 --> 00:00:52.526
+Cliquez sur une ligne pour l'ouvrir.
+
+10
+00:00:56.369 --> 00:01:00.786
+« Mesure de référence » est l'entrée du catalogue qui a servi de modèle.
+
+11
+00:01:01.753 --> 00:01:09.298
+« Catégorie » dit de quel type de mesure il s'agit, « Statut » où elle en est, et « Effort » ce qu'elle demande.
+
+12
+00:01:13.206 --> 00:01:16.422
+Les onglets à gauche montrent ce qui est lié à la mesure.
+
+13
+00:01:17.323 --> 00:01:19.593
+« Preuves » prouve qu'elle fonctionne.
+
+14
+00:01:20.428 --> 00:01:22.588
+« Tâches » est le travail récurrent.
+
+15
+00:01:23.412 --> 00:01:29.410
+« Évaluations des exigences » et « Scénarios de risque » sont les audits et les risques qu'elle sert.
+
+16
+00:01:33.158 --> 00:01:42.173
+De retour sur la liste, les boutons à droite ajoutent une mesure, exportent la liste et ouvrent d'autres vues, comme un tableau en colonnes et des statistiques.
+
+17
+00:01:45.984 --> 00:01:50.159
+L'équipe veut un exercice de restauration pour la base de la boutique.
+
+18
+00:01:50.992 --> 00:02:01.461
+Cliquez sur le bouton d'ajout, puis donnez un nom, un « Domaine » et une « Catégorie » : politique, processus, procédure, technique ou physique.
+
+19
+00:02:05.226 --> 00:02:09.512
+« Assigné à » désigne le responsable, ici Taylor Demo.
+
+20
+00:02:10.381 --> 00:02:12.668
+Le statut commence à « À faire ».
+
+21
+00:02:13.552 --> 00:02:16.878
+« ETA » est le jour où la mesure doit être en place.
+
+22
+00:02:17.700 --> 00:02:21.659
+Avec un responsable et une date, quelqu'un suivra la mesure.
+
+23
+00:02:25.398 --> 00:02:34.683
+Plus bas, « Coût » contient le coût de mise en place, payé une fois, et le coût de fonctionnement, payé chaque année, en argent et en jours-personnes.
+
+24
+00:02:35.603 --> 00:02:39.215
+Ici, mille deux cents euros et six jours-personnes par an.
+
+25
+00:02:40.046 --> 00:02:42.080
+Cliquez sur « Enregistrer ».
+
+26
+00:02:45.848 --> 00:02:50.728
+Dans le tableau en colonnes, chaque colonne est un statut et chaque carte une mesure.
+
+27
+00:02:51.601 --> 00:02:55.177
+Un triangle rouge signale une mesure dont l'ETA est dépassée.
+
+28
+00:02:56.075 --> 00:02:58.117
+D'autres colonnes suivent à droite.
+
+29
+00:02:58.983 --> 00:03:02.329
+Le nouvel exercice est la dernière carte de « À faire ».
+
+30
+00:03:06.176 --> 00:03:11.314
+Quand le travail commence, ouvrez la mesure et cliquez sur le bouton de modification.
+
+31
+00:03:12.117 --> 00:03:17.016
+Passez « Statut » à « En cours », puis cliquez sur « Enregistrer ».
+
+32
+00:03:17.872 --> 00:03:22.069
+« Progression », juste en dessous, accepte un pourcentage.
+
+33
+00:03:25.813 --> 00:03:30.445
+De retour sur le tableau en colonnes, la carte est passée dans « En cours ».
+
+34
+00:03:31.418 --> 00:03:36.332
+Tout le monde voit la même image : plus besoin de tableur pour la réunion de la semaine.
+
+35
+00:03:40.186 --> 00:03:46.736
+Les statistiques résument toutes les mesures en graphiques : par statut, par priorité et par catégorie.
+
+36
+00:03:47.562 --> 00:03:51.326
+Regardez-les avant une revue, pour voir où en est le travail.
+
+37
+00:03:55.194 --> 00:04:01.065
+« Politiques », dans « Gouvernance », liste les mesures appliquées de catégorie politique.
+
+38
+00:04:01.908 --> 00:04:08.636
+Elles ont le même statut, le même responsable et la même ETA : une politique se suit comme n'importe quelle mesure.
+
+39
+00:04:12.443 --> 00:04:20.044
+« Documents », dans « Opérations », est la bibliothèque des textes : politiques, procédures, chartes et comptes rendus.
+
+40
+00:04:20.876 --> 00:04:23.504
+Chaque carte montre sa langue et sa version.
+
+41
+00:04:27.247 --> 00:04:32.912
+Voici la politique de sauvegarde et de restauration, la règle derrière notre exercice.
+
+42
+00:04:33.740 --> 00:04:37.025
+L'en-tête montre son type, son domaine et sa version.
+
+43
+00:04:37.824 --> 00:04:41.570
+« Exporter en PDF » vous donne une copie à partager.
+
+44
+00:04:45.333 --> 00:04:51.360
+Les preuves, dans « Conformité », sont des rapports, des journaux, des captures d'écran.
+
+45
+00:04:52.189 --> 00:04:57.034
+Le statut dit si une preuve est en brouillon, en révision, approuvée ou expirée.
+
+46
+00:04:57.885 --> 00:05:00.353
+Une preuve expirée doit être renouvelée.
+
+47
+00:05:04.129 --> 00:05:05.387
+Ouvrez une preuve.
+
+48
+00:05:06.288 --> 00:05:11.156
+Chaque nouveau fichier est une révision, et l'ancien rapport reste disponible.
+
+49
+00:05:12.020 --> 00:05:16.611
+Les autres onglets montrent les mesures, les audits et les tâches qui l'utilisent.
+
+50
+00:05:20.405 --> 00:05:22.637
+Passons à la preuve de l'exercice.
+
+51
+00:05:23.478 --> 00:05:29.113
+Sur la mesure, cliquez sur l'onglet « Preuves », puis sur le bouton d'ajout à droite.
+
+52
+00:05:29.964 --> 00:05:35.788
+Donnez à la preuve un nom, le rapport sous forme de fichier ou de lien, et une date d'expiration.
+
+53
+00:05:39.545 --> 00:05:45.894
+Le rapport figure maintenant dans l'onglet « Preuves » de la mesure, en brouillon tant que personne ne l'a relu.
+
+54
+00:05:46.703 --> 00:05:52.001
+La même preuve peut aussi être liée à une exigence d'audit : vous ne la déposez qu'une fois.
+
+55
+00:05:55.805 --> 00:06:00.229
+Les tâches, dans « Opérations », sont le travail derrière les mesures.
+
+56
+00:06:01.123 --> 00:06:05.257
+Une tâche est ponctuelle, ou récurrente et revient à sa fréquence.
+
+57
+00:06:06.074 --> 00:06:09.331
+La liste montre la dernière et la prochaine occurrence.
+
+58
+00:06:13.078 --> 00:06:15.937
+Ajoutez une tâche pour l'exercice mensuel.
+
+59
+00:06:16.817 --> 00:06:20.644
+« Assigné à » désigne la personne qui reçoit le travail.
+
+60
+00:06:21.571 --> 00:06:28.693
+Cochez « Récurrence », puis, sous « Planning », réglez la date de début et le rythme : chaque mois.
+
+61
+00:06:32.446 --> 00:06:36.844
+Ouvrez « Plus » et choisissez l'exercice sous « Mesures appliquées ».
+
+62
+00:06:37.693 --> 00:06:44.029
+Ce lien affiche la tâche sur la page de la mesure, et le plan de contrôle montre quelle mesure chaque tâche sert.
+
+63
+00:06:44.884 --> 00:06:46.928
+Cliquez sur « Enregistrer ».
+
+64
+00:06:50.702 --> 00:06:56.526
+La page de la tâche montre la prochaine occurrence et, en dessous, l'historique en carrés de couleur.
+
+65
+00:06:57.443 --> 00:07:00.321
+Cliquez sur l'œil pour ouvrir l'occurrence à faire.
+
+66
+00:07:04.142 --> 00:07:08.932
+Quand l'exercice est fait, cliquez sur « Terminé » sous « Statut ».
+
+67
+00:07:09.756 --> 00:07:13.810
+C'est enregistré tout de suite, et l'occurrence suivante attend déjà.
+
+68
+00:07:17.560 --> 00:07:24.342
+« Plan de contrôle », dans « Opérations », place chaque tâche récurrente sur une frise, une colonne par mois.
+
+69
+00:07:25.175 --> 00:07:29.333
+Le vert est terminé, le rouge en retard, le bleu à venir.
+
+70
+00:07:30.211 --> 00:07:32.756
+L'exercice apparaît comme fait ce mois-ci.
+
+71
+00:07:36.503 --> 00:07:38.115
+Ouvrez la nouvelle preuve.
+
+72
+00:07:39.046 --> 00:07:45.516
+« Date d'expiration » est le jour où cette preuve devient trop ancienne : ensuite, elle apparaît comme expirée.
+
+73
+00:07:46.371 --> 00:07:52.915
+Une fois le rapport relu, cliquez sur « Modifier » et passez « Statut » à « Approuvé ».
+
+74
+00:07:56.696 --> 00:08:04.461
+« Calendrier » réunit toutes les dates au même endroit : mesures, tâches, audits, constats, exceptions et contrats.
+
+75
+00:08:05.272 --> 00:08:08.494
+Des points de couleur marquent les jours où quelque chose est dû.
+
+76
+00:08:12.228 --> 00:08:17.715
+Les problèmes trouvés en chemin vont dans « Classeurs de constats », sous « Gouvernance ».
+
+77
+00:08:18.519 --> 00:08:22.716
+Un classeur regroupe les constats d'un audit, d'un test ou d'une revue.
+
+78
+00:08:23.539 --> 00:08:27.183
+Sa synthèse les compte et montre leur gravité et leur avancement.
+
+79
+00:08:30.951 --> 00:08:33.739
+Chaque constat a une gravité et un statut.
+
+80
+00:08:34.546 --> 00:08:39.289
+À côté se trouve la mesure appliquée qui le corrige, avec son propre statut.
+
+81
+00:08:40.103 --> 00:08:44.424
+Une fois la mesure en place, vous passez le constat à résolu ou fermé.
+
+82
+00:08:48.184 --> 00:08:52.679
+Une exception est un écart accepté à une règle, pour un temps limité.
+
+83
+00:08:53.532 --> 00:08:59.006
+Elle passe de brouillon à en révision, puis à approuvée, et elle a une date d'expiration.
+
+84
+00:08:59.790 --> 00:09:06.226
+Une exception expirée, comme ce compte partagé, demande une décision : corriger ou renouveler.
+
+85
+00:09:09.987 --> 00:09:11.414
+Ouvrez l'exception.
+
+86
+00:09:12.240 --> 00:09:15.416
+« Approbateur » est la personne qui l'a acceptée.
+
+87
+00:09:16.302 --> 00:09:23.213
+Les onglets à gauche la relient aux mesures appliquées, aux actifs, aux exigences et aux scénarios de risque concernés.
+
+88
+00:09:26.964 --> 00:09:31.778
+Enfin, « Affectations », dans « Vue d'ensemble », est votre propre liste.
+
+89
+00:09:32.721 --> 00:09:35.849
+Taylor Demo y trouve l'exercice de restauration.
+
+90
+00:09:36.656 --> 00:09:41.940
+L'exercice fait et sa preuve approuvée, l'équipe a passé la mesure à « Actif ».
+
+91
+00:09:45.671 --> 00:09:53.374
+Juste en dessous, « Tâches » liste le travail qui vous est confié, avec la prochaine occurrence de chaque tâche récurrente.
+
+92
+00:09:54.201 --> 00:09:56.603
+Commencez votre semaine sur cette page.
+
+93
+00:10:00.343 --> 00:10:10.637
+Voilà le travail au quotidien : des mesures avec un responsable et une date, des preuves toujours à jour, des tâches qui reviennent, et des constats et des exceptions que l'on ferme.
+
+94
+00:10:11.512 --> 00:10:15.443
+Chaque élément est lié aux autres, donc rien n'est suivi deux fois.
+
+95
+00:10:16.274 --> 00:10:20.276
+Ensuite, sixième partie : incidents et vulnérabilités.

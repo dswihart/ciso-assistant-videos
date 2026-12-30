@@ -1,0 +1,345 @@
+WEBVTT
+
+1
+00:00:01.002 --> 00:00:03.111
+CISO Assistant explained.
+
+2
+00:00:03.294 --> 00:00:05.244
+Part eight: privacy.
+
+3
+00:00:05.403 --> 00:00:15.960
+After this video you will be able to keep your register of processings, answer a rights request on time, record a data breach and run an impact assessment screening.
+
+4
+00:00:19.120 --> 00:00:21.773
+In the menu on the left, click Privacy.
+
+5
+00:00:21.995 --> 00:00:30.733
+It holds the register of processings, the personal data they use, requests from people, data breaches and impact assessments.
+
+6
+00:00:33.858 --> 00:00:36.179
+Overview adds up the whole file.
+
+7
+00:00:36.421 --> 00:00:44.955
+Five figures count personal data categories, processings, data recipients, open requests and open data breaches.
+
+8
+00:00:48.059 --> 00:00:53.218
+The map colours each country where a contractor or a transfer handles your data.
+
+9
+00:00:53.349 --> 00:00:59.540
+On the right, each box is a personal data category: bigger means more records of it.
+
+10
+00:01:02.639 --> 00:01:12.909
+Lower down, the data flow chart reads left to right: a personal data category, the processing that uses it, and the legal basis that allows it.
+
+11
+00:01:16.033 --> 00:01:18.581
+Processings is the register itself.
+
+12
+00:01:18.886 --> 00:01:22.524
+One row is one activity that uses personal data.
+
+13
+00:01:22.686 --> 00:01:26.398
+Our made-up example is Lookout camera video storage.
+
+14
+00:01:26.566 --> 00:01:28.759
+The eye button on its row opens it.
+
+15
+00:01:31.881 --> 00:01:33.708
+Two tabs split the list.
+
+16
+00:01:33.890 --> 00:01:41.227
+Controller register holds the processings your company decides on, Processor register what you do for clients.
+
+17
+00:01:41.409 --> 00:01:44.052
+The download button exports the list.
+
+18
+00:01:47.147 --> 00:01:57.017
+The processing opens on its identity card: domain, perimeters, description, the nature of the operations, status and role.
+
+19
+00:02:00.182 --> 00:02:03.141
+Below, each tab is one part of the entry.
+
+20
+00:02:03.298 --> 00:02:11.318
+Personal Data lists every category used here, how long it is kept, how it is deleted, and the assets that store it.
+
+21
+00:02:14.438 --> 00:02:21.611
+Open one record, here the video clips: retention, deletion policy and whether the data is sensitive.
+
+22
+00:02:21.900 --> 00:02:25.511
+Below, Assets links it to the systems that hold it.
+
+23
+00:02:28.628 --> 00:02:35.919
+Data Subjects says whose data this is: camera owners, household members, visitors, and children.
+
+24
+00:02:36.155 --> 00:02:39.623
+Children are one reason to look harder at this processing.
+
+25
+00:02:42.775 --> 00:02:47.517
+Purposes says why the data is used, each with its own legal basis.
+
+26
+00:02:47.717 --> 00:02:54.236
+Storing clips for the owner rests on contract performance, a police order on legal obligation.
+
+27
+00:02:57.424 --> 00:03:04.682
+Data Recipients lists who receives the data: an internal team, a service provider, or an authority.
+
+28
+00:03:04.907 --> 00:03:07.793
+It answers people who ask who sees their data.
+
+29
+00:03:10.889 --> 00:03:15.182
+Data Contractors lists the companies that process the data for you.
+
+30
+00:03:15.332 --> 00:03:18.441
+Each has a country and a link to the contract.
+
+31
+00:03:21.559 --> 00:03:25.311
+Data Transfers records data leaving for another country.
+
+32
+00:03:25.517 --> 00:03:32.724
+Click Add Data Transfer, choose the country and the mechanism, describe the guarantees, then click Save.
+
+33
+00:03:35.917 --> 00:03:41.199
+The transfer now belongs to the processing, with its country and its mechanism.
+
+34
+00:03:41.365 --> 00:03:43.941
+The register shows where the data goes.
+
+35
+00:03:47.062 --> 00:03:53.906
+A data protection impact assessment, or DPIA, is due when a processing is risky for people.
+
+36
+00:03:54.086 --> 00:03:57.723
+The DPIAs page shows where each processing stands.
+
+37
+00:03:57.902 --> 00:04:01.606
+Ours is not screened yet: click Run DPIA screening.
+
+38
+00:04:04.766 --> 00:04:07.324
+The screening lists nine criteria.
+
+39
+00:04:07.478 --> 00:04:14.469
+Cameras in homes mean systematic monitoring, and children are vulnerable people, so we tick both.
+
+40
+00:04:14.668 --> 00:04:18.379
+Two or more criteria mean an assessment is required.
+
+41
+00:04:21.502 --> 00:04:24.021
+A last question checks for exemptions.
+
+42
+00:04:24.209 --> 00:04:26.701
+The result reads DPIA required.
+
+43
+00:04:26.962 --> 00:04:30.666
+Click Submit and it is written to the processing straight away.
+
+44
+00:04:30.805 --> 00:04:34.018
+The completed form stays as the justification.
+
+45
+00:04:37.144 --> 00:04:40.066
+The assessment is a second, longer form.
+
+46
+00:04:40.264 --> 00:04:45.983
+It reuses the processing record, rates the risks to people and ends with a decision.
+
+47
+00:04:46.220 --> 00:04:49.911
+Here we choose Proceed with conditions and write them underneath.
+
+48
+00:04:53.007 --> 00:04:58.173
+In the edit form, Status follows the entry from draft to in review to approved.
+
+49
+00:04:58.340 --> 00:05:04.543
+GDPR role says whether you are controller or processor, so which register it goes in.
+
+50
+00:05:07.709 --> 00:05:18.806
+Just below, Associated controls links the processing to the measures that protect it, such as staged updates for the cameras, the same controls as in the rest of the app.
+
+51
+00:05:19.053 --> 00:05:20.087
+Click Save.
+
+52
+00:05:23.192 --> 00:05:31.096
+The DPIA requirement history tab keeps the change made by the screening: when, by whom and from which source.
+
+53
+00:05:31.283 --> 00:05:37.084
+Above the tabs, Export XLSX downloads the whole processing as a spreadsheet.
+
+54
+00:05:40.196 --> 00:05:45.266
+Personal Data in the menu shows the same records across every processing.
+
+55
+00:05:45.498 --> 00:05:50.446
+It answers company-wide questions, such as where payment card data is kept.
+
+56
+00:05:53.567 --> 00:06:02.075
+Right Requests is the log of what people ask: access, deletion, rectification, portability, objection.
+
+57
+00:06:02.301 --> 00:06:04.977
+Each row has a status and a due date.
+
+58
+00:06:08.105 --> 00:06:11.304
+A camera owner asks for a copy of their clips.
+
+59
+00:06:11.497 --> 00:06:19.738
+In the new request, set the domain, keep the arrival date in Requested on, and choose the request type and the status New.
+
+60
+00:06:22.838 --> 00:06:26.603
+Processings links the request to the processing it is about.
+
+61
+00:06:26.799 --> 00:06:31.198
+Leave Due date empty and the app sets it one month after the request date.
+
+62
+00:06:31.484 --> 00:06:32.543
+Click Save.
+
+63
+00:06:35.632 --> 00:06:38.423
+The request is in the list with the status New.
+
+64
+00:06:38.553 --> 00:06:43.880
+The due date was filled in for you: one month after the request, as the law allows.
+
+65
+00:06:46.983 --> 00:06:49.133
+Click the pencil button to work on it.
+
+66
+00:06:49.310 --> 00:06:52.773
+Move Status to In progress while you prepare the answer.
+
+67
+00:06:55.919 --> 00:07:01.393
+When the answer has gone out, write what was done in Observation and set Status to Done.
+
+68
+00:07:01.551 --> 00:07:04.413
+The record proves you answered within the deadline.
+
+69
+00:07:07.586 --> 00:07:13.282
+Because of the link, the processing has the request in its Right Requests tab, now Done.
+
+70
+00:07:13.432 --> 00:07:17.433
+Over time it shows which processings bring the most requests.
+
+71
+00:07:20.568 --> 00:07:31.503
+Data Breaches records every incident that touched personal data: discovery date, breach type, risk level, status and how many people are affected.
+
+72
+00:07:34.618 --> 00:07:38.281
+To declare a breach, the add button opens this form.
+
+73
+00:07:38.472 --> 00:07:41.279
+Set when it was discovered and the breach type.
+
+74
+00:07:41.460 --> 00:07:48.683
+Risk level decides the rest: track it, notify the authority, or also notify the people concerned.
+
+75
+00:07:51.835 --> 00:07:53.813
+Three sections hold the rest.
+
+76
+00:07:54.003 --> 00:07:58.349
+Risk assessment counts the people affected and links the processings.
+
+77
+00:07:58.544 --> 00:08:03.915
+Authorities records which authority was told and when, Treatment the measures taken.
+
+78
+00:08:07.051 --> 00:08:09.793
+Here is an earlier breach on our processing.
+
+79
+00:08:10.001 --> 00:08:15.579
+Its risk level is high, so the status went as far as Data Subjects Notified.
+
+80
+00:08:18.731 --> 00:08:22.895
+This button downloads a notification worksheet built from the record.
+
+81
+00:08:23.088 --> 00:08:27.371
+You notify the authority from your own facts, not a blank page.
+
+82
+00:08:30.463 --> 00:08:37.065
+Back on Overview, Open Requests counts only requests that are not Done, so ours has left the figure.
+
+83
+00:08:37.276 --> 00:08:40.728
+The page shows whether requests and breaches pile up.
+
+84
+00:08:43.833 --> 00:08:53.340
+The processing is the centre of the privacy file: personal data, purposes, recipients, transfers and controls all hang from it.
+
+85
+00:08:53.519 --> 00:08:56.014
+Requests and breaches point back to it.
+
+86
+00:08:56.207 --> 00:09:00.993
+Next, the last part, part nine: measure and report.

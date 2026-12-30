@@ -1,0 +1,349 @@
+WEBVTT
+
+1
+00:00:01.002 --> 00:00:03.113
+CISO Assistant explained.
+
+2
+00:00:03.358 --> 00:00:06.816
+Part six: incidents and vulnerabilities.
+
+3
+00:00:07.002 --> 00:00:16.254
+After this video you can record an incident from the first alert to its closure, track known weaknesses, and see the follow-up work they lead to.
+
+4
+00:00:19.315 --> 00:00:23.567
+In the menu on the left, open Operations, then Incidents.
+
+5
+00:00:23.760 --> 00:00:30.594
+An incident is something that went wrong and needs a response: an attack, an outage, a lost laptop.
+
+6
+00:00:33.772 --> 00:00:37.782
+Each row is one incident, with its status and severity.
+
+7
+00:00:37.986 --> 00:00:41.495
+To declare one, click the add button above the table.
+
+8
+00:00:41.686 --> 00:00:49.274
+Our made-up story: one night, an administrator account signs in to the device cloud, and nobody knows why.
+
+9
+00:00:52.341 --> 00:00:58.006
+Give the incident an ID and a clear name, describe what you know, and choose its domain.
+
+10
+00:00:58.225 --> 00:01:01.468
+Reported at is the moment your team became aware of it.
+
+11
+00:01:04.613 --> 00:01:09.055
+Detected By says whether your team noticed it or someone outside did.
+
+12
+00:01:09.260 --> 00:01:10.912
+Status starts at New.
+
+13
+00:01:11.110 --> 00:01:16.023
+For Severity we choose Moderate, because the impact is not clear yet.
+
+14
+00:01:19.138 --> 00:01:22.052
+Under More, link what the incident touches.
+
+15
+00:01:22.240 --> 00:01:30.097
+Qualifications say what is at stake, Assets are the systems affected, and Threats say what kind of attack it looks like.
+
+16
+00:01:30.279 --> 00:01:31.509
+Then click Save.
+
+17
+00:01:34.715 --> 00:01:37.064
+The incident now has its own page.
+
+18
+00:01:37.244 --> 00:01:40.803
+Its details are on the left, with the asset as a link.
+
+19
+00:01:41.013 --> 00:01:44.679
+On the right, the form Add an event feeds the timeline.
+
+20
+00:01:47.845 --> 00:01:50.616
+A timeline entry is one dated fact.
+
+21
+00:01:50.806 --> 00:01:57.150
+Choose its Type, check the Timestamp, write a short Entry and add details under Observation.
+
+22
+00:01:57.373 --> 00:02:01.283
+You can also attach Evidences, such as a log extract.
+
+23
+00:02:04.386 --> 00:02:11.007
+After Save, the entry appears lower on the page, in the Timeline tab, with its time and its author.
+
+24
+00:02:11.214 --> 00:02:14.100
+The timeline reads as the story of the incident.
+
+25
+00:02:17.220 --> 00:02:20.193
+The team confirms that the password was stolen.
+
+26
+00:02:20.406 --> 00:02:26.709
+On the edit page, set Status to Ongoing and raise Severity to Major, then click Save.
+
+27
+00:02:29.917 --> 00:02:31.586
+Look at the timeline again.
+
+28
+00:02:31.827 --> 00:02:38.104
+CISO Assistant added two entries by itself: the status change and the severity change.
+
+29
+00:02:38.281 --> 00:02:41.752
+They cannot be deleted: you can only add a note to them.
+
+30
+00:02:44.897 --> 00:02:48.563
+Each action of the response becomes a mitigation entry.
+
+31
+00:02:48.769 --> 00:02:52.856
+Here the password is reset and all open sessions are closed.
+
+32
+00:02:53.038 --> 00:02:56.297
+Later readers see what was done, when and by whom.
+
+33
+00:02:59.418 --> 00:03:01.306
+Why was this login possible?
+
+34
+00:03:01.491 --> 00:03:11.863
+This pop-up, opened by the hand button in the Vulnerabilities tab, links an existing record: the Kubernetes server that can be reached from the corporate network.
+
+35
+00:03:15.026 --> 00:03:18.221
+The vulnerability is now attached to the incident.
+
+36
+00:03:18.411 --> 00:03:24.855
+Its row already tells a story: exploitable, high severity, and a due date that has passed.
+
+37
+00:03:27.966 --> 00:03:33.225
+In the Applied controls tab, link the controls that stop this from happening again.
+
+38
+00:03:33.381 --> 00:03:36.645
+Here it is network separation, still in progress.
+
+39
+00:03:36.842 --> 00:03:39.483
+The incident is a good reason to finish it.
+
+40
+00:03:42.601 --> 00:03:45.060
+Some follow-up is a one-off job.
+
+41
+00:03:45.189 --> 00:03:48.576
+In the Tasks tab, the add button opens this form.
+
+42
+00:03:48.754 --> 00:03:51.293
+Give the task a name and a Due date.
+
+43
+00:03:51.472 --> 00:03:54.253
+It is created already linked to the incident.
+
+44
+00:03:57.385 --> 00:04:01.510
+The task is listed, and the tabs show a counter for what is linked.
+
+45
+00:04:01.705 --> 00:04:05.139
+Everything this incident led to can be reached from its page.
+
+46
+00:04:08.245 --> 00:04:11.480
+When things are safe again, open the edit page.
+
+47
+00:04:11.709 --> 00:04:14.792
+Fill in Resolved at and set Status to Resolved.
+
+48
+00:04:17.891 --> 00:04:24.324
+Lower in the form, write the Resolution, what you did, and the Root cause, why it could happen.
+
+49
+00:04:24.571 --> 00:04:25.792
+Then click Save.
+
+50
+00:04:28.990 --> 00:04:32.840
+After the review, a last edit sets Status to Closed.
+
+51
+00:04:33.012 --> 00:04:40.597
+A closed incident is not removed: its page keeps the dates, the Resolution, the Root cause and its links.
+
+52
+00:04:40.775 --> 00:04:46.450
+A false alarm gets the status dismissed instead, and neither counts as open any more.
+
+53
+00:04:49.570 --> 00:04:55.869
+The timeline keeps the whole story in order, from the detection at the bottom to the closure at the top.
+
+54
+00:04:56.047 --> 00:04:58.112
+This is what you show to an auditor.
+
+55
+00:05:01.243 --> 00:05:10.849
+The Export button produces a report: a text file that you can edit, or a PDF with the details and the full timeline, ready to share.
+
+56
+00:05:13.973 --> 00:05:19.832
+Now the other side: in the menu on the left, open Risk, then Vulnerabilities.
+
+57
+00:05:20.028 --> 00:05:23.836
+A vulnerability is a known weakness, used or not.
+
+58
+00:05:24.107 --> 00:05:29.369
+The add button above the table creates one, with a form like the one for an incident.
+
+59
+00:05:32.490 --> 00:05:43.409
+Status says where a weakness stands: potential means suspected, exploitable means confirmed, and it can end as mitigated, fixed or not exploitable.
+
+60
+00:05:43.603 --> 00:05:45.738
+Severity says how bad it is.
+
+61
+00:05:45.923 --> 00:05:53.064
+The SLA column, the agreed deadline, compares the Due date with today and shows in red what is late.
+
+62
+00:05:56.155 --> 00:05:58.023
+Open the one from our incident.
+
+63
+00:05:58.225 --> 00:06:07.702
+The card on the right sums it up: severity, status and how late it is, then the dates of detection, of the deadline and of the planned fix.
+
+64
+00:06:10.797 --> 00:06:12.543
+The tabs show its links.
+
+65
+00:06:12.747 --> 00:06:14.772
+Assets carry the weakness.
+
+66
+00:06:14.954 --> 00:06:17.606
+Applied controls fix or reduce it.
+
+67
+00:06:17.808 --> 00:06:21.270
+Exceptions record a delay that someone has accepted.
+
+68
+00:06:24.392 --> 00:06:28.254
+Open the Incidents tab: our closed incident is listed.
+
+69
+00:06:28.444 --> 00:06:34.923
+Links work in both directions, so anyone who looks at this weakness sees that it has already been used.
+
+70
+00:06:38.047 --> 00:06:41.793
+On the edit page, you update the record when things change.
+
+71
+00:06:41.962 --> 00:06:48.979
+Once the network rule is in place, set Status to mitigated or fixed, and the late warning goes away.
+
+72
+00:06:49.131 --> 00:06:50.548
+Here we click Cancel.
+
+73
+00:06:53.682 --> 00:07:00.451
+Weaknesses often arrive in batches: a penetration test, an audit, outside reports.
+
+74
+00:07:00.630 --> 00:07:06.047
+Under Governance, Findings binders keep each batch together, with a progress bar.
+
+75
+00:07:09.167 --> 00:07:14.646
+Open a binder, then a finding: here, a weakness reported from outside.
+
+76
+00:07:14.836 --> 00:07:23.883
+Its tabs link it to the vulnerabilities it revealed and to the applied controls that deal with it, so findings feed the same follow-up as incidents.
+
+77
+00:07:27.004 --> 00:07:28.646
+Now the control we linked.
+
+78
+00:07:28.826 --> 00:07:35.572
+Its tabs count the findings, vulnerabilities and incidents that depend on it, and our incident is listed.
+
+79
+00:07:35.775 --> 00:07:38.237
+That is how you justify its priority.
+
+80
+00:07:41.333 --> 00:07:44.982
+Last stop: Analytics, at the top of the menu.
+
+81
+00:07:45.118 --> 00:07:51.464
+On the Summary tab, a box counts the open incidents and the vulnerabilities past their due date.
+
+82
+00:07:51.647 --> 00:07:54.856
+The Operations tab has the incident figures.
+
+83
+00:07:57.983 --> 00:08:06.100
+Here is its Incidents section: the total, this month and still open, then charts by Severity and by Qualifications.
+
+84
+00:08:06.271 --> 00:08:08.167
+Our incident is counted there.
+
+85
+00:08:11.289 --> 00:08:19.104
+An incident keeps its timeline, its links and its report, and a vulnerability shows where it stands and what fixes it.
+
+86
+00:08:19.279 --> 00:08:24.303
+Both lead to controls, tasks and findings that you can follow in Analytics.
+
+87
+00:08:24.491 --> 00:08:27.483
+Next, part seven: third parties.

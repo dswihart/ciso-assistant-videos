@@ -1,0 +1,309 @@
+WEBVTT
+
+1
+00:00:00.941 --> 00:00:03.943
+Adapter CISO Assistant à votre organisation.
+
+2
+00:00:04.751 --> 00:00:08.860
+Septième partie : votre propre politique comme référentiel.
+
+3
+00:00:09.755 --> 00:00:17.682
+Après cette vidéo, vous saurez transformer vos règles internes en référentiel, le publier, et démarrer un audit avec lui.
+
+4
+00:00:21.471 --> 00:00:27.205
+Acme Demo a cinq règles de sécurité pour ses fournisseurs, et aucune norme ne les contient.
+
+5
+00:00:28.013 --> 00:00:32.333
+Ouvrez « Catalogue », puis « Éditeur de bibliothèques ».
+
+6
+00:00:33.200 --> 00:00:35.966
+Vous y écrivez votre propre référentiel.
+
+7
+00:00:36.846 --> 00:00:41.586
+La documentation le dit encore expérimental : les écrans peuvent changer.
+
+8
+00:00:45.375 --> 00:00:47.945
+Cliquez sur « Nouveau référentiel ».
+
+9
+00:00:48.773 --> 00:00:54.454
+Donnez un nom et un « Éditeur » : un mot court pour votre organisation, en minuscules.
+
+10
+00:00:55.336 --> 00:00:58.669
+Ensemble, ils forment l'identité affichée dessous.
+
+11
+00:00:59.521 --> 00:01:03.367
+Choisissez bien, car la première publication la fige.
+
+12
+00:01:04.214 --> 00:01:06.807
+Puis cliquez sur « Créer et éditer ».
+
+13
+00:01:10.589 --> 00:01:13.891
+L'éditeur demande comment structurer le référentiel.
+
+14
+00:01:14.776 --> 00:01:19.372
+Nous prenons « Par sections » : des sections qui contiennent des exigences.
+
+15
+00:01:20.187 --> 00:01:27.029
+Restez simple : un ou deux niveaux suffisent pour une politique interne, et vous pourrez changer la structure plus tard.
+
+16
+00:01:30.851 --> 00:01:35.232
+Un groupe n'est qu'un titre : la case « Évaluable » est donc vide.
+
+17
+00:01:36.120 --> 00:01:40.642
+Dessous viennent les exigences, les lignes auxquelles on répond dans un audit.
+
+18
+00:01:41.515 --> 00:01:44.992
+Saisissez un nom, et un identifiant court bien à vous.
+
+19
+00:01:45.811 --> 00:01:48.673
+Gardez-le ensuite : c'est lui que l'on citera.
+
+20
+00:01:52.409 --> 00:01:57.426
+Dans la description, écrivez ce que la règle demande, en une ou deux phrases.
+
+21
+00:01:58.263 --> 00:02:01.878
+Sous « Avancé », vous pouvez ajouter la preuve typique.
+
+22
+00:02:02.706 --> 00:02:06.271
+Une astuce : écrivez pour la personne qui répondra.
+
+23
+00:02:07.105 --> 00:02:09.941
+Une règle claire vous évite beaucoup de questions.
+
+24
+00:02:13.643 --> 00:02:16.343
+Une règle peut aussi contenir des questions.
+
+25
+00:02:17.145 --> 00:02:22.843
+Cliquez sur « Ajouter une question » et choisissez le type, ici « Choix unique ».
+
+26
+00:02:23.700 --> 00:02:26.549
+Saisissez la question et les réponses possibles.
+
+27
+00:02:27.442 --> 00:02:31.777
+La personne en choisit une, sans connaître votre politique par cœur.
+
+28
+00:02:35.576 --> 00:02:39.906
+Ouvrez une réponse avec la flèche, et réglez son « Résultat ».
+
+29
+00:02:40.716 --> 00:02:42.493
+Un jour : conforme.
+
+30
+00:02:43.394 --> 00:02:46.006
+Trois jours : partiellement conforme.
+
+31
+00:02:46.906 --> 00:02:49.115
+Aucun délai : non conforme.
+
+32
+00:02:50.019 --> 00:02:55.263
+L'audit remplit alors le résultat tout seul, de la même façon pour chaque fournisseur.
+
+33
+00:02:59.048 --> 00:03:03.325
+Nous avons ajouté un second groupe avec deux règles, puis enregistré.
+
+34
+00:03:04.171 --> 00:03:07.082
+Le badge indique « Enregistré dans le brouillon ».
+
+35
+00:03:07.888 --> 00:03:12.686
+Le référentiel n'est pas encore dans la liste, et aucun audit ne peut l'utiliser.
+
+36
+00:03:13.537 --> 00:03:16.445
+Prenez votre temps, et enregistrez souvent.
+
+37
+00:03:20.231 --> 00:03:22.679
+La flèche en haut mène à la page du brouillon.
+
+38
+00:03:23.500 --> 00:03:25.298
+Cliquez sur « Valider ».
+
+39
+00:03:26.155 --> 00:03:31.459
+L'application cherche les erreurs, par exemple un lien vers un élément qui n'existe pas.
+
+40
+00:03:32.268 --> 00:03:34.871
+Ici, le brouillon est publiable.
+
+41
+00:03:35.743 --> 00:03:38.466
+C'est le dernier moment pour changer l'identité.
+
+42
+00:03:42.292 --> 00:03:44.667
+Cliquez maintenant sur « Publier ».
+
+43
+00:03:45.506 --> 00:03:49.076
+Le badge devient « Publié », avec la version un.
+
+44
+00:03:49.839 --> 00:03:57.867
+Votre référentiel se trouve désormais dans le catalogue, à côté des normes fournies avec l'application, et les audits peuvent l'utiliser.
+
+45
+00:04:01.643 --> 00:04:03.526
+Cliquez sur la vue complète.
+
+46
+00:04:04.400 --> 00:04:10.188
+Le champ « Éditeur » et l'identifiant sont maintenant figés : vous ne pouvez plus les changer.
+
+47
+00:04:11.030 --> 00:04:14.582
+C'est grâce à eux que les audits retrouvent votre référentiel.
+
+48
+00:04:15.411 --> 00:04:19.210
+Le nom, la description et les règles peuvent encore changer.
+
+49
+00:04:22.996 --> 00:04:27.443
+Dans « Conformité », « Audits », cliquez sur le bouton d'ajout.
+
+50
+00:04:28.282 --> 00:04:34.941
+Choisissez un nom et un domaine, puis ouvrez la liste des référentiels : le vôtre y est, comme les autres.
+
+51
+00:04:35.904 --> 00:04:40.688
+Nous créons un audit par fournisseur, pour que chacun ait son propre résultat.
+
+52
+00:04:44.431 --> 00:04:45.811
+Voici l'audit.
+
+53
+00:04:46.651 --> 00:04:52.378
+Vos deux groupes sont les titres, et vos cinq règles sont les lignes à évaluer, avec vos identifiants.
+
+54
+00:04:53.209 --> 00:04:58.507
+La règle S un point trois porte une marque rouge : sa question n'a pas encore de réponse.
+
+55
+00:04:59.319 --> 00:05:01.517
+Cliquez sur la règle pour l'ouvrir.
+
+56
+00:05:05.383 --> 00:05:09.656
+Ce fournisseur a promis trois jours : nous choisissons cette réponse.
+
+57
+00:05:10.483 --> 00:05:14.615
+Regardez le résultat, plus bas : « Partiellement conforme ».
+
+58
+00:05:15.492 --> 00:05:17.017
+Nous ne l'avons pas choisi.
+
+59
+00:05:17.864 --> 00:05:21.649
+La réponse a décidé, comme prévu dans le référentiel.
+
+60
+00:05:22.540 --> 00:05:25.834
+Enregistrez, et passez à la règle suivante.
+
+61
+00:05:29.556 --> 00:05:32.593
+L'an prochain, vous ajoutez une sixième règle.
+
+62
+00:05:33.463 --> 00:05:40.524
+Rouvrez le référentiel ici, cliquez sur « Ouvrir l'éditeur visuel », ajoutez la règle et enregistrez.
+
+63
+00:05:41.372 --> 00:05:44.526
+Le badge signale des modifications non publiées.
+
+64
+00:05:45.348 --> 00:05:49.036
+Les audits gardent la version un jusqu'à la prochaine publication.
+
+65
+00:05:52.780 --> 00:05:54.586
+Cliquez sur « Publier ».
+
+66
+00:05:55.429 --> 00:05:58.159
+L'application demande d'augmenter la version.
+
+67
+00:05:58.954 --> 00:06:03.730
+Réfléchissez avant de confirmer : les audits en cours suivent la nouvelle version.
+
+68
+00:06:04.569 --> 00:06:11.961
+Avant de modifier ou de retirer une règle, faites une sauvegarde : « Extra », puis « Sauvegarde et restauration ».
+
+69
+00:06:15.728 --> 00:06:22.449
+Notre audit contient maintenant la sixième règle, pas encore évaluée, et la réponse déjà donnée est toujours là.
+
+70
+00:06:23.265 --> 00:06:24.389
+C'est pratique.
+
+71
+00:06:25.259 --> 00:06:30.468
+Mais si vous retirez une règle, ses réponses partent aussi, sans autre avertissement.
+
+72
+00:06:34.267 --> 00:06:41.482
+Avec « Nouvelle matrice », vous créez de la même façon votre échelle de risque : trois niveaux de chaque côté au départ.
+
+73
+00:06:42.432 --> 00:06:46.397
+Renommez-les, et cliquez sur une case pour changer son niveau.
+
+74
+00:06:47.262 --> 00:06:53.897
+Publiez-la avant votre première analyse de risque, car chaque analyse est évaluée avec la matrice choisie pour elle.
+
+75
+00:06:57.698 --> 00:07:03.586
+Vos règles internes sont maintenant un référentiel, et vous pouvez les auditer comme n'importe quelle norme.
+
+76
+00:07:04.439 --> 00:07:10.666
+Choisissez bien les noms, validez, publiez, et augmentez la version quand une règle change.
+
+77
+00:07:11.465 --> 00:07:15.731
+Ensuite, huitième partie : adapter l'audit à votre équipe.

@@ -1,0 +1,337 @@
+WEBVTT
+
+1
+00:00:01.002 --> 00:00:03.115
+CISO Assistant explained.
+
+2
+00:00:03.295 --> 00:00:05.963
+Part nine: measure and report.
+
+3
+00:00:06.158 --> 00:00:15.374
+After this video you will be able to prepare a management review from the analytics, metrics, dashboards and exports that the app already holds.
+
+4
+00:00:18.485 --> 00:00:24.688
+The quarterly management review is due, and most of what it needs is already in CISO Assistant.
+
+5
+00:00:24.866 --> 00:00:27.680
+In the menu on the left, click Analytics.
+
+6
+00:00:27.861 --> 00:00:31.684
+The Summary tab opens with four numbers, counted live.
+
+7
+00:00:34.831 --> 00:00:40.335
+Needs attention sorts open work by urgency, starting with Act now and Overdue.
+
+8
+00:00:40.496 --> 00:00:44.366
+Each row is a link to the list of exactly those records.
+
+9
+00:00:47.461 --> 00:00:52.484
+On the right, Recently updated audits shows how far each audit is assessed.
+
+10
+00:00:52.691 --> 00:00:57.216
+Below, High risks compares current risk with the risk after treatment.
+
+11
+00:01:00.316 --> 00:01:01.938
+Click the Governance tab.
+
+12
+00:01:02.097 --> 00:01:10.418
+Statistics counts your domains, frameworks, applied controls, policies, exceptions and risk acceptances.
+
+13
+00:01:10.602 --> 00:01:14.642
+The bar chart shows audits and risk assessments by status.
+
+14
+00:01:17.775 --> 00:01:23.712
+Lower on the tab, the Activity calendar shows on which days work was recorded this year.
+
+15
+00:01:23.927 --> 00:01:26.458
+A darker square means a busier day.
+
+16
+00:01:29.519 --> 00:01:35.071
+Lower on the Risk tab, two rings show where you stand, and where you will be after treatment.
+
+17
+00:01:35.271 --> 00:01:41.171
+The left ring is the current level of every risk scenario, the right ring the residual level.
+
+18
+00:01:44.308 --> 00:01:51.985
+Vulnerabilities distribution follows each vulnerability from its domain, through its severity, to its status.
+
+19
+00:01:52.176 --> 00:01:56.309
+A thick band ending in an open status is a point for the review.
+
+20
+00:01:59.395 --> 00:02:04.254
+The Compliance tab groups every audit by framework, then by domain.
+
+21
+00:02:04.499 --> 00:02:10.568
+Each framework shows its Average progress, and each audit has its own bar and its perimeter.
+
+22
+00:02:13.678 --> 00:02:16.602
+The Operations tab shows the work itself.
+
+23
+00:02:16.900 --> 00:02:22.274
+Tasks status counts pending, in progress, completed and cancelled tasks.
+
+24
+00:02:22.446 --> 00:02:26.733
+On the left, a click on a slice of the disc zooms in on one function.
+
+25
+00:02:29.843 --> 00:02:36.051
+Lower on the same tab, Incidents counts all incidents, those of this month and those still open.
+
+26
+00:02:36.264 --> 00:02:41.362
+Severity shows how serious they were, and Qualifications what they touched.
+
+27
+00:02:44.496 --> 00:02:46.445
+These charts count records.
+
+28
+00:02:46.635 --> 00:02:51.080
+For your own indicators, open Metrology in the menu on the left.
+
+29
+00:02:51.248 --> 00:02:54.890
+A metric definition says what you measure, and in which unit.
+
+30
+00:02:57.997 --> 00:03:06.167
+A metric instance is one definition followed in one domain, with its Current Value, its Target value and a Status.
+
+31
+00:03:06.384 --> 00:03:09.221
+Stale means the last reading is too old.
+
+32
+00:03:12.382 --> 00:03:15.057
+Open Mean time to respond to incidents.
+
+33
+00:03:15.250 --> 00:03:19.755
+It takes its Unit from its Metric definition and is collected monthly.
+
+34
+00:03:19.947 --> 00:03:24.501
+Under Record a value, a note says this month has no value yet.
+
+35
+00:03:27.644 --> 00:03:31.667
+Type the reading for this month, here four and a half hours.
+
+36
+00:03:31.846 --> 00:03:35.683
+Observation holds a short note on where the number comes from.
+
+37
+00:03:35.934 --> 00:03:37.165
+Then click Save.
+
+38
+00:03:40.340 --> 00:03:46.759
+Current Value now shows four and a half hours, and the Timeline has a new point on the right.
+
+39
+00:03:46.944 --> 00:03:49.367
+The Status is no longer stale.
+
+40
+00:03:52.447 --> 00:03:55.947
+A dashboard puts the metrics you choose on one page.
+
+41
+00:03:56.109 --> 00:04:03.561
+On the Dashboards page, click the add button, give it a Name and choose its Domain, which decides who can see it.
+
+42
+00:04:06.676 --> 00:04:12.263
+In the editor of the new dashboard, click Add custom metric and choose the Metric Instance.
+
+43
+00:04:12.468 --> 00:04:14.937
+Show target adds the target value.
+
+44
+00:04:15.093 --> 00:04:17.971
+The Preview shows the widget before you save.
+
+45
+00:04:21.147 --> 00:04:25.596
+Add builtin metric needs no manual reading: the app computes it.
+
+46
+00:04:25.790 --> 00:04:32.822
+Choose the Object type, here an audit, then the Target object in the list: here the NIST CSF audit.
+
+47
+00:04:35.937 --> 00:04:41.246
+Back in the editor, drag a widget to move it, and pull its corner to resize it.
+
+48
+00:04:41.437 --> 00:04:44.111
+Here the gauge moves beside the first card.
+
+49
+00:04:44.274 --> 00:04:45.501
+Then click Save.
+
+50
+00:04:48.693 --> 00:04:56.689
+The dashboard is ready: the response time against its target of four hours, and the progress of the audit on a gauge.
+
+51
+00:04:56.882 --> 00:05:00.617
+Export PDF gives you a file for the meeting pack.
+
+52
+00:05:03.728 --> 00:05:10.561
+Below, a second metric, security awareness training, is drawn as a line chart over the months.
+
+53
+00:05:10.755 --> 00:05:14.250
+A number says where you are, a trend where you are going.
+
+54
+00:05:17.427 --> 00:05:23.738
+Back in Analytics, the Custom tab can show one dashboard, chosen under Select a dashboard.
+
+55
+00:05:23.924 --> 00:05:29.571
+The choice becomes the default for every user, and only an administrator can change it.
+
+56
+00:05:32.674 --> 00:05:36.072
+Before you present numbers, check the data behind them.
+
+57
+00:05:36.293 --> 00:05:43.701
+X-rays, under Operations, scans your records and counts Errors, Warnings and Information for each domain.
+
+58
+00:05:46.861 --> 00:05:49.663
+Open a domain, then one risk assessment.
+
+59
+00:05:49.865 --> 00:05:58.194
+Here, some applied controls have a due date, shown as ETA, in the past, and some risk acceptances have expired.
+
+60
+00:05:58.440 --> 00:06:01.275
+Fix them, or be ready to explain them.
+
+61
+00:06:04.352 --> 00:06:06.878
+The review itself is work to plan.
+
+62
+00:06:07.120 --> 00:06:10.696
+Under Operations, open Tasks and add a task.
+
+63
+00:06:10.880 --> 00:06:13.884
+Put yourself in Assigned to and set the Due date.
+
+64
+00:06:16.995 --> 00:06:20.414
+The task is in the list, with your name under Assigned to.
+
+65
+00:06:20.548 --> 00:06:24.412
+It also appears under Assignments, in the Overview menu.
+
+66
+00:06:24.564 --> 00:06:31.452
+Notifications, higher in that menu, is your inbox for assignments, approvals and deadlines.
+
+67
+00:06:34.568 --> 00:06:44.194
+Calendar, under Operations, puts every deadline on one month: applied controls, audits, tasks, contracts and more.
+
+68
+00:06:44.450 --> 00:06:46.243
+Click a day to list what is due.
+
+69
+00:06:46.395 --> 00:06:48.177
+The review task is there.
+
+70
+00:06:51.280 --> 00:06:55.496
+Reports, under Overview, builds ready-made documents.
+
+71
+00:06:55.706 --> 00:07:01.323
+Statement of Applicability lists the requirements of an audit with the controls that implement them.
+
+72
+00:07:04.488 --> 00:07:11.754
+Choose an audit, and the statement appears: each requirement, whether it is applicable, and how it is implemented.
+
+73
+00:07:11.948 --> 00:07:16.937
+The check boxes add or remove details, and Export downloads it.
+
+74
+00:07:20.055 --> 00:07:22.679
+Open the audit and click Action plan.
+
+75
+00:07:22.809 --> 00:07:29.078
+It lists every applied control linked to the audit, with its Status, Progress and ETA.
+
+76
+00:07:29.203 --> 00:07:31.900
+Action plan progress is their average.
+
+77
+00:07:35.004 --> 00:07:37.404
+Back on the audit, click Export.
+
+78
+00:07:37.601 --> 00:07:43.928
+Executive summary is a document for managers, and Audit posture a detailed PDF.
+
+79
+00:07:44.153 --> 00:07:51.003
+Under Action plan, the list of controls leaves as a CSV file, a workbook or a PDF.
+
+80
+00:07:54.189 --> 00:07:56.026
+Lists can leave the app too.
+
+81
+00:07:56.174 --> 00:08:01.939
+On most tables, the download button offers a CSV file or an Excel workbook.
+
+82
+00:08:05.016 --> 00:08:12.063
+You have read the analytics tabs, recorded a metric, built a dashboard and checked your data with X-rays.
+
+83
+00:08:12.225 --> 00:08:16.245
+You have also planned the review and exported its documents.
+
+84
+00:08:16.425 --> 00:08:18.905
+This was the last part of the series.

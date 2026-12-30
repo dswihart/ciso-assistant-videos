@@ -1,0 +1,409 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:03.160
+CISO Assistant, section by section.
+
+2
+00:00:03.940 --> 00:00:05.980
+Part eight: Compliance.
+
+3
+00:00:07.280 --> 00:00:10.360
+An auditor has a simple question about laptops.
+
+4
+00:00:11.360 --> 00:00:16.090
+We'll follow one failed check, from the first measurement to a proven fix.
+
+5
+00:00:18.090 --> 00:00:24.150
+CISO Assistant keeps your security rules, risks, work and proof in one place.
+
+6
+00:00:24.850 --> 00:00:28.560
+The Compliance section compares all of it with a standard.
+
+7
+00:00:29.390 --> 00:00:31.200
+And it answers one question.
+
+8
+00:00:32.110 --> 00:00:35.090
+Do you follow the rules, and can you prove it?
+
+9
+00:00:36.540 --> 00:00:41.310
+Today, at Acme Demo, an auditor asks Alex a question.
+
+10
+00:00:42.210 --> 00:00:47.810
+Are your laptops protected right now, and not only on the day of the last audit?
+
+11
+00:00:49.110 --> 00:00:56.350
+The section has four pages: Summary, Audits, Technical postures and Evidences.
+
+12
+00:00:57.440 --> 00:00:59.560
+Let's see how far each one takes us.
+
+13
+00:01:01.660 --> 00:01:04.040
+Summary is the widest view.
+
+14
+00:01:04.970 --> 00:01:06.900
+Each card is a framework.
+
+15
+00:01:07.600 --> 00:01:11.160
+That's a standard or a law that you check yourself against.
+
+16
+00:01:12.070 --> 00:01:14.180
+It's perfect for a board meeting.
+
+17
+00:01:14.920 --> 00:01:18.890
+But for a question about laptops, it's too wide.
+
+18
+00:01:20.340 --> 00:01:23.300
+So we go one level down, to Audits.
+
+19
+00:01:24.350 --> 00:01:29.340
+In an audit, a person goes through one standard, requirement by requirement.
+
+20
+00:01:30.320 --> 00:01:33.080
+The Progress column shows how far it has come.
+
+21
+00:01:33.940 --> 00:01:35.370
+It's careful work.
+
+22
+00:01:36.150 --> 00:01:38.760
+But it describes the days when it was done.
+
+23
+00:01:40.210 --> 00:01:41.960
+What about the proof itself?
+
+24
+00:01:42.990 --> 00:01:47.830
+That's kept in Evidences: reports, signed documents, and so on.
+
+25
+00:01:49.000 --> 00:01:54.140
+This report says that the disk of every laptop is encrypted, so a thief can't read it.
+
+26
+00:01:55.040 --> 00:01:56.860
+But look at the Expiry date.
+
+27
+00:01:57.680 --> 00:02:00.510
+It's the first of April 2026.
+
+28
+00:02:01.420 --> 00:02:02.910
+This proof is too old.
+
+29
+00:02:04.960 --> 00:02:09.210
+An audit is like a photo, and photos age.
+
+30
+00:02:10.140 --> 00:02:13.450
+Technical postures give you a live picture.
+
+31
+00:02:14.210 --> 00:02:20.820
+A posture is a list of technical checks, measured on real machines, again and again.
+
+32
+00:02:21.810 --> 00:02:24.390
+This page is off by default.
+
+33
+00:02:25.130 --> 00:02:27.670
+An administrator turns it on in the settings.
+
+34
+00:02:29.070 --> 00:02:34.570
+Here's one that's already running, for the servers behind Acme Demo's online services.
+
+35
+00:02:35.270 --> 00:02:38.270
+Every night, a scanner sent its results.
+
+36
+00:02:38.970 --> 00:02:42.170
+The pass rate is the share of checks that pass.
+
+37
+00:02:42.930 --> 00:02:48.030
+And in ten days, it climbed from below fifty to ninety percent.
+
+38
+00:02:50.030 --> 00:02:54.670
+The laptops don't have a posture yet, so Alex adds one.
+
+39
+00:02:55.870 --> 00:03:01.360
+The form asks for a name, and a domain, which is the part of the company it belongs to.
+
+40
+00:03:02.360 --> 00:03:04.870
+Then it asks for a framework.
+
+41
+00:03:05.800 --> 00:03:11.300
+Ours is just a short list: ten simple checks that every laptop must pass.
+
+42
+00:03:12.800 --> 00:03:18.720
+Below that, one box is already ticked: Create a related findings assessment.
+
+43
+00:03:19.760 --> 00:03:24.750
+It prepares a folder, called a findings binder, for any problems we discover.
+
+44
+00:03:25.740 --> 00:03:29.140
+We keep it, because somebody has to follow up a failed check.
+
+45
+00:03:30.250 --> 00:03:31.920
+Then we click Save.
+
+46
+00:03:33.370 --> 00:03:37.480
+In the Runs tab, each delivery of results will be one line.
+
+47
+00:03:38.510 --> 00:03:41.430
+A scanner could send them every night, all by itself.
+
+48
+00:03:42.730 --> 00:03:47.780
+To show you the idea, we'll enter them by hand, for two laptops that Sam has checked.
+
+49
+00:03:48.720 --> 00:03:50.810
+The others can join later, in the same way.
+
+50
+00:03:51.830 --> 00:03:53.940
+We click New manual run.
+
+51
+00:03:55.390 --> 00:04:00.760
+We choose the first laptop, from the sales team, and the ten checks appear.
+
+52
+00:04:02.060 --> 00:04:03.210
+Everything's in order.
+
+53
+00:04:04.050 --> 00:04:09.710
+So we click Apply to unset, and every empty check becomes Pass.
+
+54
+00:04:10.810 --> 00:04:15.200
+Then we save, and the ten results are stored as one run.
+
+55
+00:04:16.600 --> 00:04:19.240
+The second laptop comes from the workshop.
+
+56
+00:04:20.120 --> 00:04:21.810
+Nine checks pass.
+
+57
+00:04:22.510 --> 00:04:27.340
+But the first one, The disk is encrypted, gets the result Fail.
+
+58
+00:04:28.350 --> 00:04:32.480
+The comment says why: disk encryption is switched off.
+
+59
+00:04:33.630 --> 00:04:35.520
+Then we save this run, too.
+
+60
+00:04:37.520 --> 00:04:41.850
+Back on the posture, the Pass rate is ninety-five percent.
+
+61
+00:04:42.580 --> 00:04:45.330
+Nineteen checks pass, and one fails.
+
+62
+00:04:46.250 --> 00:04:48.870
+Assets are the things we protect.
+
+63
+00:04:49.570 --> 00:04:51.240
+Here, that's the laptops.
+
+64
+00:04:52.350 --> 00:04:56.370
+Assets covered says two out of two, so both have results.
+
+65
+00:04:57.200 --> 00:05:01.590
+But careful: a laptop that nobody has added isn't counted.
+
+66
+00:05:02.290 --> 00:05:04.310
+So your list must be complete.
+
+67
+00:05:05.760 --> 00:05:09.470
+Further down, the same results become a grid.
+
+68
+00:05:10.410 --> 00:05:14.690
+There's one column for each laptop, and one line for each check.
+
+69
+00:05:15.580 --> 00:05:18.230
+Green is a pass, and red is a fail.
+
+70
+00:05:19.230 --> 00:05:24.890
+And the one red cell shows you at once where the trouble is: on the workshop laptop.
+
+71
+00:05:26.890 --> 00:05:29.470
+But seeing a problem doesn't solve it.
+
+72
+00:05:30.430 --> 00:05:37.660
+The Action plan tab lists only what doesn't pass: the check, the laptop, and what was observed.
+
+73
+00:05:38.630 --> 00:05:41.080
+The next measurement will replace this result.
+
+74
+00:05:41.780 --> 00:05:45.660
+So we need a task that stays, and that has an owner.
+
+75
+00:05:46.730 --> 00:05:48.620
+We click Create finding.
+
+76
+00:05:50.070 --> 00:05:52.830
+The app has created the finding in our binder.
+
+77
+00:05:53.870 --> 00:05:56.030
+We open it, and click Edit.
+
+78
+00:05:57.120 --> 00:05:59.130
+Severity is High.
+
+79
+00:06:00.160 --> 00:06:01.730
+Assigned to is Sam.
+
+80
+00:06:02.630 --> 00:06:07.240
+And ETA, the expected date of the fix, is in one week.
+
+81
+00:06:08.370 --> 00:06:09.330
+Then we save.
+
+82
+00:06:11.380 --> 00:06:13.990
+Sam turns the encryption on.
+
+83
+00:06:14.980 --> 00:06:18.140
+But Sam's word alone would only be a promise.
+
+84
+00:06:18.840 --> 00:06:23.670
+So we measure again, with a new manual run on the same laptop.
+
+85
+00:06:24.540 --> 00:06:27.590
+And now, the first check is Pass.
+
+86
+00:06:28.530 --> 00:06:33.230
+We save only this one, because the other nine results stay as they were.
+
+87
+00:06:34.730 --> 00:06:36.670
+And the posture follows.
+
+88
+00:06:37.540 --> 00:06:43.840
+The Pass rate is now one hundred percent: twenty results, and all twenty pass.
+
+89
+00:06:45.140 --> 00:06:51.650
+The app works this out from the latest result of every check, on each laptop in this posture.
+
+90
+00:06:53.100 --> 00:06:54.950
+This figure will change again.
+
+91
+00:06:55.690 --> 00:06:58.970
+So Alex also keeps a proof that stays.
+
+92
+00:07:00.100 --> 00:07:07.810
+On the page of the finding, under Evidences, we add the new encryption report, with an Expiry date in six months.
+
+93
+00:07:08.790 --> 00:07:09.680
+We save.
+
+94
+00:07:10.550 --> 00:07:14.280
+And with this proof in place, Alex can close the finding.
+
+95
+00:07:16.280 --> 00:07:19.220
+So, are the laptops protected right now?
+
+96
+00:07:20.310 --> 00:07:23.800
+For the two that we measured, the Assets tab says yes.
+
+97
+00:07:24.680 --> 00:07:30.290
+Ten checks out of ten, a pass rate of one hundred percent, and the date of the last run.
+
+98
+00:07:31.590 --> 00:07:34.560
+Export as Excel makes a file for the auditor.
+
+99
+00:07:35.820 --> 00:07:41.080
+And that's what Compliance is for: an answer, with a date and a proof.
+
+100
+00:07:42.530 --> 00:07:44.560
+That was the Compliance section.
+
+101
+00:07:45.440 --> 00:07:52.560
+You have audits for the careful view, technical postures for today, and evidence behind both.
+
+102
+00:07:53.760 --> 00:07:59.320
+Next comes part nine, Metrology, where you follow your own figures over time.

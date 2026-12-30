@@ -1,0 +1,129 @@
+WEBVTT
+
+1
+00:00:00.940 --> 00:00:03.529
+CISO Assistant sur votre téléphone.
+
+2
+00:00:04.316 --> 00:00:06.988
+Quatrième partie : risques et actions.
+
+3
+00:00:10.719 --> 00:00:15.121
+Ouvrez le menu, puis « Risque », puis « Analyses de risque ».
+
+4
+00:00:15.959 --> 00:00:17.926
+Chaque analyse est une carte.
+
+5
+00:00:18.780 --> 00:00:21.891
+Touchez le bouton en forme d’œil pour en ouvrir une.
+
+6
+00:00:25.714 --> 00:00:33.266
+En haut se trouvent le statut, la matrice de risque utilisée, et les boutons du plan d’action, des analyses et de l’export.
+
+7
+00:00:37.163 --> 00:00:39.791
+Faites défiler jusqu’aux scénarios de risque.
+
+8
+00:00:40.633 --> 00:00:44.180
+Chaque carte montre la menace et les mesures qui la réduisent.
+
+9
+00:00:45.028 --> 00:00:47.784
+Touchez le crayon pour mettre à jour un scénario.
+
+10
+00:00:51.560 --> 00:00:54.185
+Le formulaire tient en une seule colonne.
+
+11
+00:00:54.984 --> 00:01:03.159
+Commencez par « Décision de traitement » : indiquez si le risque est ouvert, atténué, accepté, évité ou transféré.
+
+12
+00:01:06.936 --> 00:01:11.960
+Plus bas, réglez « Vraisemblance actuelle » et « Conséquence actuelle ».
+
+13
+00:01:12.870 --> 00:01:16.905
+L’application calcule le niveau de risque à partir de la matrice.
+
+14
+00:01:20.645 --> 00:01:29.033
+Réglez ensuite « Vraisemblance résiduelle » et « Conséquence résiduelle » : c’est le risque attendu une fois les mesures prévues en place.
+
+15
+00:01:32.774 --> 00:01:35.170
+Touchez « Enregistrer » en bas.
+
+16
+00:01:35.989 --> 00:01:37.663
+Vous revenez à l’analyse.
+
+17
+00:01:41.434 --> 00:01:43.645
+Un message confirme la mise à jour.
+
+18
+00:01:44.654 --> 00:01:50.681
+En bas de l’analyse, la matrice place chaque scénario selon sa vraisemblance et sa conséquence.
+
+19
+00:01:51.488 --> 00:01:54.745
+Faites glisser sur le côté si elle dépasse de l’écran.
+
+20
+00:01:58.467 --> 00:02:04.018
+De retour en haut, touchez « Plan d'action » pour voir les mesures qui traitent ces risques.
+
+21
+00:02:07.808 --> 00:02:11.084
+Le plan d’action montre l’avancement global et le budget.
+
+22
+00:02:11.947 --> 00:02:18.370
+En dessous, vous trouvez une carte par mesure, avec son statut, sa priorité et son échéance.
+
+23
+00:02:22.082 --> 00:02:25.908
+Quand le travail a avancé, touchez le crayon de cette mesure.
+
+24
+00:02:29.724 --> 00:02:35.955
+Changez « Statut », par exemple en « En cours », et faites glisser le curseur de progression.
+
+25
+00:02:36.776 --> 00:02:39.311
+Vous pouvez aussi fixer l’échéance ici.
+
+26
+00:02:43.070 --> 00:02:44.857
+Touchez « Enregistrer ».
+
+27
+00:02:45.713 --> 00:02:49.068
+Le plan d’action et les analyses se mettent à jour aussitôt.
+
+28
+00:02:52.844 --> 00:02:56.766
+Pour savoir quoi faire ensuite, revenez à « Analytiques ».
+
+29
+00:02:57.636 --> 00:03:04.920
+La rubrique « À traiter » liste ce qui est ouvert ou en retard, comme les incidents et les vulnérabilités hors délai.
+
+30
+00:03:05.760 --> 00:03:08.994
+Touchez une ligne pour ouvrir la liste correspondante.
+
+31
+00:03:12.764 --> 00:03:17.674
+Voilà : un risque revu et une action mise à jour, depuis votre téléphone.
+
+32
+00:03:18.531 --> 00:03:21.124
+Partie suivante : la vue d’ensemble.

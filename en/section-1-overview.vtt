@@ -1,0 +1,389 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:04.000
+CISO Assistant, section by section.
+
+2
+00:00:05.250 --> 00:00:07.280
+Part one: Overview.
+
+3
+00:00:08.480 --> 00:00:10.420
+You sign in on a Monday morning.
+
+4
+00:00:11.240 --> 00:00:13.270
+So, what do you look at first?
+
+5
+00:00:15.270 --> 00:00:21.390
+CISO Assistant keeps your security rules, risks, checks and proof in one place.
+
+6
+00:00:22.090 --> 00:00:23.720
+That's a lot to look at.
+
+7
+00:00:24.470 --> 00:00:29.440
+So this first section answers one simple question: what needs me today?
+
+8
+00:00:30.290 --> 00:00:33.410
+We start on Analytics, the first page of Overview.
+
+9
+00:00:34.860 --> 00:00:37.380
+Overview has up to seven pages.
+
+10
+00:00:38.120 --> 00:00:41.600
+Analytics and Reports give you figures and documents.
+
+11
+00:00:42.520 --> 00:00:44.740
+Notifications is your inbox.
+
+12
+00:00:45.760 --> 00:00:50.160
+My requests, Assignments and Respondent View hold your own work.
+
+13
+00:00:51.090 --> 00:00:53.570
+And Journeys helps you when you're just starting.
+
+14
+00:00:55.670 --> 00:00:57.600
+Let's begin with the figures.
+
+15
+00:00:58.300 --> 00:01:01.610
+On the Summary tab, four of them sit at the top.
+
+16
+00:01:02.700 --> 00:01:05.560
+Nine controls out of nineteen are active.
+
+17
+00:01:06.640 --> 00:01:09.700
+The average progress is sixty-three percent.
+
+18
+00:01:10.870 --> 00:01:15.780
+There are ninety non-compliant items, and thirteen risk scenarios.
+
+19
+00:01:17.230 --> 00:01:19.270
+But which of these can't wait?
+
+20
+00:01:20.410 --> 00:01:22.610
+That's what Needs attention is for.
+
+21
+00:01:23.670 --> 00:01:25.940
+It sorts the open work by urgency.
+
+22
+00:01:26.670 --> 00:01:34.580
+Under Act now, we have eight open incidents, four vulnerabilities past their deadline, and six data requests.
+
+23
+00:01:35.750 --> 00:01:39.360
+Overdue, Coming up and Housekeeping follow further down.
+
+24
+00:01:41.410 --> 00:01:44.020
+Sometimes, the figures aren't for you.
+
+25
+00:01:44.810 --> 00:01:46.210
+They're for somebody else.
+
+26
+00:01:47.190 --> 00:01:52.670
+Reports builds documents that you can hand over, such as the Statement of Applicability.
+
+27
+00:01:53.970 --> 00:01:56.500
+In a new installation, this page is off.
+
+28
+00:01:57.340 --> 00:02:01.640
+An administrator switches it on in Settings, under Feature flags.
+
+29
+00:02:03.740 --> 00:02:06.270
+So let's follow one real morning.
+
+30
+00:02:07.040 --> 00:02:09.960
+It's Monday, and Sam has just signed in.
+
+31
+00:02:11.000 --> 00:02:13.450
+The bell at the top shows a red number.
+
+32
+00:02:14.170 --> 00:02:16.370
+That means there's one new message.
+
+33
+00:02:17.290 --> 00:02:19.050
+Sam clicks the bell to read it.
+
+34
+00:02:20.550 --> 00:02:22.740
+This is the inbox.
+
+35
+00:02:23.590 --> 00:02:28.840
+The app writes here when someone gives you work, or when a date comes close.
+
+36
+00:02:29.990 --> 00:02:34.240
+And this message says that a control was assigned to Sam.
+
+37
+00:02:35.490 --> 00:02:36.770
+What kind of control?
+
+38
+00:02:37.920 --> 00:02:39.950
+Sam clicks the line to find out.
+
+39
+00:02:41.400 --> 00:02:46.090
+The message opens the record itself, so there's nothing to search for.
+
+40
+00:02:47.050 --> 00:02:51.480
+And next to Assigned to, Sam sees their own name.
+
+41
+00:02:52.720 --> 00:02:54.320
+That's one piece of work.
+
+42
+00:02:55.260 --> 00:02:56.980
+But is there more?
+
+43
+00:02:58.140 --> 00:03:00.750
+Sam doesn't want to hunt through every section.
+
+44
+00:03:02.750 --> 00:03:04.700
+That's why there's Assignments.
+
+45
+00:03:05.400 --> 00:03:09.160
+It gathers everything that's yours, from the whole application.
+
+46
+00:03:10.370 --> 00:03:14.680
+Here's the control from the message, with its status and its due date.
+
+47
+00:03:15.520 --> 00:03:19.640
+When somebody gives Sam another kind of work, another card appears.
+
+48
+00:03:21.090 --> 00:03:23.450
+Two switches change what you see here.
+
+49
+00:03:24.460 --> 00:03:29.130
+Include team assignments adds the work that was given to Sam's teams.
+
+50
+00:03:29.980 --> 00:03:34.280
+And Show empty sections shows the cards with nothing in them.
+
+51
+00:03:35.230 --> 00:03:36.770
+Why would you want that?
+
+52
+00:03:37.800 --> 00:03:38.830
+Let's switch it on.
+
+53
+00:03:40.330 --> 00:03:45.420
+Now the empty cards are here too, such as Tasks and Audits.
+
+54
+00:03:46.380 --> 00:03:48.810
+There's nothing for Sam in any of them.
+
+55
+00:03:49.630 --> 00:03:50.750
+And that's good to know.
+
+56
+00:03:51.490 --> 00:03:53.190
+It means nothing is hiding.
+
+57
+00:03:55.240 --> 00:03:57.590
+There's one more thing waiting.
+
+58
+00:03:58.460 --> 00:04:04.070
+Sam was asked to answer five requirements of an audit, based on the NIST CSF standard.
+
+59
+00:04:04.960 --> 00:04:08.160
+Sam isn't the auditor, but Sam knows the facts.
+
+60
+00:04:09.210 --> 00:04:12.430
+In Respondent View, four of the five are done.
+
+61
+00:04:13.130 --> 00:04:16.110
+So Sam clicks Continue Assessment.
+
+62
+00:04:17.510 --> 00:04:22.520
+On the left, Sam sees just those five requirements, and nothing else from the audit.
+
+63
+00:04:23.530 --> 00:04:25.710
+A green dot means it has an answer.
+
+64
+00:04:26.480 --> 00:04:28.810
+A red dot means it doesn't have one yet.
+
+65
+00:04:29.930 --> 00:04:35.320
+There's one red dot left, at GV.OC-04.
+
+66
+00:04:36.240 --> 00:04:37.310
+Let's pick that one.
+
+67
+00:04:38.710 --> 00:04:40.050
+What does it ask?
+
+68
+00:04:40.820 --> 00:04:47.020
+The critical goals and services of the organization must be understood, and communicated.
+
+69
+00:04:48.320 --> 00:04:52.470
+Further down there's the Result, and it's still empty.
+
+70
+00:04:53.770 --> 00:04:55.800
+Sam knows that this work is done.
+
+71
+00:04:57.250 --> 00:05:02.450
+So Sam chooses Compliant, and the answer is saved at once.
+
+72
+00:05:03.300 --> 00:05:05.270
+And when all five have an answer?
+
+73
+00:05:06.140 --> 00:05:10.300
+Then the button Submit for Review sends them on to the auditor.
+
+74
+00:05:11.700 --> 00:05:15.920
+Back on Respondent View, the card now says five of five.
+
+75
+00:05:16.890 --> 00:05:21.300
+The answer went straight into the real audit, so the auditor sees it there.
+
+76
+00:05:22.130 --> 00:05:24.970
+And Sam never needed access to the rest of it.
+
+77
+00:05:26.970 --> 00:05:30.290
+What about the other direction, when Sam needs something?
+
+78
+00:05:31.490 --> 00:05:36.990
+My requests lists what you've asked for, such as an exception to a rule.
+
+79
+00:05:37.930 --> 00:05:40.690
+Sam hasn't asked for anything yet, so it's empty.
+
+80
+00:05:41.780 --> 00:05:45.930
+This page appears when Forms and Requests is switched on.
+
+81
+00:05:47.930 --> 00:05:51.010
+And if you're brand new, where do you begin?
+
+82
+00:05:52.110 --> 00:05:57.390
+Journeys gives you a guided set of steps, for example to prepare for a standard.
+
+83
+00:05:58.370 --> 00:06:01.710
+Sam hasn't started one, so the list is empty.
+
+84
+00:06:02.790 --> 00:06:05.440
+The blue button shows how it begins.
+
+85
+00:06:06.840 --> 00:06:08.500
+First you pick a Preset.
+
+86
+00:06:09.280 --> 00:06:14.140
+Then you choose where to build it: in a new domain, or in one you already have.
+
+87
+00:06:15.050 --> 00:06:20.160
+Create underlying objects adds the real audits and tasks for you.
+
+88
+00:06:21.210 --> 00:06:24.140
+Today we're only looking, so we cancel.
+
+89
+00:06:26.190 --> 00:06:28.510
+So, what needs me today?
+
+90
+00:06:29.490 --> 00:06:31.280
+Now Sam has the answer.
+
+91
+00:06:32.090 --> 00:06:34.040
+The figures lead to lists.
+
+92
+00:06:34.760 --> 00:06:36.690
+The messages lead to records.
+
+93
+00:06:37.389 --> 00:06:40.240
+And Assignments leads to the work itself.
+
+94
+00:06:41.060 --> 00:06:43.180
+That's where every day can start.
+
+95
+00:06:44.629 --> 00:06:50.530
+That was the Overview section: your figures, your messages, and your own work.
+
+96
+00:06:51.720 --> 00:06:53.800
+Every other section feeds it.
+
+97
+00:06:55.080 --> 00:07:00.350
+Next comes part two, Organization, where you decide who can see what.

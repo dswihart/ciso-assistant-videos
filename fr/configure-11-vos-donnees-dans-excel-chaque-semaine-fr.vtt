@@ -1,0 +1,261 @@
+WEBVTT
+
+1
+00:00:00.941 --> 00:00:03.943
+Adapter CISO Assistant à votre organisation.
+
+2
+00:00:04.751 --> 00:00:09.633
+Onzième partie : vos données dans Excel, chaque semaine, toutes seules.
+
+3
+00:00:10.492 --> 00:00:19.868
+CISO Assistant est l’endroit unique où une organisation garde ses règles de sécurité, ses risques, ses contrôles et ses preuves, et voit ce qui reste à faire.
+
+4
+00:00:20.802 --> 00:00:24.715
+Mais une direction qui ne l’ouvre jamais ne voit pas ce qui est en retard.
+
+5
+00:00:25.602 --> 00:00:31.290
+Après cette vidéo, la liste lui arrive chaque lundi, et personne n’a besoin de la faire.
+
+6
+00:00:35.102 --> 00:00:45.608
+Chez Acme Demo, la direction veut chaque lundi les mesures de sécurité en retard : leur date prévue, l’« ETA », est passée, et elles ne sont pas encore actives.
+
+7
+00:00:46.562 --> 00:00:50.121
+Quelqu’un filtre donc cette liste à la main et l’envoie par e-mail.
+
+8
+00:00:51.076 --> 00:00:53.378
+Aujourd’hui, il y en a dix.
+
+9
+00:00:57.134 --> 00:01:05.528
+Voici ce que nous construisons : les dix mêmes mesures dans un fichier Excel, fait chaque lundi à sept heures et déposé dans un dossier partagé.
+
+10
+00:01:06.408 --> 00:01:09.883
+Pour une liste unique, le bouton d’exportation suffit.
+
+11
+00:01:13.649 --> 00:01:24.206
+Il vous faut un administrateur dans CISO Assistant, où l’édition gratuite suffit ; n8n, un outil qui fait de petites tâches l’une après l’autre ; et un dossier partagé.
+
+12
+00:01:25.057 --> 00:01:31.078
+Votre service informatique prépare les deux derniers, et règle n8n sur votre fuseau horaire.
+
+13
+00:01:34.901 --> 00:01:44.570
+Dans CISO Assistant, comme administrateur, ouvrez « Utilisateurs » sous « Organisation » et ajoutez un compte réservé à ce rapport.
+
+14
+00:01:45.524 --> 00:01:50.644
+Le groupe « Acme Demo - Lecteur » voit ces mesures sans pouvoir les modifier.
+
+15
+00:01:51.514 --> 00:01:55.905
+Laissez cochée la case « Peut utiliser des jetons d'accès personnels ».
+
+16
+00:01:56.838 --> 00:02:00.128
+Enregistrez, puis donnez un mot de passe au compte.
+
+17
+00:02:03.870 --> 00:02:05.804
+Connectez-vous avec ce compte.
+
+18
+00:02:06.649 --> 00:02:12.175
+Dans votre profil, sous « Paramètres », cliquez sur « Générer un nouveau jeton ».
+
+19
+00:02:12.967 --> 00:02:17.068
+Un jeton est un mot de passe pour un programme, ici n8n.
+
+20
+00:02:17.894 --> 00:02:21.147
+Tapez un nom et sa durée en jours, puis confirmez.
+
+21
+00:02:22.009 --> 00:02:26.939
+Il n’est affiché qu’une fois : gardez cette fenêtre ouverte jusqu’à ce que nous le collions.
+
+22
+00:02:30.683 --> 00:02:35.150
+Dans un deuxième onglet, nous ouvrons n8n, qui est en anglais.
+
+23
+00:02:35.988 --> 00:02:41.165
+Cliquez sur Build a workflow : une chaîne de boîtes, chacune avec une tâche.
+
+24
+00:02:41.963 --> 00:02:45.414
+Cliquez sur le plus et choisissez « Schedule Trigger ».
+
+25
+00:02:46.323 --> 00:02:54.070
+C’est le réveil : choisissez « Weeks », puis « Monday », lundi, à la place de dimanche, et 7 heures.
+
+26
+00:02:57.879 --> 00:03:00.983
+Fermez la boîte et cliquez sur le plus qui la suit.
+
+27
+00:03:01.807 --> 00:03:06.795
+Ajoutez « HTTP Request », qui demande des données à un autre programme.
+
+28
+00:03:07.681 --> 00:03:13.648
+Dans « URL », tapez l’adresse de votre CISO Assistant, puis la fin affichée en grand.
+
+29
+00:03:14.463 --> 00:03:20.625
+Sous « Authentication », choisissez « Generic Credential Type », puis « Header Auth ».
+
+30
+00:03:24.391 --> 00:03:27.137
+Cliquez sur « Connect to Header Auth ».
+
+31
+00:03:27.966 --> 00:03:30.885
+Dans « Name », tapez Authorization.
+
+32
+00:03:31.702 --> 00:03:37.087
+Dans « Value », tapez le mot Token, une espace, et collez votre jeton.
+
+33
+00:03:37.900 --> 00:03:39.434
+Il est masqué aussitôt.
+
+34
+00:03:40.264 --> 00:03:41.869
+Cliquez sur « Save ».
+
+35
+00:03:42.872 --> 00:03:47.888
+Ceux qui gèrent n8n peuvent s’en servir : d’où l’intérêt d’un compte qui ne fait que lire.
+
+36
+00:03:51.707 --> 00:03:58.434
+Cliquez sur « Execute step » : tout arrive en un seul bloc, mais Excel a besoin d’une ligne par mesure.
+
+37
+00:03:59.304 --> 00:04:09.784
+Ajoutez donc la boîte « Split Out », glissez « results » de la gauche vers son champ, et exécutez aussi cette étape : dix-neuf éléments, toutes les mesures.
+
+38
+00:04:13.594 --> 00:04:17.305
+Pour trouver les retards, ajoutez la boîte « Filter ».
+
+39
+00:04:18.161 --> 00:04:24.845
+Glissez « eta » dans le premier champ, et choisissez Date &amp; Time, « is before », c’est-à-dire avant.
+
+40
+00:04:25.687 --> 00:04:31.998
+Passez le champ du dessous en « Expression » et tapez le texte affiché en grand : il veut dire aujourd’hui.
+
+41
+00:04:32.838 --> 00:04:39.201
+Activez « Convert types where required », pour que n8n lise « eta » comme une date.
+
+42
+00:04:43.003 --> 00:04:46.414
+Une mesure active est faite, quelle que soit sa date.
+
+43
+00:04:47.283 --> 00:04:57.430
+Cliquez donc sur « Add condition », glissez-y « status », choisissez String, « is not equal to », c’est-à-dire différent de, et tapez active.
+
+44
+00:04:58.357 --> 00:05:02.180
+Cliquez sur « Execute step » : dix mesures sont gardées.
+
+45
+00:05:05.982 --> 00:05:08.738
+La direction n’a besoin que de trois colonnes.
+
+46
+00:05:09.602 --> 00:05:20.113
+Ajoutez la boîte « Edit Fields », glissez-y « name », « status » et « eta », et tapez des titres clairs : Mesure, Statut et Date prévue.
+
+47
+00:05:20.923 --> 00:05:23.877
+Exécutez l’étape, et vous voyez le tableau.
+
+48
+00:05:27.644 --> 00:05:34.133
+Ajoutez « Convert to File » avec le choix Convert to XLSX : il crée le fichier Excel.
+
+49
+00:05:34.985 --> 00:05:38.213
+Puis ajoutez « Read/Write Files from Disk ».
+
+50
+00:05:39.058 --> 00:05:46.231
+Sous « Operation », choisissez « Write File to Disk », et tapez le dossier partagé et un nom de fichier.
+
+51
+00:05:47.096 --> 00:05:50.517
+Exécutez l’étape : le fichier est enregistré.
+
+52
+00:05:54.246 --> 00:05:56.378
+Toutes les boîtes sont cochées en vert.
+
+53
+00:05:57.307 --> 00:06:04.376
+Cliquez sur « Publish » en haut à droite, et confirmez : n8n lance la chaîne chaque lundi à sept heures.
+
+54
+00:06:05.271 --> 00:06:07.261
+Chez vous, n’y touchez plus.
+
+55
+00:06:08.027 --> 00:06:14.930
+Pour cette vidéo seulement, nous réglons la première boîte sur aujourd’hui, dans quelques minutes, et nous publions de nouveau.
+
+56
+00:06:18.727 --> 00:06:22.454
+L’onglet « Executions » montre toutes les exécutions.
+
+57
+00:06:23.265 --> 00:06:25.100
+La note indique l’heure choisie.
+
+58
+00:06:25.937 --> 00:06:31.664
+La dernière exécution a commencé à cette minute, et elle a réussi : personne n’a cliqué.
+
+59
+00:06:32.511 --> 00:06:34.989
+Celles avec une petite fiole sont nos essais.
+
+60
+00:06:38.747 --> 00:06:44.211
+Nous ouvrons le fichier dans Excel et élargissons les colonnes : les dix mêmes mesures qu’au début.
+
+61
+00:06:45.047 --> 00:06:50.281
+Les mots to_do et in_progress veulent dire « À faire » et « En cours ».
+
+62
+00:06:51.296 --> 00:06:57.013
+Plus personne ne fait cette liste à la main : le lundi, l’équipe décide tout de suite où aider.
+
+63
+00:07:00.826 --> 00:07:06.169
+Un dernier conseil : quand le jeton expire, l’ancien fichier reste simplement là.
+
+64
+00:07:07.003 --> 00:07:11.628
+Notez donc la date de fin dans votre agenda, et regardez la date du fichier.
+
+65
+00:07:12.496 --> 00:07:18.446
+C’était la dernière partie de la série : CISO Assistant est maintenant adapté à votre organisation.

@@ -1,0 +1,333 @@
+WEBVTT
+
+1
+00:00:00.937 --> 00:00:02.887
+CISO Assistant expliqué.
+
+2
+00:00:03.745 --> 00:00:07.214
+Troisième partie : mener un audit de conformité.
+
+3
+00:00:08.101 --> 00:00:17.184
+Après cette vidéo, vous saurez créer un audit, répondre à ses exigences, lire les résultats et les réutiliser pour un second référentiel.
+
+4
+00:00:20.973 --> 00:00:25.810
+Dans le menu à gauche, ouvrez « Conformité », puis « Audits ».
+
+5
+00:00:26.699 --> 00:00:33.882
+Un audit vérifie un périmètre de votre organisation par rapport à un référentiel, exigence par exigence.
+
+6
+00:00:37.644 --> 00:00:41.065
+Cliquez sur le bouton d'ajout et remplissez le formulaire.
+
+7
+00:00:41.990 --> 00:00:47.027
+Le périmètre, c'est ce que vous vérifiez, ici la plateforme Device cloud.
+
+8
+00:00:47.981 --> 00:00:55.411
+Le « Référentiel cible » est la liste des exigences, ici NIST CSF version deux, qui est gratuit.
+
+9
+00:00:59.168 --> 00:01:08.517
+Sous « Plus », « Mesures recommandées » créerait une mesure appliquée pour chaque mesure de référence suggérée par le référentiel : nous la laissons décochée.
+
+10
+00:01:09.340 --> 00:01:14.041
+Plus bas, une grille fixe les champs de réponse des auditeurs et des répondants.
+
+11
+00:01:14.923 --> 00:01:20.356
+« Score » est masqué par défaut : nous le passons en « Écriture » pour l'auditeur.
+
+12
+00:01:24.176 --> 00:01:27.378
+Une fois le score activé, vous choisissez l'échelle.
+
+13
+00:01:28.278 --> 00:01:30.472
+Ce référentiel a quatre niveaux.
+
+14
+00:01:31.351 --> 00:01:37.675
+La « Méthode de calcul du score » indique comment les scores des exigences donnent le score de l'audit.
+
+15
+00:01:41.443 --> 00:01:44.056
+Enregistrez, puis ouvrez l'audit.
+
+16
+00:01:44.925 --> 00:01:50.207
+L'application y a copié chaque exigence du référentiel, avec une réponse vide.
+
+17
+00:01:51.014 --> 00:01:55.133
+L'anneau « Conformité » est donc tout gris : « Non évaluée ».
+
+18
+00:01:58.886 --> 00:02:02.148
+Plus bas, le référentiel est présenté en arbre.
+
+19
+00:02:03.123 --> 00:02:07.285
+NIST CSF compte six fonctions, de Gouverner à Récupérer.
+
+20
+00:02:08.134 --> 00:02:12.378
+Le nombre gris de chaque ligne compte les exigences pas encore évaluées.
+
+21
+00:02:13.280 --> 00:02:17.416
+Cliquez sur « Tout déplier » pour ouvrir toutes les branches.
+
+22
+00:02:21.147 --> 00:02:27.182
+Les fonctions se divisent en catégories, puis en exigences : ce sont les lignes auxquelles vous répondez.
+
+23
+00:02:28.078 --> 00:02:34.475
+Nous ouvrons la première exigence de la catégorie Sécurité des données, sur la protection des données stockées.
+
+24
+00:02:38.292 --> 00:02:41.120
+La page montre ce que demande l'exigence.
+
+25
+00:02:41.919 --> 00:02:51.537
+« Informations complémentaires » ajoute l'aide du référentiel : des exemples, et des « Mesures de référence suggérées », les mesures types qui y répondraient.
+
+26
+00:02:55.325 --> 00:02:59.211
+Une mesure appliquée est une chose que votre organisation fait vraiment.
+
+27
+00:03:00.037 --> 00:03:04.531
+Dans l'onglet « Mesures appliquées », nous lions Endpoint disk encryption.
+
+28
+00:03:05.368 --> 00:03:09.219
+Une mesure peut répondre à des exigences dans plusieurs audits.
+
+29
+00:03:12.975 --> 00:03:14.801
+Vous hésitez sur la mesure ?
+
+30
+00:03:15.601 --> 00:03:17.974
+Cliquez sur « Mesures recommandées ».
+
+31
+00:03:18.844 --> 00:03:24.499
+L'application propose de créer des mesures appliquées à partir des mesures de référence suggérées.
+
+32
+00:03:25.328 --> 00:03:28.472
+Nous cliquons sur « Annuler » : la nôtre suffit.
+
+33
+00:03:32.221 --> 00:03:37.305
+Une preuve, c'est un rapport, une capture d'écran, une politique signée.
+
+34
+00:03:38.155 --> 00:03:47.886
+Dans l'onglet « Preuves », nous joignons la preuve Endpoint encryption compliance report, un rapport de chiffrement des postes, qui appartient aussi à notre mesure.
+
+35
+00:03:51.688 --> 00:03:53.259
+Passons à la réponse.
+
+36
+00:03:54.098 --> 00:04:02.916
+« Statut » suit le travail de l'auditeur sur cette exigence, de à faire, en passant par en cours et en révision, jusqu'à « Terminé ».
+
+37
+00:04:03.748 --> 00:04:07.742
+Il alimente l'anneau de progression et ne dit rien de votre conformité.
+
+38
+00:04:11.588 --> 00:04:19.711
+« Résultat » est le verdict : les portables sont chiffrés mais pas la base de données, nous choisissons donc « Partiellement conforme ».
+
+39
+00:04:20.622 --> 00:04:24.343
+La valeur non applicable retirerait l'exigence du calcul.
+
+40
+00:04:25.205 --> 00:04:30.905
+« Résultat étendu » précise le type de constat, ici « Non-conformité mineure ».
+
+41
+00:04:34.738 --> 00:04:39.939
+« Score » mesure la maturité de la pratique, sur l'échelle du référentiel.
+
+42
+00:04:40.817 --> 00:04:44.283
+Nous plaçons le curseur sur deux, « Informé des risques ».
+
+43
+00:04:45.142 --> 00:04:49.235
+Le résultat dit si vous êtes conforme, le score dit à quel point.
+
+44
+00:04:52.964 --> 00:04:59.545
+« Observation » est un texte libre : expliquez votre choix, pour qu'un relecteur le comprenne plus tard.
+
+45
+00:05:00.433 --> 00:05:05.064
+Puis cliquez sur « Enregistrer et revenir » pour revenir à l'audit.
+
+46
+00:05:08.857 --> 00:05:16.029
+La ligne de cette exigence affiche maintenant « Terminé », « Partiellement conforme », le constat et son score de deux.
+
+47
+00:05:16.858 --> 00:05:20.224
+La barre de sa catégorie a une première partie jaune.
+
+48
+00:05:23.942 --> 00:05:26.401
+Ouvrir chaque exigence prend du temps.
+
+49
+00:05:27.222 --> 00:05:34.281
+Le bouton « Mode tableau » de la page de l'audit les réunit sur une seule page, avec les champs sous forme de boutons.
+
+50
+00:05:35.115 --> 00:05:43.212
+Pour la deuxième exigence de Sécurité des données, nous cliquons sur « Conforme » et « Terminé », avec un score de trois.
+
+51
+00:05:46.990 --> 00:05:51.359
+Le « Mode flash », le bouton voisin, va encore plus vite.
+
+52
+00:05:52.221 --> 00:05:57.372
+Il montre une exigence par écran, avec seulement le résultat et une observation.
+
+53
+00:05:58.175 --> 00:06:01.394
+C'est pratique pour un premier passage rapide en équipe.
+
+54
+00:06:05.155 --> 00:06:08.958
+Avançons dans le temps : l'équipe a traité trois des six fonctions.
+
+55
+00:06:09.768 --> 00:06:19.042
+« Conformité » montre la part de chaque résultat, « Progression » la part terminée, et « Maturité » le score global sur quatre.
+
+56
+00:06:22.889 --> 00:06:24.705
+L'arbre vous dit où regarder.
+
+57
+00:06:25.615 --> 00:06:31.872
+Chaque fonction a une barre : vert pour conforme, jaune pour partiel, rouge pour non conforme.
+
+58
+00:06:32.801 --> 00:06:36.638
+Détecter, Répondre et Récupérer sont encore grises.
+
+59
+00:06:40.423 --> 00:06:44.773
+Le bouton « Plan d'action » de la page de l'audit ouvre cette page.
+
+60
+00:06:45.593 --> 00:06:53.042
+Elle réunit toutes les mesures appliquées liées à une exigence de cet audit, avec un avancement global et un aperçu du budget.
+
+61
+00:06:56.802 --> 00:07:02.785
+Chaque ligne est une mesure, avec son statut, son avancement, sa priorité et sa date.
+
+62
+00:07:03.648 --> 00:07:09.761
+Les mesures encore « En cours » sont votre liste de travail : les terminer comble les écarts.
+
+63
+00:07:13.604 --> 00:07:23.891
+« Exporter » propose plusieurs formats : un tableur de toutes les exigences, une synthèse Word, des rapports PDF et une archive ZIP avec les fichiers de preuve.
+
+64
+00:07:24.844 --> 00:07:27.339
+Le plan d'action a ses propres exports.
+
+65
+00:07:31.180 --> 00:07:34.343
+D'autres référentiels demandent souvent la même chose.
+
+66
+00:07:35.190 --> 00:07:38.569
+Un mapping relie les exigences de deux référentiels.
+
+67
+00:07:39.426 --> 00:07:47.626
+Cliquez sur « Appliquer un mapping », puis sur « Mapper vers un référentiel », pour créer un nouvel audit à partir de celui-ci.
+
+68
+00:07:51.398 --> 00:07:53.863
+Le formulaire est celui que vous connaissez.
+
+69
+00:07:54.726 --> 00:07:57.566
+Ouvrez la liste « Référentiel cible ».
+
+70
+00:07:58.376 --> 00:08:06.033
+Elle ne propose que les référentiels qui peuvent reprendre les réponses de cet audit, avec une barre qui annonce les résultats de départ.
+
+71
+00:08:09.891 --> 00:08:12.958
+Enregistrez : le second audit existe.
+
+72
+00:08:13.835 --> 00:08:19.444
+Le voici dans la page « Synthèse », sous « Conformité », à côté du premier.
+
+73
+00:08:20.258 --> 00:08:26.214
+Personne n'y a répondu à la main, et son anneau montre déjà des résultats, repris par le mapping.
+
+74
+00:08:29.938 --> 00:08:39.585
+Ouvrez le second audit : son anneau « Conformité » a des résultats avant toute réponse, alors que « Progression » reste surtout « À faire ».
+
+75
+00:08:40.488 --> 00:08:50.604
+Quand le premier référentiel ne couvre une exigence qu'en partie, l'application reste prudente et la marque « Partiellement conforme » : vous savez ce qu'il reste à vérifier.
+
+76
+00:08:54.364 --> 00:09:00.814
+« Synthèse » regroupe tous vos audits, par domaine comme nous venons de le voir, ou par référentiel.
+
+77
+00:09:01.693 --> 00:09:07.578
+Dans l'onglet « Par référentiel », cliquez sur un référentiel pour ouvrir son rapport.
+
+78
+00:09:11.513 --> 00:09:18.588
+Le rapport additionne tous les audits sur NIST CSF : conformité, score et répartition des résultats.
+
+79
+00:09:19.391 --> 00:09:23.682
+Plus bas, la vue « Par audit » met les audits côte à côte.
+
+80
+00:09:24.549 --> 00:09:27.183
+Montrez-le quand on vous demande où vous en êtes.
+
+81
+00:09:30.971 --> 00:09:39.370
+Un audit applique un référentiel à un périmètre : vous répondez à chaque exigence par un résultat, un score, des mesures et des preuves.
+
+82
+00:09:40.332 --> 00:09:48.186
+L'application en tire une progression, un plan d'action et des rapports, et un mapping reporte vos réponses vers le référentiel suivant.
+
+83
+00:09:49.006 --> 00:09:53.249
+Ensuite, quatrième partie : mener une analyse de risque.
